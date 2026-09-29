@@ -3,7 +3,7 @@
 <div class="entry">
   <div class="entry__head">
     <div class="entry__title">
-      <span class="entry__role">{{ entry.role }}</span> —
+      <span class="entry__role">{{ entry.role }}</span> |
       {% if entry.link %}<a href="{{ entry.link }}" target="_blank" rel="noopener">{{ entry.company }}</a>{% else %}<span class="entry__company">{{ entry.company }}</span>{% endif %}
     </div>
     <div class="entry__meta">{{ entry.date }}{% if entry.location %} · {{ entry.location }}{% endif %}</div>

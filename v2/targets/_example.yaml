@@ -19,6 +19,6 @@ sections:
   experiences:
     include_tags: [sre-devops, infrastructure, leadership]   # omit to include all entries
     # exclude_ids: [cyber-source-admin]                       # match by "<company>-<role>" slug
-    # order: [disney-streaming-lead-software-engineer]        # explicit reorder; rest appended after
+    # order: [disney-streaming-lead-product-software-engineer]  # explicit reorder; rest appended after
   projects:
     exclude_all: true

@@ -15,7 +15,7 @@
       }
     } catch (e) {}
   </script>
-  <title>{{ personal_info.name }} — {{ personal_info.profession }}</title>
+  <title>{{ personal_info.name }} | {{ personal_info.profession }}</title>
   {% if personal_info.summary %}<meta name="description" content="{{ personal_info.summary }}">{% endif %}
   {% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
   <link rel="icon" type="image/x-icon" href="{{ asset_prefix }}img/favicon.ico">

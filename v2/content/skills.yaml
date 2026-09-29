@@ -1,41 +1,54 @@
+- category: AI-Assisted Engineering
+  skills:
+    - {name: "Agentic development (Claude Code, Claude Desktop, GitHub Copilot)"}
+    - {name: "Claude models via AWS Bedrock"}
+    - {name: "Spec-driven development & context engineering (reusable skills, project memory)"}
+    - {name: "Multi-agent workflows (subagents, parallel agents)"}
+    - {name: "Sandboxed agent execution (containerized, network-restricted)"}
+    - {name: "MCP tool integrations"}
+    - {name: "Team AI workflow design & adoption"}
+
 - category: Languages
   skills:
     - {name: Python, level: Advanced}
     - {name: Bash, level: Advanced}
-    - {name: PowerShell, level: Advanced}
+    - {name: PowerShell, level: Intermediate}
     - {name: HTML5 / CSS, level: Intermediate}
-    - {name: PHP / Perl / Java, level: Basic}
     - {name: JavaScript, level: Basic}
-    - {name: Ruby, level: Basic}
 
-- category: Systems Administration
+- category: Operating Systems
   skills:
     - {name: Linux, level: Advanced}
     - {name: Windows, level: Experienced}
     - {name: macOS, level: Experienced}
 
+- category: Bare-Metal & Data Center
+  skills:
+    - {name: "Provisioning (Foreman, PXE/iPXE, UEFI)"}
+    - {name: "Out-of-band management (Redfish, IPMI)"}
+    - {name: "Server hardware (Dell, consumer to enterprise)"}
+    - {name: "Data sanitization (NIST SP 800-88)"}
+
+- category: CDN & Networking
+  skills:
+    - {name: "Varnish Cache"}
+    - {name: "Apache Traffic Control (Traffic Router/Monitor)"}
+    - {name: "DNS, DHCP, BGP (BIRD), LLDP"}
+    - {name: "Packet analysis & firewalls (tcpdump, Wireshark)"}
+
 - category: Infrastructure & DevOps
   skills:
-    - {name: "Varnish Cache (HTTP accelerator)"}
-    - {name: "AWS (EC2, S3, Lambda, etc.)"}
+    - {name: "Configuration Management (Ansible, Puppet, Chef, Salt)"}
     - {name: "Containerization/Orchestration (Docker, Kubernetes, Tanzu/TKG)"}
-    - {name: "CI/CD (Jenkins, TeamCity, GitLab CI, Travis CI)"}
-    - {name: "Configuration Management (Puppet, Chef, Ansible, Salt)"}
-    - {name: "Virtualization (VMware vCenter/ESXi, Hyper-V, Xen, VirtualBox)"}
+    - {name: "CI/CD (Jenkins, GitLab CI)"}
+    - {name: "AWS (EC2, S3, Lambda, etc.)"}
+    - {name: "Virtualization (VMware vCenter/ESXi, Hyper-V)"}
     - {name: "Web Servers (Apache, NGINX)"}
     - {name: "Graylog / ELK (Elasticsearch, Logstash, Kibana)"}
     - {name: "Storage Networking (SAN, NFS, SMB, NAS)"}
+    - {name: "MySQL, PostgreSQL"}
     - {name: "Git / GitHub / GitLab"}
 
 - category: Testing & Quality
   skills:
-    - {name: "Automated testing (unit, integration, end-to-end)"}
-    - {name: "JMeter load testing"}
-
-- category: Other
-  skills:
-    - {name: "Networking & packet analysis (tcpdump, Wireshark, firewalls)"}
-    - {name: "Building servers/hardware, consumer to enterprise"}
-    - {name: "Agile methodologies (Scrum, Kanban)"}
-    - {name: "Mail servers (Sendmail, Postfix, qmail)"}
-    - {name: "MySQL, PostgreSQL"}
+    - {name: "Automated testing (pytest; unit, integration, end-to-end)"}

@@ -245,13 +245,20 @@ body {
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
-  flex-wrap: wrap;
 }
 
+/* A long title wraps within its own column so the date stays top-right, in
+   line with every other entry; only on phones does the date drop below. */
 .entry__title {
+  flex: 1 1 auto;
+  min-width: 0;
   font-size: 0.98rem;
   font-weight: 700;
   color: var(--body-text);
+}
+
+@media (max-width: 760px) {
+  .entry__head { flex-wrap: wrap; }
 }
 
 .entry__title a { color: var(--heading); }
@@ -261,6 +268,7 @@ body {
 .entry__company { color: var(--subheadings); font-weight: 500; }
 
 .entry__meta {
+  flex: 0 0 auto;
   font-size: 0.8rem;
   color: var(--muted-text);
   white-space: nowrap;

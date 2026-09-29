@@ -1,11 +1,13 @@
 name: Jesse Jarzynka
 photo: img/photo.png
-profession: Lead Software and Automation Engineer
+profession: Lead Infrastructure Software Engineer
 summary: >
-  Experienced engineer with a diverse background in Python development, DevOps/automation,
-  CI/CD, release engineering, systems administration, networking, video streaming, and
-  working remote. Obsessively curious, continuously learning new things, and looking for
-  new challenges.
+  Lead software engineer specializing in bare-metal infrastructure, automation, and CDN
+  operations at global scale, currently owning provisioning and configuration management
+  for the edge caching fleet behind Disney+, Hulu, and ESPN+. 20+ years across Python
+  development, SRE/DevOps, test automation, systems administration, and networking.
+  Obsessively curious, quick to ramp up on unfamiliar problems, and using AI-assisted
+  engineering to ship faster.
 mail: j@jessejoe.com
 phone: "716-222-2325"
 address:
