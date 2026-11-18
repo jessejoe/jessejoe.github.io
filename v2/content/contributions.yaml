@@ -66,7 +66,7 @@
   links:
     - {type: pr, url: "https://github.com/matryer/bitbar-plugins/pull/388"}
 
-- name: Ics.py
+- name: ics.py
   lang: Python
   description: Improve trigger duration parsing logic
   links:
