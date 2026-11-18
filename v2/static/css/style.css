@@ -77,6 +77,8 @@ body {
   box-shadow: 0 0 0 1px var(--heading);
 }
 
+.header__body { flex: 1 1 auto; min-width: 0; }
+
 .header__name {
   font-size: 2rem;
   font-weight: 700;
@@ -95,7 +97,6 @@ body {
 .header__summary {
   font-size: 0.92rem;
   color: var(--muted-text);
-  max-width: 62ch;
   margin: 0 0 0.7em;
 }
 

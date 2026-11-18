@@ -11,7 +11,7 @@
   {% if personal_info.photo %}
   <img class="header__photo" src="{{ personal_info.photo }}" alt="{{ personal_info.name }}">
   {% endif %}
-  <div>
+  <div class="header__body">
     <h1 class="header__name">{{ personal_info.name }}</h1>
     <div class="header__profession">{{ personal_info.profession }}</div>
     {% if personal_info.summary %}<p class="header__summary">{{ personal_info.summary }}</p>{% endif %}

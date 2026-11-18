@@ -5,31 +5,31 @@
   location: Remote
   tier: highlight
   tags: [python, leadership, streaming-video, sre-devops, infrastructure]
-  description: Lead engineer on the Content Distribution & Origin team, owning bare-metal provisioning and configuration management for Disney's CDN caching fleet serving Disney+, Hulu, and ESPN+
+  description: Lead engineer on the Content Distribution & Origin team, owning bare-metal provisioning and configuration management for Disney's in-house CDN (customer-facing and upstream caching layers) serving Disney+, Hulu, and ESPN+
   description_bullets:
-    - text: Co-led the fleet-wide upgrade of all caching servers worldwide to a current OS and custom caching software, replacing a commercial caching vendor for multi-million-dollar annual savings in licensing
+    - text: Co-led the worldwide upgrade of all customer-facing and upstream caching servers to a current OS and in-house caching software, replacing a commercial vendor and saving millions per year in licensing
       tier: highlight
-    - text: Built a new bare-metal provisioning pipeline (Foreman, Ansible, Python) that merged separate processes from several teams into one templated system, cutting cluster provisioning from 2-3 weeks to a few hours
+    - text: Built a bare-metal provisioning pipeline (Foreman, Ansible, Python) unifying several teams' processes, cutting cluster provisioning from 2-3 weeks to hours
       tier: highlight
-    - text: Among the top 10% of Claude Code users company-wide. Defined and established the team's AI-assisted engineering workflows, using spec-driven development and AI agents to ship production infrastructure tooling faster and to quickly ramp up on and solve problems well beyond my core domain
+    - text: Top 10% of Claude Code users company-wide; established the team's AI-assisted workflows (spec-driven development, AI agents) to ship infrastructure tooling faster and solve problems beyond my core domain
       tier: highlight
-    - text: Led provisioning for the CDN's first POPs embedded in a third-party ISP network, running our own DNS and admin servers inside infrastructure we don't control, for multi-million-dollar annual savings in commercial CDN costs
+    - text: Led provisioning for the in-house CDN's first POPs embedded in a third-party ISP, running our own DNS and admin servers on infrastructure we don't control, saving millions per year in CDN costs
       tier: highlight
-    - text: Provisioning lead for regional hardware refreshes. Automated Redfish OOB/BIOS setup and host config generation from LLDP discovery, and wrote a custom iPXE bootloader for UEFI-only hardware, making bare-metal-to-OS a self-service script instead of a hand-off across several teams
+    - text: Provisioning lead for regional hardware refreshes; automated Redfish BIOS setup and LLDP-based host config, and wrote a custom iPXE bootloader for UEFI-only servers, turning a multi-team hand-off into a self-service script
       tier: highlight
-    - text: Designed and built a NIST SP 800-88 disk-sanitization toolkit (crypto-erase over PXE) in days, securely wiping hundreds of drives across retired sites with zero failures and an audited evidence trail
+    - text: Built a NIST SP 800-88 disk-sanitization toolkit (crypto-erase over PXE) in days, wiping hundreds of drives across retired sites with zero failures and a full audit trail
       tier: highlight
-    - text: Built pre-deployment site validation that tested network, DHCP, and access configuration at each data center, catching many misconfigurations weeks before scheduled upgrades
+    - text: Built pre-deployment validation of each site's network, DHCP, and access config, catching misconfigurations weeks before upgrades
       tier: standard
-    - text: Remediated government-mandated security audit findings by upgrading Varnish, Traffic Router, and admin servers to a supported OS, weeks ahead of the regulatory deadline
+    - text: Resolved findings from a government-mandated security audit by upgrading caching software, routing software, and admin servers, weeks ahead of the deadline
       tier: standard
-    - text: Traveled on-site to guide network engineering and facilities teams through cabling corrections and hardware troubleshooting while migrating all dev and staging environments to a new data center, with minimal downtime and impact on production testing
+    - text: Led on-site cabling and hardware fixes with network and facilities teams to migrate all dev and staging environments to a new data center with minimal downtime
       tier: standard
-    - text: Developed a maintenance tool to drain Varnish servers without user impact, coordinating with Traffic Router/Monitor, configuration management, and BIRD/BGP, and led its Python/pytest test automation
+    - text: Developed a maintenance tool to drain caching servers without user impact via routing and monitoring software and BGP, and led its pytest automation
       tier: standard
-    - text: Root-caused a DNS failure that took several upstream caching clusters offline during an incident, then reproduced it and shipped fixes to prevent recurrence
+    - text: Root-caused and fixed a DNS failure that took several upstream caching clusters offline
       tier: standard
-    - text: Team Python expert and go-to code reviewer; mentor and onboard engineers on Ansible, Foreman, and provisioning tooling
+    - text: Team Python expert and go-to reviewer; mentor engineers on Ansible, Foreman, and provisioning tooling
       tier: standard
 
 - company: VMware
