@@ -105,28 +105,38 @@
   location: Remote
   tier: highlight
   tags: [python, testing-qa, leadership]
-  description: Automation, continuous integration, QA testing
+  description: "Test automation and CI/CD for Carbon Black's endpoint detection sensor on Windows, Linux, and macOS"
   description_bullets:
+    - text: "Architected and built the automated test framework for the endpoint detection sensor: hundreds of pytest tests across Windows, Linux, and macOS, run through Jenkins pipelines on vCenter and Docker"
+      tier: highlight
+    - text: "Drove the shift from manual to automated testing, wiring tests into the build for full-cycle CI/CD and steadily cutting manual test hours"
+      tier: highlight
+    - text: "Built log aggregation (Graylog, Elasticsearch) that flagged anomalous logs during test runs, catching many bugs early"
+      tier: highlight
+    - text: "Helped containerize the product with Docker, giving developers and pipelines fresh test environments on demand"
+      tier: standard
+    - text: "Mentored engineers, reviewed code, and interviewed candidates across roles"
+      tier: standard
     - text: Helped design and implement automated testing suite for multiple products across Windows/Linux/Mac using Python/pytest, Docker, vCenter, and Jenkins with Groovy pipelines
-      tier: highlight
+      tier: archive
     - text: Automated existing manual test cases and test plans to free up manual tester time and provide more coverage
-      tier: standard
+      tier: archive
     - text: Worked with Release Engineering to hook automation and testing into the build process
-      tier: standard
+      tier: archive
     - text: Built ELK-style log aggregation (Graylog + Elasticsearch) for test environments to catch hard-to-find bugs and crashes
-      tier: standard
+      tier: archive
     - text: Assisted with containerizing the product with Docker in order to deploy on-demand test environments
-      tier: standard
+      tier: archive
     - text: Mentored existing engineers on best practices and provided code reviews
-      tier: highlight
+      tier: archive
     - text: Evangelized and promoted automation across the company and leadership
-      tier: highlight
+      tier: archive
     - text: Collaborated with developers on improving system quality and establishing efficient and thorough testing
-      tier: standard
+      tier: archive
     - text: Assisted DevOps and Systems Engineering teams with creating test environments and test labs, and consulted on technologies and products used
-      tier: standard
+      tier: archive
     - text: Interviewed new hire candidates across roles
-      tier: standard
+      tier: archive
 
 - company: Hudl
   link: https://www.hudl.com
