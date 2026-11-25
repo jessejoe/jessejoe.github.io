@@ -28,7 +28,7 @@ there's nothing to regenerate by hand.
 ## Building
 
 ```bash
-python build.py                      # site + BOTH PDFs -> dist/JesseJarzynkaResume.pdf and ...Summary.pdf
+python build.py                      # site + BOTH PDFs -> dist/JesseJarzynkaResume.pdf (2-page summary) and ...CareerHistory.pdf (full)
 python build.py --mode=summary       # build only the highlights-only PDF
 python build.py --mode=full          # build only the full PDF
 python build.py --target=acme-corp   # tailored variant -> dist/acme-corp/ (both PDFs, unless the target sets `mode`)

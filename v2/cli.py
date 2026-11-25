@@ -15,14 +15,13 @@ GENERATOR_DIR = Path(__file__).parent
 STATIC_DIR = GENERATOR_DIR / "static"
 DIST_DIR = GENERATOR_DIR / "dist"
 
-PDF_LABELS = {"full": "Complete career history (PDF)", "summary": "Highlights PDF"}
+PDF_LABELS = {"summary": "Resume (PDF)", "full": "Complete career history (PDF)"}
 
 
 def _pdf_filename(name, mode):
-    base = "".join(name.split()) + "Resume"
-    if mode == "summary":
-        base += "Summary"
-    return base + ".pdf"
+    # The 2-page summary is the resume people are sent; the full PDF is the
+    # complete career record.
+    return "".join(name.split()) + ("Resume" if mode == "summary" else "CareerHistory") + ".pdf"
 
 
 def _copy_static(out_dir, favicon_dir):
@@ -63,7 +62,7 @@ def main():
     parser = argparse.ArgumentParser(description="Build the resume site and PDF.")
     parser.add_argument("--target", help='Tailored target name (from targets/), or "all"')
     parser.add_argument(
-        "--mode", choices=["full", "summary"],
+        "--mode", choices=["summary", "full"],
         help="Build only this PDF variant instead of the default of building both full and summary",
     )
     parser.add_argument("--no-pdf", action="store_true", help="Skip WeasyPrint PDF generation (faster HTML/CSS iteration)")
@@ -99,7 +98,7 @@ def main():
 
     try:
         print("Building base site...")
-        base_modes = [args.mode] if args.mode else ["full", "summary"]
+        base_modes = [args.mode] if args.mode else ["summary", "full"]
         build_one(
             env, content, sections_meta, theme,
             out_dir=DIST_DIR, modes=base_modes,
@@ -118,7 +117,7 @@ def main():
                 elif target.get("mode"):
                     modes = [target["mode"]]
                 else:
-                    modes = ["full", "summary"]
+                    modes = ["summary", "full"]
                 build_one(
                     env, target_content, sections_meta, theme,
                     out_dir=DIST_DIR / target["output_slug"], modes=modes,
