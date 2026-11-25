@@ -57,6 +57,12 @@ Everything lives in `content/*.yaml`. A few things worth knowing:
   shown) or `standard` (tucked behind a "show more" toggle on the web, dropped
   entirely from `--mode=summary` PDFs). Give a bullet as a plain string to default it
   to `standard`, or `{text: "...", tier: highlight}` to promote it.
+- A bullet can also be `tier: archive`: the original, uncondensed wording, kept as a
+  permanent record. Archive bullets never appear on the website or in the summary
+  PDF. In the full PDF ("Complete career history"), an entry with any archive bullets
+  shows *only* those, in place of its curated highlight/standard bullets -- so when
+  you condense a role, move every original bullet to `archive` (including any you
+  kept unchanged) and write the curated versions alongside.
 - **`tags`** on experiences/projects/certificates are used by the tailoring tool
   (see below) — add whatever tags are useful to you, there's no fixed vocabulary.
 - **`theme.yaml`** has the handful of colors actually used site-wide.

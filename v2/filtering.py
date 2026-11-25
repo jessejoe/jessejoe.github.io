@@ -11,16 +11,24 @@ TIERED_SECTIONS = {"experiences"}
 def apply_tier_mode(content, sections_meta, mode):
     """Returns a deep copy of `content` filtered for the given --mode.
 
-    mode == "full": nothing is dropped.
+    mode == "full": nothing is dropped, but an entry that has any archive-tier
+    bullets shows only those -- they're its complete original record, and the
+    curated highlight/standard bullets are condensed rewrites of them, so
+    showing both would repeat the same work twice.
     mode == "summary": sections marked summary:false in sections.yaml are
     dropped entirely. Within a TIERED_SECTIONS section, every entry is kept
     (so the full career timeline still reads top to bottom) but a standard-
     tier entry's bullets are dropped -- it condenses to a one-line role/
     company/date mention -- while a highlight-tier entry keeps only its
-    highlight-tier bullets.
+    highlight-tier bullets. Archive-tier bullets never appear in summary.
     """
     content = copy.deepcopy(content)
     if mode == "full":
+        for key in TIERED_SECTIONS & content.keys():
+            for e in content[key]:
+                archive = [b for b in e["description_bullets"] if b["tier"] == "archive"]
+                if archive:
+                    e["description_bullets"] = archive
         return content
 
     summary_sections = {s["section"] for s in sections_meta if s.get("summary")}

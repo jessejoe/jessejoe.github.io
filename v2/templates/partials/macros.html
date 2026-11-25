@@ -1,6 +1,9 @@
 {% from "partials/icons.html" import icon %}
 
 {% macro render_bullets(bullets, pdf, flatten=False, reveal_id="") %}
+  {#- archive-tier bullets are the full-PDF-only record; the web never shows them
+      (in PDFs, filtering.apply_tier_mode has already chosen which bullets to keep) -#}
+  {% if not pdf %}{% set bullets = bullets | rejectattr("tier", "equalto", "archive") | list %}{% endif %}
   {% if pdf or flatten %}
     {% if bullets %}
     <ul class="bullets">{% for b in bullets %}<li>{{ b.text }}</li>{% endfor %}</ul>

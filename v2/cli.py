@@ -15,7 +15,7 @@ GENERATOR_DIR = Path(__file__).parent
 STATIC_DIR = GENERATOR_DIR / "static"
 DIST_DIR = GENERATOR_DIR / "dist"
 
-PDF_LABELS = {"full": "Full PDF", "summary": "Highlights PDF"}
+PDF_LABELS = {"full": "Complete career history (PDF)", "summary": "Highlights PDF"}
 
 
 def _pdf_filename(name, mode):
