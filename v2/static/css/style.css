@@ -324,7 +324,9 @@ body {
 .reveal--entries .entry { margin-top: 1.1rem; }
 
 /* section-level "show N more" (Projects, Contributions, Talks, etc.) */
-.reveal--list { margin-top: 0.7rem; }
+/* the last item shown above already carries its own bottom margin, so adding
+   more here made the gap before the hidden items bigger than between items */
+.reveal--list { margin-top: 0; }
 
 /* ---- skills ---- */
 .skill-group { margin-bottom: 1rem; }
