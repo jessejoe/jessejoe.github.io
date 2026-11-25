@@ -1,18 +1,26 @@
 {% from "partials/macros.html" import render_bullets %}
 {% set flatten_bullets = pdf or (entry.tier != "highlight") %}
+{% set company_html %}{% if entry.link %}<a href="{{ entry.link }}" target="_blank" rel="noopener">{{ entry.company }}</a>{% else %}<span class="entry__company">{{ entry.company }}</span>{% endif %}{% endset %}
 <div class="entry">
+  {% if entry.tier != "highlight" %}
+  {#- Earlier roles are short (one line in the summary PDF) and their names fit,
+      so they keep a single "Role | Company ... dates" line to save space. -#}
+  <div class="entry__head">
+    <div class="entry__title"><span class="entry__title-role">{{ entry.role }}</span> | {{ company_html }}</div>
+    <div class="entry__meta">{{ entry.date }}{% if entry.location %} · {{ entry.location }}{% endif %}</div>
+  </div>
+  {% else %}
   {#- Company + dates, then role + location: each name gets its own line so long
       ones don't wrap, and dates stay aligned in the right-hand column. -#}
   <div class="entry__head">
-    <div class="entry__title">
-      {% if entry.link %}<a href="{{ entry.link }}" target="_blank" rel="noopener">{{ entry.company }}</a>{% else %}<span class="entry__company">{{ entry.company }}</span>{% endif %}
-    </div>
+    <div class="entry__title">{{ company_html }}</div>
     <div class="entry__meta">{{ entry.date }}</div>
   </div>
   <div class="entry__head entry__head--sub">
     <div class="entry__role">{{ entry.role }}</div>
     {% if entry.location %}<div class="entry__meta">{{ entry.location }}</div>{% endif %}
   </div>
+  {% endif %}
   {% if entry.description %}<p class="entry__desc">{{ entry.description }}</p>{% endif %}
   {{ render_bullets(entry.description_bullets, pdf, flatten_bullets, "reveal-bullets-" ~ entry.id) }}
 </div>
