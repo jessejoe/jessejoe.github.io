@@ -265,8 +265,14 @@ body {
 .entry__title a { color: var(--heading); }
 .entry__title a:hover { text-decoration: underline; }
 
-.entry__role { font-weight: 600; }
-.entry__company { color: var(--subheadings); font-weight: 500; }
+.entry__head--sub { margin-top: 0.05rem; }
+.entry__role {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--subheadings);
+}
 
 .entry__meta {
   flex: 0 0 auto;
