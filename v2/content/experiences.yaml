@@ -189,15 +189,28 @@
   location: Remote
   tier: standard
   tags: [testing-qa, networking]
-  description: Tested products and features to maintain quality and find bugs
+  description: "QA for Avere's NAS caching appliances, focused on networking, install/upgrade, management, and GUI"
   description_bullets:
-    - Responsible for writing software automation for testing and debugging Avere products
-    - Worked with developers finding, fixing, and verifying product bugs and solutions
-    - Identified weaknesses and enhancements that would make the product better or easier to use
-    - Wrote new and improved existing test plans and documentation
-    - Verified new product features were well tested and working properly before shipping
-    - Implemented Selenium web testing framework for cross-browser automation
-    - "Test focus areas: advanced networking, installation/upgrade, management and configuration, and GUI"
+    - text: "Built the Selenium web testing framework for cross-browser GUI automation"
+      tier: standard
+    - text: "Wrote test automation and test plans for advanced networking, installation/upgrade, and configuration, verifying features before ship"
+      tier: standard
+    - text: "Worked with developers to find, fix, and verify bugs, and pushed usability improvements"
+      tier: standard
+    - text: "Responsible for writing software automation for testing and debugging Avere products"
+      tier: archive
+    - text: "Worked with developers finding, fixing, and verifying product bugs and solutions"
+      tier: archive
+    - text: "Identified weaknesses and enhancements that would make the product better or easier to use"
+      tier: archive
+    - text: "Wrote new and improved existing test plans and documentation"
+      tier: archive
+    - text: "Verified new product features were well tested and working properly before shipping"
+      tier: archive
+    - text: "Implemented Selenium web testing framework for cross-browser automation"
+      tier: archive
+    - text: "Test focus areas: advanced networking, installation/upgrade, management and configuration, and GUI"
+      tier: archive
 
 - company: Avere Systems
   link: https://blogs.microsoft.com/blog/2018/01/03/microsoft-to-acquire-avere-systems-accelerating-high-performance-computing-innovation-for-media-and-entertainment-industry-and-beyond/
@@ -206,19 +219,38 @@
   location: Pittsburgh, PA
   tier: standard
   tags: [networking, support]
-  description: Member of a team of versatile support engineers handling all customer and internal support requests
+  description: "Support engineer for enterprise customers running Avere appliances in complex network and storage environments"
   description_bullets:
-    - Required to be resourceful and efficient in order to solve issues with minimal training or documentation
-    - Utilized a large variety of skill sets to take each issue from initial troubleshooting to resolution including log/statistic analysis, internal troubleshooting commands, OS debugging, packet capture analysis, internal process tracing and debugging, as well as engaging engineers when necessary
-    - Required to discover root cause of each issue, including isolation to outside problems not related to the Avere product such as switch or routing problems, network bottlenecks, hardware failures, back-end storage communication, etc.
-    - Direct customer interaction via phone, email, and desktop sharing resolving a wide range of issues from initial configuration to performance analysis to complex network/storage/product troubleshooting
-    - Required to document, collect data, and reproduce issues in-house if possible, providing engineers with as much information as possible to fix software issues
-    - Provided feedback on product shortcomings, product enhancements, and customer pains
-    - Interfaced with all areas of the company, including sales, engineering, marketing, customers, DevOps, etc.
-    - Trained new engineers and interviewed candidates
-    - Wrote tools and scripts for customer configuration, data analysis, and visualization
-    - Documented common problems and solutions
-    - Participated in weekly 24x7 on-call rotation
+    - text: "Root-caused customer issues end to end, using packet captures, logs, and OS debugging, and isolated problems outside the product (switching, routing, network bottlenecks, back-end storage)"
+      tier: standard
+    - text: "Worked directly with customers on everything from configuration to complex performance and network/storage troubleshooting, reproducing issues in-house to give engineering actionable data"
+      tier: standard
+    - text: "Wrote tools and scripts for customer configuration, data analysis, and visualization"
+      tier: standard
+    - text: "Trained new engineers, interviewed candidates, and covered a 24x7 on-call rotation"
+      tier: standard
+    - text: "Required to be resourceful and efficient in order to solve issues with minimal training or documentation"
+      tier: archive
+    - text: "Utilized a large variety of skill sets to take each issue from initial troubleshooting to resolution including log/statistic analysis, internal troubleshooting commands, OS debugging, packet capture analysis, internal process tracing and debugging, as well as engaging engineers when necessary"
+      tier: archive
+    - text: "Required to discover root cause of each issue, including isolation to outside problems not related to the Avere product such as switch or routing problems, network bottlenecks, hardware failures, back-end storage communication, etc."
+      tier: archive
+    - text: "Direct customer interaction via phone, email, and desktop sharing resolving a wide range of issues from initial configuration to performance analysis to complex network/storage/product troubleshooting"
+      tier: archive
+    - text: "Required to document, collect data, and reproduce issues in-house if possible, providing engineers with as much information as possible to fix software issues"
+      tier: archive
+    - text: "Provided feedback on product shortcomings, product enhancements, and customer pains"
+      tier: archive
+    - text: "Interfaced with all areas of the company, including sales, engineering, marketing, customers, DevOps, etc."
+      tier: archive
+    - text: "Trained new engineers and interviewed candidates"
+      tier: archive
+    - text: "Wrote tools and scripts for customer configuration, data analysis, and visualization"
+      tier: archive
+    - text: "Documented common problems and solutions"
+      tier: archive
+    - text: "Participated in weekly 24x7 on-call rotation"
+      tier: archive
 
 - company: LocalNet Corp.
   link: https://www.localnet.com
