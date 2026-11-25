@@ -259,23 +259,50 @@
   location: Buffalo, NY
   tier: standard
   tags: [infrastructure, support]
-  description: Member of a small team of administrators responsible for 300+ server infrastructure
+  description: "One of two on-site admins for a regional dial-up ISP and hosting provider's 300+ server infrastructure"
   description_bullets:
-    - One of only two local admins who were responsible for all server hardware installation, troubleshooting, and maintenance, including being trusted with full security access to all buildings, hardware, and software
-    - Regularly on-call in rotation with other admins, as well as "hands-on" on-call for remote admins when hardware needed physical interaction or maintenance
-    - Performed complete power audit of server infrastructure and found that virtualizing physical servers could cut power costs by $13-15k per year
-    - Created VMware ESXi infrastructure and began complete physical-to-virtual conversion of entire server infrastructure, even manually converting outdated servers that relied on unsupported hardware
-    - Greatly improved server infrastructure by instituting RAID on core non-load-balanced servers and helping roll out completely customized Nagios monitoring system
-    - Migrated the customer database from an outdated MySQL version to new hardware with RAID w/BBWC, replication, optimized configuration settings, and appropriate tables converted to InnoDB from MyISAM with performance improvements of 500% in some cases, all with less than 3 hours of downtime
-    - Set up new load-balanced webmail front end and customized distributed email system serving over 250,000 customers in order to institute server-side email filtering, without any disruption to email delivery
-    - Inventoried entire server infrastructure using open-source software, creating a complete audit of hardware and software on all servers
-    - Designed server hardware for a distributed digital-signage server product
-    - Set up LTSP environment for the company's call center, reusing old Pentium III desktop PCs distributed across multiple servers saving the company thousands of dollars on machines for tech agents, and giving complete control over what they could do and access
-    - "Designated \"hardware guy\" for all equipment; built and troubleshot hundreds of servers in a completely heterogeneous environment from many different vendors"
-    - Responsible for documenting all completed projects as well as interviewing and training new admins
-    - Daily monitoring and support of email systems, distributed hosting environments, and disk/tape backups
-    - Kept servers patched for vulnerabilities and compliant with TrustKeeper/Trustwave auditing
-    - Performed dozens of upgrade/security maintenance windows during off-hours (usually 2-6am), often coordinating with other departments
+    - text: "Ran a power audit showing virtualization could save $13-15k per year, then built the VMware ESXi environment and led the physical-to-virtual migration, including hand-converting servers on unsupported hardware"
+      tier: standard
+    - text: "Built from scratch the thin-client (LTSP) system that ran the entire call center, reusing aging desktops across shared servers instead of buying new machines and giving full control over agent access"
+      tier: standard
+    - text: "Migrated the customer database to new hardware with replication and tuned InnoDB, improving performance up to 500% with under 3 hours of downtime"
+      tier: standard
+    - text: "Rebuilt webmail with a load-balanced front end and server-side filtering for 250,000+ customers, without disrupting email delivery"
+      tier: standard
+    - text: "Improved reliability with RAID on core servers and a custom Nagios monitoring rollout; kept servers patched and compliant with Trustwave audits"
+      tier: standard
+    - text: "Hardware lead: built and troubleshot hundreds of servers across many vendors, trusted with full physical and system access, and covered on-call and off-hours maintenance windows"
+      tier: standard
+    - text: "One of only two local admins who were responsible for all server hardware installation, troubleshooting, and maintenance, including being trusted with full security access to all buildings, hardware, and software"
+      tier: archive
+    - text: "Regularly on-call in rotation with other admins, as well as \"hands-on\" on-call for remote admins when hardware needed physical interaction or maintenance"
+      tier: archive
+    - text: "Performed complete power audit of server infrastructure and found that virtualizing physical servers could cut power costs by $13-15k per year"
+      tier: archive
+    - text: "Created VMware ESXi infrastructure and began complete physical-to-virtual conversion of entire server infrastructure, even manually converting outdated servers that relied on unsupported hardware"
+      tier: archive
+    - text: "Greatly improved server infrastructure by instituting RAID on core non-load-balanced servers and helping roll out completely customized Nagios monitoring system"
+      tier: archive
+    - text: "Migrated the customer database from an outdated MySQL version to new hardware with RAID w/BBWC, replication, optimized configuration settings, and appropriate tables converted to InnoDB from MyISAM with performance improvements of 500% in some cases, all with less than 3 hours of downtime"
+      tier: archive
+    - text: "Set up new load-balanced webmail front end and customized distributed email system serving over 250,000 customers in order to institute server-side email filtering, without any disruption to email delivery"
+      tier: archive
+    - text: "Inventoried entire server infrastructure using open-source software, creating a complete audit of hardware and software on all servers"
+      tier: archive
+    - text: "Designed server hardware for a distributed digital-signage server product"
+      tier: archive
+    - text: "Set up LTSP environment for the company's call center, reusing old Pentium III desktop PCs distributed across multiple servers saving the company thousands of dollars on machines for tech agents, and giving complete control over what they could do and access"
+      tier: archive
+    - text: "Designated \"hardware guy\" for all equipment; built and troubleshot hundreds of servers in a completely heterogeneous environment from many different vendors"
+      tier: archive
+    - text: "Responsible for documenting all completed projects as well as interviewing and training new admins"
+      tier: archive
+    - text: "Daily monitoring and support of email systems, distributed hosting environments, and disk/tape backups"
+      tier: archive
+    - text: "Kept servers patched for vulnerabilities and compliant with TrustKeeper/Trustwave auditing"
+      tier: archive
+    - text: "Performed dozens of upgrade/security maintenance windows during off-hours (usually 2-6am), often coordinating with other departments"
+      tier: archive
 
 - company: Ingram Micro
   link: https://www.ingrammicro.com
