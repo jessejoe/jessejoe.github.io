@@ -145,28 +145,40 @@
   location: Remote
   tier: highlight
   tags: [python, testing-qa, leadership]
-  description: Automation, continuous integration, QA testing
+  description: "Test automation and CI for Hudl's sports video platform across web and mobile"
   description_bullets:
+    - text: "Authored the Python test automation framework (Selenium for web, Appium for mobile, REST/GraphQL integration) that dozens of teams adopted, with developers writing tests in it as part of their development process"
+      tier: highlight
+    - text: "Built hundreds of automated tests and CI across product teams and internal infrastructure, significantly speeding up web and mobile app releases"
+      tier: highlight
+    - text: "Trusted interviewer for roles from interns to VPs, known for independent, well-reasoned assessments that caught what others missed; helped hire dozens of candidates"
+      tier: highlight
+    - text: "Co-led the Security Guild, promoting security best practices across engineering"
+      tier: standard
+    - text: "Contributed upstream fixes to Appium and bug reports to Selenium"
+      tier: standard
+    - text: "Helped maintain AWS infrastructure and joined the on-call rotation; reviewed code and mentored new engineers"
+      tier: standard
     - text: Authored and maintained scalable and expandable automated testing framework in Python for Selenium (web) and Appium (mobile) testing, as well as HTTP/REST/GraphQL integration testing
-      tier: highlight
+      tier: archive
     - text: Added new automation, tests, and CI across many different areas of the product team and internal infrastructure, wherever needed
-      tier: standard
+      tier: archive
     - text: Provided code reviews and assistance to other Quality Engineers and Analysts
-      tier: standard
+      tier: archive
     - text: Helped maintain Hudl's AWS cloud infrastructure and participated in on-call rotation
-      tier: standard
+      tier: archive
     - text: Documented limitations and continually pushed for improvements to infrastructure and processes to increase testing consistency
-      tier: standard
+      tier: archive
     - text: Interviewed, graded projects, and helped hire dozens of candidates across all roles including interns, engineers, PMs, and VPs
-      tier: highlight
+      tier: archive
     - text: Co-led the "Security Guild," focused on security-related issues and best practices at Hudl
-      tier: highlight
+      tier: archive
     - text: Continually researched new technologies, testing frameworks, and libraries
-      tier: standard
+      tier: archive
     - text: Improved and pushed bug fixes upstream to open source projects Hudl uses
-      tier: standard
+      tier: archive
     - text: Mentored new employees
-      tier: standard
+      tier: archive
 
 - company: Avere Systems
   link: https://www.averesystems.com
