@@ -67,15 +67,15 @@
   location: Remote
   tier: highlight
   tags: [sre-devops, leadership, infrastructure]
-  description: "Owned the shared test lab for VMware's Security Business Unit (Carbon Black): the vSphere environment and CI/CD services (Jenkins, GitLab, Artifactory) behind thousands of test VMs per week for hundreds of engineers"
+  description: "Owned the Security Business Unit's shared test lab (vSphere, Jenkins, GitLab, Artifactory), running thousands of test VMs per week for hundreds of engineers"
   description_bullets:
-    - text: "Co-led the lab's cross-country data center migration (Massachusetts to Washington), owning sequencing and cutover readiness so every service came up working in the new environment with almost no downtime"
+    - text: "Co-led the lab's cross-country data center migration, owning sequencing and cutover readiness, with almost no downtime"
       tier: highlight
-    - text: "Automated server and service deployment with Puppet, Ansible, and containerized infrastructure as code, letting engineers spin up full operating systems for testing in seconds"
+    - text: "Automated deployment with Puppet, Ansible, and containers, letting engineers spin up full test operating systems in seconds"
       tier: highlight
     - text: "Migrated lab services to on-prem Kubernetes (Tanzu/TKG)"
       tier: standard
-    - text: "Go-to escalation point for pipeline and test-automation issues across the lab; mentored junior engineers"
+    - text: "Go-to escalation point for lab pipeline and test-automation issues; mentored junior engineers"
       tier: standard
     - text: Helped spearhead effort to move entire lab across the country from Massachusetts to Washington State with almost no downtime or impact to users
       tier: archive
@@ -105,15 +105,15 @@
   location: Remote
   tier: highlight
   tags: [python, testing-qa, leadership]
-  description: "Test automation and CI/CD for Carbon Black's endpoint detection sensor on Windows, Linux, and macOS"
+  description: "Test automation and CI/CD for the endpoint detection sensor"
   description_bullets:
-    - text: "Architected and built the automated test framework for the endpoint detection sensor: hundreds of pytest tests across Windows, Linux, and macOS, run through Jenkins pipelines on vCenter and Docker"
+    - text: "Architected and built the sensor's test framework: hundreds of pytest tests across Windows, Linux, and macOS in Jenkins pipelines"
       tier: highlight
-    - text: "Drove the shift from manual to automated testing, wiring tests into the build for full-cycle CI/CD and steadily cutting manual test hours"
+    - text: "Drove the shift from manual to automated testing in full-cycle CI/CD, steadily cutting manual test hours"
       tier: highlight
-    - text: "Built log aggregation (Graylog, Elasticsearch) that flagged anomalous logs during test runs, catching many bugs early"
+    - text: "Built log aggregation (Graylog, Elasticsearch) that flagged anomalous test-run logs, catching bugs early"
       tier: highlight
-    - text: "Helped containerize the product with Docker, giving developers and pipelines fresh test environments on demand"
+    - text: "Helped containerize the product with Docker for on-demand test environments"
       tier: standard
     - text: "Mentored engineers, reviewed code, and interviewed candidates across roles"
       tier: standard
@@ -145,19 +145,19 @@
   location: Remote
   tier: highlight
   tags: [python, testing-qa, leadership]
-  description: "Test automation and CI for Hudl's sports video platform across web and mobile"
+  description: "Test automation and CI for Hudl's sports video platform"
   description_bullets:
-    - text: "Authored the Python test automation framework (Selenium for web, Appium for mobile, REST/GraphQL integration) that dozens of teams adopted, with developers writing tests in it as part of their development process"
+    - text: "Authored the Python test framework (Selenium, Appium, REST/GraphQL) adopted by dozens of teams, with developers writing tests as part of development"
       tier: highlight
-    - text: "Built hundreds of automated tests and CI across product teams and internal infrastructure, significantly speeding up web and mobile app releases"
+    - text: "Built hundreds of automated tests and CI pipelines, significantly speeding up web and mobile releases"
       tier: highlight
-    - text: "Trusted interviewer for roles from interns to VPs, known for independent, well-reasoned assessments that caught what others missed; helped hire dozens of candidates"
+    - text: "Trusted interviewer from intern to VP level for independent, well-reasoned assessments that caught what others missed; helped hire dozens"
       tier: highlight
     - text: "Co-led the Security Guild, promoting security best practices across engineering"
       tier: standard
     - text: "Contributed upstream fixes to Appium and bug reports to Selenium"
       tier: standard
-    - text: "Helped maintain AWS infrastructure and joined the on-call rotation; reviewed code and mentored new engineers"
+    - text: "Helped maintain AWS infrastructure (on-call); reviewed code and mentored new engineers"
       tier: standard
     - text: Authored and maintained scalable and expandable automated testing framework in Python for Selenium (web) and Appium (mobile) testing, as well as HTTP/REST/GraphQL integration testing
       tier: archive
