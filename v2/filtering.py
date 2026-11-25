@@ -42,7 +42,19 @@ def apply_tier_mode(content, sections_meta, mode):
             if e.get("tier") == "highlight":
                 e["description_bullets"] = [b for b in e["description_bullets"] if b["tier"] == "highlight"]
             else:
+                # earlier roles condense to just the role/company/date line
                 e["description_bullets"] = []
+                e.pop("description", None)
+
+    # Profile links (GitHub, Stack Overflow) stay on the website and full PDF only.
+    for key in ("github", "stackoverflow"):
+        content["personal_info"].pop(key, None)
+
+    # A skill marked `summary: false` is kept everywhere except the summary PDF.
+    if "skills" in content:
+        for group in content["skills"]:
+            group["skills"] = [s for s in group["skills"] if s.get("summary", True)]
+        content["skills"] = [g for g in content["skills"] if g["skills"]]
 
     return content
 

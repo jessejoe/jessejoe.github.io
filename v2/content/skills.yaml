@@ -13,14 +13,14 @@
     - {name: Python, level: Advanced}
     - {name: Bash, level: Advanced}
     - {name: PowerShell, level: Intermediate}
-    - {name: HTML5 / CSS, level: Intermediate}
-    - {name: JavaScript, level: Basic}
+    - {name: HTML5 / CSS, level: Intermediate, summary: false}
+    - {name: JavaScript, level: Basic, summary: false}
 
 - category: Operating Systems
   skills:
     - {name: Linux, level: Advanced}
     - {name: Windows, level: Experienced}
-    - {name: macOS, level: Experienced}
+    - {name: macOS, level: Experienced, summary: false}
 
 - category: Bare-Metal & Data Center
   skills:
@@ -52,7 +52,7 @@
     - {name: "Virtualization (VMware vCenter/ESXi, Hyper-V)"}
     - {name: "Web Servers (Apache, NGINX)"}
     - {name: "Graylog / ELK (Elasticsearch, Logstash, Kibana)"}
-    - {name: "Storage Networking (SAN, NFS, SMB, NAS)"}
+    - {name: "Storage Networking (SAN, NFS, SMB, NAS)", summary: false}
     - {name: "MySQL, PostgreSQL"}
     - {name: "Git / GitHub / GitLab"}
 

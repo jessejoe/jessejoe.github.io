@@ -8,7 +8,8 @@
 {% if personal_info.stackoverflow %}{% do contacts.append({"icon": "stackoverflow", "href": personal_info.stackoverflow.url, "text": personal_info.stackoverflow.title, "external": True}) %}{% endif %}
 
 <header class="header">
-  {% if personal_info.photo %}
+  {#- No photo in the PDFs: US resumes conventionally omit one. -#}
+  {% if personal_info.photo and not pdf %}
   <img class="header__photo" src="{{ personal_info.photo }}" alt="{{ personal_info.name }}">
   {% endif %}
   <div class="header__body">
@@ -23,10 +24,12 @@
       enough width that its text never has to wrap.
     #}
     <table class="contact-table">
-      {% for row in contacts | batch(2) %}
+      {#- four or fewer items (the summary PDF) fit on a single row -#}
+      {% set per_row = 4 if contacts | length <= 4 else 2 %}
+      {% for row in contacts | batch(per_row) %}
       <tr>
         {% for c in row %}
-        <td><a href="{{ c.href }}"{% if c.external %} target="_blank" rel="noopener"{% endif %}>{{ icon(c.icon, pdf) }}{{ c.text }}</a></td>
+        <td style="width: {{ (100 / per_row) | round(2) }}%"><a href="{{ c.href }}"{% if c.external %} target="_blank" rel="noopener"{% endif %}>{{ icon(c.icon, pdf) }}{{ c.text }}</a></td>
         {% endfor %}
       </tr>
       {% endfor %}

@@ -8,8 +8,11 @@
   {% import "partials/" ~ sec.partial as mod %}
   {% set items = content[sec.section] %}
   {% set n = 0 if pdf else (sec.preview_count | default(0)) %}
-<section class="section">
-  <h2>{{ sec.title }}</h2>
+  {#- The summary PDF runs Certifications on under Education's heading to save space. -#}
+  {% set joined = pdf and mode == "summary" and sec.section in ("education", "certificates") %}
+<section class="section{% if joined and sec.section == 'education' %} section--joined{% endif %}">
+  {% if joined and sec.section == "education" %}<h2>Education & Certifications</h2>
+  {% elif not (joined and sec.section == "certificates") %}<h2>{{ sec.title }}</h2>{% endif %}
   {% if n > 0 and items | length > n %}
     {{ mod.render(items[:n], pdf) }}
     <div class="reveal reveal--list">

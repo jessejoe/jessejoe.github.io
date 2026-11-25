@@ -15,9 +15,7 @@
     {% endfor %}
     {% if mode == "summary" and personal_info.personal_site %}
     <p class="pdf-note">
-      This is a condensed summary. Earlier roles are shown without full detail, and
-      projects, open-source contributions, talks, and recommendations are omitted.
-      For the complete résumé, see
+      Condensed summary. Full résumé with projects, open-source work, and talks at
       <a href="{{ personal_info.personal_site.url }}" target="_blank" rel="noopener">{{ personal_info.personal_site.title }}</a>.
     </p>
     {% endif %}

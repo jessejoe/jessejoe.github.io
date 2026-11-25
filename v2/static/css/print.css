@@ -1,13 +1,13 @@
 @page {
   size: Letter;
-  margin: 0.55in 0.65in;
+  margin: 0.5in 0.6in;
 }
 
-body { font-size: 10.3pt; }
+body { font-size: 10.1pt; }
 
 .page { max-width: none; padding: 0; }
 
-.header { margin-bottom: 1.1rem; padding-bottom: 1rem; }
+.header { margin-bottom: 0.75rem; padding-bottom: 0.65rem; }
 .header__photo { width: 76px; height: 76px; }
 .header__name { font-size: 1.5rem; }
 
@@ -34,7 +34,6 @@ body { font-size: 10.3pt; }
 }
 .contact-table td {
   padding: 0.18rem 0;
-  width: 50%;
 }
 .contact-table a {
   white-space: nowrap;
@@ -67,8 +66,9 @@ body { font-size: 10.3pt; }
    taller than one page, and forcing them to avoid breaking just pushes the
    whole section onto a fresh page, leaving the previous page mostly blank.
    Only the small atomic blocks below need break-inside protection. */
-.section { margin-bottom: 1.15rem; }
-.section > h2 { break-after: avoid-page; margin-bottom: 0.6rem; }
+.section { margin-bottom: 0.8rem; }
+.section--joined { margin-bottom: 0.3rem; }
+.section > h2 { break-after: avoid-page; margin-bottom: 0.5rem; }
 
 /* Same reasoning as .section above: .entry (a job) can run to a dozen
    bullets and easily exceeds a full page, so it must NOT be break-inside:
@@ -82,12 +82,14 @@ body { font-size: 10.3pt; }
 
 /* These stay atomic -- they're short (a line or two to a handful of lines)
    and always fit, so there's no whitespace cost to keeping them intact. */
-.simple-entry, .project, .contribution, .recommendation, .talk, .volunteer-entry, .skill-group {
+/* .skill-group is left out on purpose: a long group splitting across a page
+   costs nothing, while keeping it whole leaves a gap at the bottom of the page. */
+.simple-entry, .project, .contribution, .recommendation, .talk, .volunteer-entry {
   break-inside: avoid-page;
 }
 
-.entry { margin-bottom: 0.85rem; }
-.bullets li { margin-bottom: 0.2rem; }
+.entry { margin-bottom: 0.6rem; }
+.bullets li { margin-bottom: 0.14rem; }
 
 /* Skills has no links, so unlike the header/contributions fixes above this
    is just a plain layout choice: the web's one-name-per-row block (with the
@@ -95,7 +97,7 @@ body { font-size: 10.3pt; }
    width on a two- or three-word line. Print instead flows each group as
    inline, comma-separated text -- "Python (Advanced), Bash (Advanced), ..."
    -- wrapping to fill the full line. */
-.skill-group { margin-bottom: 0.55rem; }
+.skill-group { margin-bottom: 0.4rem; }
 .skill-item {
   display: inline;
   padding: 0;
@@ -103,12 +105,27 @@ body { font-size: 10.3pt; }
 .skill-item:not(:last-child)::after { content: ", "; }
 .skill-item__level::before { content: " ("; }
 .skill-item__level::after { content: ")"; }
+/* The category label runs inline too ("Languages: Python, Bash, ..."),
+   saving a line per group. */
+.skill-group__name { display: inline; margin: 0; }
+.skill-group__name::after { content: ": "; }
+
+/* Education and certifications are one line each in print:
+   "CCNA - Cisco Certified Network Associate · Cisco". */
+.simple-entry { margin-bottom: 0.3rem; }
+.simple-entry__title, .simple-entry__meta { display: inline; }
+.simple-entry__meta { font-size: inherit; }
+.simple-entry__meta::before { content: " · "; }
+/* Summary PDF: certifications (the section right after the joined Education
+   heading) run together on one line instead of one per line. */
+.section--joined + .section .simple-entry { display: inline; }
+.section--joined + .section .simple-entry:not(:last-child)::after { content: "  |  "; white-space: pre; color: var(--muted-text); }
 
 .footer { display: none; }
 
 .pdf-note {
-  margin-top: 1.5rem;
-  padding-top: 0.9rem;
+  margin-top: 0.5rem;
+  padding-top: 0.4rem;
   border-top: 1px solid var(--panel-background);
   font-size: 0.78rem;
   color: var(--muted-text);

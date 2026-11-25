@@ -2,12 +2,10 @@ name: Jesse Jarzynka
 photo: img/photo.png
 profession: Lead Infrastructure Software Engineer
 summary: >
-  Lead software engineer specializing in bare-metal infrastructure, automation, and CDN
-  operations at global scale, currently owning provisioning and configuration management
-  for the edge caching fleet behind Disney+, Hulu, and ESPN+. 20+ years across Python
-  development, SRE/DevOps, test automation, systems administration, and networking.
-  Obsessively curious, quick to ramp up on unfamiliar problems, and using AI-assisted
-  engineering to ship faster.
+  Lead infrastructure engineer with 20+ years across bare-metal provisioning, SRE/DevOps,
+  and security hardening, currently owning server provisioning for Disney's global CDN.
+  Python-first, with deep test automation and CI/CD experience. Obsessively curious and
+  quick to ramp up, using AI-assisted engineering to deliver well outside my core domain.
 mail: j@jessejoe.com
 phone: "716-222-2325"
 address:
