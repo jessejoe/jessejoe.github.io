@@ -67,28 +67,36 @@
   location: Remote
   tier: highlight
   tags: [sre-devops, leadership, infrastructure]
-  description: Maintained and managed testing lab for all of VMware Security Business Unit (Carbon Black)
+  description: "Owned the shared test lab for VMware's Security Business Unit (Carbon Black): the vSphere environment and CI/CD services (Jenkins, GitLab, Artifactory) behind thousands of test VMs per week for hundreds of engineers"
   description_bullets:
+    - text: "Co-led the lab's cross-country data center migration (Massachusetts to Washington), owning sequencing and cutover readiness so every service came up working in the new environment with almost no downtime"
+      tier: highlight
+    - text: "Automated server and service deployment with Puppet, Ansible, and containerized infrastructure as code, letting engineers spin up full operating systems for testing in seconds"
+      tier: highlight
+    - text: "Migrated lab services to on-prem Kubernetes (Tanzu/TKG)"
+      tier: standard
+    - text: "Go-to escalation point for pipeline and test-automation issues across the lab; mentored junior engineers"
+      tier: standard
     - text: Helped spearhead effort to move entire lab across the country from Massachusetts to Washington State with almost no downtime or impact to users
-      tier: highlight
+      tier: archive
     - text: Maintained large vSphere lab environment serving hundreds of engineers and thousands of VMs per week
-      tier: highlight
+      tier: archive
     - text: Maintained core services for testing including multiple Jenkins servers, GitLab, Artifactory, vSphere/vCenter, DNS/firewalls/networking, etc.
-      tier: standard
+      tier: archive
     - text: Migrated existing services to on-prem Kubernetes solutions using Tanzu (TKG)
-      tier: highlight
+      tier: archive
     - text: Helped users debug complex pipelines and automated testing workflows and handled all issues that occurred within the lab
-      tier: standard
+      tier: archive
     - text: Automated deployment of servers and services using Infrastructure as Code (IaC) and containers
-      tier: standard
+      tier: archive
     - text: Automated common tasks and monitoring using scripts and CI/CD
-      tier: standard
+      tier: archive
     - text: Automated deployment and management of servers with Puppet/Ansible
-      tier: standard
+      tier: archive
     - text: Advocated for security across VMware and proactively looked for improvements and weaknesses
-      tier: standard
+      tier: archive
     - text: Mentored and assisted junior engineers
-      tier: standard
+      tier: archive
 
 - company: Carbon Black
   link: https://www.carbonblack.com
