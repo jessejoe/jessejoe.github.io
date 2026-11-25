@@ -12,12 +12,6 @@
   partial: experience.html
   column: main
   summary: true
-- section: recommendations
-  title: Recommendations
-  partial: recommendations.html
-  column: main
-  summary: false
-  preview_count: 2
 - section: projects
   title: Projects
   partial: projects.html
@@ -40,6 +34,12 @@
   title: Volunteering
   partial: volunteering.html
   column: main
+  summary: false
+  preview_count: 2
+- section: recommendations
+  title: Recommendations
+  partial: recommendations.html
+  column: side
   summary: false
   preview_count: 2
 - section: skills
