@@ -1,3 +1,23 @@
+- name: Matt Cummings
+  role: Staff Engineer, Panther Labs
+  description: >
+    I was the first engineer to interview Jesse when he applied for a role at Carbon Black.
+    After speaking with him, I told my manager "You must hire this guy" and we did. As it
+    turned out, Jesse was even better than I had expected. Jesse is meticulous and hard
+    working but also collaborative and friendly. I could distill this down to one word,
+    he's solid. He is an exceptional engineer and one of the best Python developers I've
+    ever worked with. I would happily work with Jesse again, in any capacity.
+
+- name: Dave Garbus
+  role: SRE/DevOps Consultant
+  description: >
+    Jesse is one of the most talented and passionate engineers I have come across throughout
+    my career. His ability to quickly debug and troubleshoot problems, architect elegant
+    solutions, and patiently mentor his peers makes Jesse a rare gem in the field. I haven't
+    worked with him for a few years now, but we still keep in touch and share new ideas and
+    things we've learned along the way. I wouldn't hesitate to work with Jesse again, and
+    have certainly tried a number of times to no avail!
+
 - name: Mark Schmitt
   role: Director of SaaS Operations, Brainshark
   description: >
@@ -19,26 +39,6 @@
     team. Our automation framework needed to run in a highly secure environment and Jesse
     was part of the team that made it happen. I highly recommend Jesse, he will elevate any
     team's technical ability.
-
-- name: Matt Cummings
-  role: Staff Engineer, Panther Labs
-  description: >
-    I was the first engineer to interview Jesse when he applied for a role at Carbon Black.
-    After speaking with him, I told my manager "You must hire this guy" and we did. As it
-    turned out, Jesse was even better than I had expected. Jesse is meticulous and hard
-    working but also collaborative and friendly. I could distill this down to one word,
-    he's solid. He is an exceptional engineer and one of the best Python developers I've
-    ever worked with. I would happily work with Jesse again, in any capacity.
-
-- name: Dave Garbus
-  role: SRE/DevOps Consultant
-  description: >
-    Jesse is one of the most talented and passionate engineers I have come across throughout
-    my career. His ability to quickly debug and troubleshoot problems, architect elegant
-    solutions, and patiently mentor his peers makes Jesse a rare gem in the field. I haven't
-    worked with him for a few years now, but we still keep in touch and share new ideas and
-    things we've learned along the way. I wouldn't hesitate to work with Jesse again, and
-    have certainly tried a number of times to no avail!
 
 - name: Ray Williams
   role: ScrumMaster, Red Hat

@@ -17,6 +17,16 @@
   </script>
   <title>{{ personal_info.name }} | {{ personal_info.profession }}</title>
   {% if personal_info.summary %}<meta name="description" content="{{ personal_info.summary }}">{% endif %}
+  {#- Link preview card when the URL is shared (Slack, email, messaging apps) -#}
+  {% if personal_info.personal_site %}{% set site_url = personal_info.personal_site.url %}
+  <link rel="canonical" href="{{ site_url }}">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="{{ site_url }}">
+  <meta property="og:title" content="{{ personal_info.name }} | {{ personal_info.profession }}">
+  {% if personal_info.summary %}<meta property="og:description" content="{{ personal_info.summary }}">{% endif %}
+  {% if personal_info.photo %}<meta property="og:image" content="{{ site_url }}{{ personal_info.photo }}">{% endif %}
+  <meta name="twitter:card" content="summary">
+  {% endif %}
   {% if noindex %}<meta name="robots" content="noindex, nofollow">{% endif %}
   <link rel="icon" type="image/x-icon" href="{{ asset_prefix }}img/favicon.ico">
   <link rel="icon" type="image/png" sizes="32x32" href="{{ asset_prefix }}img/favicon-32x32.png">
