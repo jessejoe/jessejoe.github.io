@@ -1,8 +1,29 @@
 # Resume generator
 
-Builds the website + PDF resume from YAML content in `content/`. Replaces the old
-Grunt/`grunt-bake` toolchain in `../src/` (untouched for now — see "Swapping this in"
-below).
+The source for [jessejoe.com](https://jessejoe.com): one set of YAML content builds the
+website, a 2-page resume PDF, and a complete career-history PDF.
+
+**Why:** after 20+ years, a complete record is far too long for employers, but cutting it
+down means losing history. Each bullet has a tier instead. *Highlight* bullets appear
+everywhere, *standard* bullets sit behind "show more" on the site, and *archive* bullets
+keep the original wording and appear only in the career-history PDF. Targets
+(`targets/*.yaml`) build tailored variants for specific job types.
+
+**How it was built:** designed and directed by me, implemented with Claude Code. The
+design choices are mine: the tier model, the content structure, and what to keep or cut.
+I used AI for implementation and for working through WeasyPrint's PDF quirks.
+
+**Stack:** Python, Jinja2, PyYAML, WeasyPrint, Pillow.
+
+> **TODO:** move this generator into its own repository, separate from the
+> `jessejoe.github.io` site. It would get a clean history and its own README, could be
+> pinned on my GitHub profile, and links to it would land directly on the project.
+> Then update the GitHub link in `content/projects.yaml`.
+
+## Developer notes
+
+This replaces the old Grunt/`grunt-bake` toolchain in `../src/` (untouched for now; see
+"Swapping this in" below).
 
 ## Setup
 
