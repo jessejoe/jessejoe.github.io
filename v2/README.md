@@ -63,6 +63,7 @@ Everything lives in `content/*.yaml`. A few things worth knowing:
   shows *only* those, in place of its curated highlight/standard bullets -- so when
   you condense a role, move every original bullet to `archive` (including any you
   kept unchanged) and write the curated versions alongside.
+- **`experiences.yaml`** entries can carry `acquired_by: <Company>`, shown as a small "(acquired by ...)" note after the company name.
 - **`skills.yaml`** items can carry `summary: false` to stay on the website and full
   PDF but drop out of the summary PDF. The summary PDF also leaves out GitHub/Stack
   Overflow links, the photo, and earlier roles' descriptions.

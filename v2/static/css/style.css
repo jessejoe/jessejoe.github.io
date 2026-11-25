@@ -266,6 +266,7 @@ body {
 .entry__title a:hover { text-decoration: underline; }
 
 .entry__title-role { font-weight: 600; }
+.entry__acquired { font-size: 0.8rem; font-weight: 400; color: var(--muted-text); }
 .entry__company { color: var(--subheadings); font-weight: 500; }
 .entry__head--sub { margin-top: 0.05rem; }
 .entry__role {

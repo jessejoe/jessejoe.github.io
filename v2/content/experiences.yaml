@@ -1,5 +1,5 @@
 - company: The Walt Disney Company
-  link: https://dmedmedia.disney.com/
+  link: https://thewaltdisneycompany.com/
   role: Lead Product Software Engineer
   date: Aug 2022 - Present
   location: Remote
@@ -99,6 +99,7 @@
       tier: archive
 
 - company: Carbon Black
+  acquired_by: VMware
   link: https://www.carbonblack.com
   role: Senior Software Development Engineer in Test
   date: Aug 2016 - Oct 2019
@@ -181,7 +182,8 @@
       tier: archive
 
 - company: Avere Systems
-  link: https://www.averesystems.com
+  acquired_by: Microsoft
+  link: https://blogs.microsoft.com/blog/2018/01/03/microsoft-to-acquire-avere-systems-accelerating-high-performance-computing-innovation-for-media-and-entertainment-industry-and-beyond/
   role: Software QA Engineer
   date: Feb 2013 - Aug 2014
   location: Remote
@@ -198,7 +200,7 @@
     - "Test focus areas: advanced networking, installation/upgrade, management and configuration, and GUI"
 
 - company: Avere Systems
-  link: https://www.averesystems.com
+  link: https://blogs.microsoft.com/blog/2018/01/03/microsoft-to-acquire-avere-systems-accelerating-high-performance-computing-innovation-for-media-and-entertainment-industry-and-beyond/
   role: Customer Experience Engineer
   date: Jul 2011 - Feb 2013
   location: Pittsburgh, PA

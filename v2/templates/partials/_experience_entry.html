@@ -1,12 +1,12 @@
 {% from "partials/macros.html" import render_bullets %}
 {% set flatten_bullets = pdf or (entry.tier != "highlight") %}
-{% set company_html %}{% if entry.link %}<a href="{{ entry.link }}" target="_blank" rel="noopener">{{ entry.company }}</a>{% else %}<span class="entry__company">{{ entry.company }}</span>{% endif %}{% endset %}
+{% set company_html %}{% if entry.link %}<a href="{{ entry.link }}" target="_blank" rel="noopener">{{ entry.company }}</a>{% else %}<span class="entry__company">{{ entry.company }}</span>{% endif %}{% if entry.acquired_by %} <span class="entry__acquired">(acquired by {{ entry.acquired_by }})</span>{% endif %}{% endset %}
 <div class="entry">
   {% if entry.tier != "highlight" %}
   {#- Earlier roles are short (one line in the summary PDF) and their names fit,
-      so they keep a single "Role | Company ... dates" line to save space. -#}
+      so they keep a single "Company | Role ... dates" line to save space. -#}
   <div class="entry__head">
-    <div class="entry__title"><span class="entry__title-role">{{ entry.role }}</span> | {{ company_html }}</div>
+    <div class="entry__title">{{ company_html }} | <span class="entry__title-role">{{ entry.role }}</span></div>
     <div class="entry__meta">{{ entry.date }}{% if entry.location %} · {{ entry.location }}{% endif %}</div>
   </div>
   {% else %}
