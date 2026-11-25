@@ -305,17 +305,36 @@
   location: Buffalo, NY
   tier: standard
   tags: [networking, support]
+  description: "Level 2 support and pre-sales design for worldwide reseller accounts"
   description_bullets:
-    - Pre-sales infrastructure and design consultation with worldwide VAR accounts to design and configure solutions for business needs in the areas of networking, wireless, IP telephony, servers/blades, PCs, fibre channel storage, load balancing, and others
-    - Post-sales configuration and troubleshooting of Cisco networks including routers, switches/chassis, voice gateways, firewalls, IP telephony and Unified Communications, as well as Linux software deployments
-    - Maintenance, configuration, and redesign of a fully functional internal enterprise network for hundreds of users including servers, tape libraries and SAN
-    - Level 2 technician responsible for full knowledge of supported products, including escalations from level 1 technicians
-    - Training for new technicians, licensing specialists, and resellers in person or via WebEx on all areas of technology including networking, systems/servers, storage, and power
-    - Proactively identified team knowledge gaps and resolved them via group or 1-on-1 training sessions
-    - Provided feedback in multiple areas of Ingram Micro's business directly resulting in improvement of business operations, expenses, efficiency, and reliability, including in-house applications, remotely located servers and networking equipment
-    - Leader in Ingram Micro's World Class Tech Support, which is renowned worldwide as the best in distribution including consistently being voted #1 by CRN magazine and CompTIA, excelling in consistency, accuracy, and prompt response
-    - Leader of the F5 Networks team including off-site training on BIG-IP from F5 in NYC
-    - Installation and configuration of Windows Active Directory/IIS/Exchange servers
+    - text: "Designed pre-sales solutions for worldwide resellers (networking, IP telephony, servers, Fibre Channel storage, load balancing) and handled post-sales Cisco troubleshooting"
+      tier: standard
+    - text: "Formal lead and top expert of the F5 Networks support team, in a support org voted #1 in distribution by CRN and CompTIA"
+      tier: standard
+    - text: "Maintained and redesigned the internal enterprise network (servers, tape libraries, SAN) for hundreds of users"
+      tier: standard
+    - text: "Trained technicians and resellers on networking, servers, storage, and power"
+      tier: standard
+    - text: "Pre-sales infrastructure and design consultation with worldwide VAR accounts to design and configure solutions for business needs in the areas of networking, wireless, IP telephony, servers/blades, PCs, fibre channel storage, load balancing, and others"
+      tier: archive
+    - text: "Post-sales configuration and troubleshooting of Cisco networks including routers, switches/chassis, voice gateways, firewalls, IP telephony and Unified Communications, as well as Linux software deployments"
+      tier: archive
+    - text: "Maintenance, configuration, and redesign of a fully functional internal enterprise network for hundreds of users including servers, tape libraries and SAN"
+      tier: archive
+    - text: "Level 2 technician responsible for full knowledge of supported products, including escalations from level 1 technicians"
+      tier: archive
+    - text: "Training for new technicians, licensing specialists, and resellers in person or via WebEx on all areas of technology including networking, systems/servers, storage, and power"
+      tier: archive
+    - text: "Proactively identified team knowledge gaps and resolved them via group or 1-on-1 training sessions"
+      tier: archive
+    - text: "Provided feedback in multiple areas of Ingram Micro's business directly resulting in improvement of business operations, expenses, efficiency, and reliability, including in-house applications, remotely located servers and networking equipment"
+      tier: archive
+    - text: "Leader in Ingram Micro's World Class Tech Support, which is renowned worldwide as the best in distribution including consistently being voted #1 by CRN magazine and CompTIA, excelling in consistency, accuracy, and prompt response"
+      tier: archive
+    - text: "Leader of the F5 Networks team including off-site training on BIG-IP from F5 in NYC"
+      tier: archive
+    - text: "Installation and configuration of Windows Active Directory/IIS/Exchange servers"
+      tier: archive
 
 - company: Cyber Source
   role: Admin/System Builder/Web Developer
@@ -323,10 +342,21 @@
   location: Buffalo, NY
   tier: standard
   tags: [infrastructure, web]
+  description: "Local computer business: custom-built PCs, repair, dial-up internet, and web and email hosting"
   description_bullets:
-    - Linux systems administrator including configuration and regular maintenance of production e-mail, web, and backup servers
-    - Website authoring and maintenance
-    - Linux desktop installer including configuration of end-user-ready Linux machines for home or office use including VMware Workstation, Server, and Player
-    - Configuration and installation of medium-sized office networks (LAN/WAN), including on-site calls
-    - Building complete systems/servers unsupervised
-    - Repairing and troubleshooting software and hardware errors of desktops/laptops
+    - text: "Administered the production Linux email, web, and backup servers behind the company's hosting and dial-up customers, and built customer websites"
+      tier: standard
+    - text: "Hand-built custom systems and servers, and installed office networks (LAN/WAN)"
+      tier: standard
+    - text: "Linux systems administrator including configuration and regular maintenance of production e-mail, web, and backup servers"
+      tier: archive
+    - text: "Website authoring and maintenance"
+      tier: archive
+    - text: "Linux desktop installer including configuration of end-user-ready Linux machines for home or office use including VMware Workstation, Server, and Player"
+      tier: archive
+    - text: "Configuration and installation of medium-sized office networks (LAN/WAN), including on-site calls"
+      tier: archive
+    - text: "Building complete systems/servers unsupervised"
+      tier: archive
+    - text: "Repairing and troubleshooting software and hardware errors of desktops/laptops"
+      tier: archive
