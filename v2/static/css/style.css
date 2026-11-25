@@ -110,6 +110,7 @@ body {
 
 .contact-list a, .contact-list span {
   display: inline-flex;
+  white-space: nowrap;
   align-items: center;
   gap: 0.35rem;
   color: var(--subheadings);
@@ -384,12 +385,22 @@ body {
 .contribution__links a:hover { color: var(--accent); }
 
 /* ---- recommendations ---- */
-.recommendation { margin-bottom: 1.1rem; font-size: 0.86rem; }
+/* The accent bar spans quote + name, so each attribution clearly belongs to
+   the quote above it. */
+.recommendation {
+  margin-bottom: 1.1rem;
+  font-size: 0.86rem;
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--accent);
+}
 .recommendation:last-child { margin-bottom: 0; }
-.recommendation__quote { color: var(--subheadings); font-style: italic; }
+/* margin: 0 matters: the <p>'s default margins collapse between visible
+   items but not into the clipped "show more" area, which doubled that gap. */
+.recommendation__quote { margin: 0; color: var(--subheadings); font-style: italic; }
 .recommendation__quote::before { content: "\201C"; }
 .recommendation__quote::after { content: "\201D"; }
-.recommendation__attribution { margin-top: 0.3rem; font-weight: 700; font-size: 0.8rem; }
+.recommendation__attribution { margin-top: 0.35rem; font-weight: 700; font-size: 0.8rem; }
+.recommendation__attribution::before { content: "\2014\00a0"; font-weight: 400; }
 .recommendation__attribution span { font-weight: 500; color: var(--muted-text); }
 
 /* ---- talks / volunteering ---- */

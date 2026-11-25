@@ -2,9 +2,10 @@
 {% set flatten_bullets = pdf or (entry.tier != "highlight") %}
 {% set company_html %}{% if entry.link %}<a href="{{ entry.link }}" target="_blank" rel="noopener">{{ entry.company }}</a>{% else %}<span class="entry__company">{{ entry.company }}</span>{% endif %}{% if entry.acquired_by %} <span class="entry__acquired">(acquired by {{ entry.acquired_by }})</span>{% endif %}{% endset %}
 <div class="entry">
-  {% if entry.tier != "highlight" %}
-  {#- Earlier roles are short (one line in the summary PDF) and their names fit,
-      so they keep a single "Company | Role ... dates" line to save space. -#}
+  {% if pdf and entry.tier != "highlight" %}
+  {#- In the PDFs, earlier roles keep a single "Company | Role ... dates" line to
+      save space (their names fit the full page width). The website's narrower
+      column uses the stacked header for every role. -#}
   <div class="entry__head">
     <div class="entry__title">{{ company_html }} | <span class="entry__title-role">{{ entry.role }}</span></div>
     <div class="entry__meta">{{ entry.date }}{% if entry.location %} · {{ entry.location }}{% endif %}</div>
