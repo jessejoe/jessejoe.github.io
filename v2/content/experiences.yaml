@@ -1,36 +1,64 @@
-- company: Disney Streaming
+- company: The Walt Disney Company
   link: https://dmedmedia.disney.com/
   role: Lead Product Software Engineer
   date: Aug 2022 - Present
   location: Remote
   tier: highlight
   tags: [python, leadership, streaming-video, sre-devops, infrastructure]
-  description: Lead engineer on the Content Distribution & Origin team, owning bare-metal provisioning and configuration management for Disney's in-house CDN (customer-facing and upstream caching layers) serving Disney+, Hulu, and ESPN+
+  description: Lead engineer owning bare-metal provisioning and configuration management for Disney's in-house CDN, serving Disney+, Hulu, and ESPN+
   description_bullets:
+    - text: "Led the global migration of all caching servers to in-house software and a current OS, replacing a commercial vendor and saving millions per year"
+      tier: highlight
+    - text: "Led provisioning for the CDN's first POPs embedded in a third-party ISP, saving millions per year in CDN costs"
+      tier: highlight
+    - text: "Re-architected server deployment from kickstart and 1-2 hour Ansible runs to immutable bootc images on a custom signed kernel, fully encrypted and locked down, so servers can run securely inside third-party networks"
+      tier: highlight
+    - text: "Built the bare-metal provisioning pipeline (Foreman, Ansible, Python) that unified several teams' processes and cut cluster builds from 2-3 weeks to hours, then made it self-service"
+      tier: standard
+    - text: "Top 10% of Claude Code users company-wide; AI lets me work well outside my core domain, from secure boot and drive encryption to a NIST disk-sanitization toolkit built in days, saving hundreds of engineering hours"
+      tier: highlight
+    - text: "Team Python expert and go-to reviewer; mentor engineers on Ansible, Foreman, and provisioning, and established the team's AI workflows"
+      tier: standard
+    - text: "Reduced upgrade and maintenance risk with pre-deployment validation of each site's network, DHCP, and access config (catching misconfigurations weeks early) and a BGP-based drain tool for zero-impact server maintenance"
+      tier: standard
+    - text: "Resolved government-mandated security audit findings weeks ahead of the deadline by upgrading caching, routing, and admin servers"
+      tier: standard
+    - text: "Rewrote bare-metal server deployment from the ground up, developed with AI. Legacy flow: ship servers to Disney-controlled or co-located sites, configure them with automated OOB/BMC scripts, register them in Foreman with the management NIC defined, iPXE-boot a kickstart install, reboot, then provision everything else from the bare OS with 1-2 hour Ansible plays over SSH"
+      tier: archive
+    - text: "Replaced it with bootc container-based OS images pulled from a private registry, on a custom LTS kernel we patch on our own schedule and sign ourselves"
+      tier: archive
+    - text: "Locked servers down end to end: TPM-bound disk encryption tied to the Secure Boot state, signed kernels, modules, and images, firmware and bootloader protections, and self-encrypting drives for data at rest. The boot chain is verified at build time, so a routine update can't lock a server out of its encrypted disks"
+      tier: archive
+    - text: "Consistency and auditability: every server runs the exact image digest that staging approved, byte for byte, with no package drift or failed plays. bootc status answers 'what's on this server?', so CVE scanning and package inventory can run once against the image in the registry instead of on every server"
+      tier: archive
+    - text: "Safer change: atomic upgrades staged and applied at the next safe reboot, with the previous image kept for rollback; most changes are small layer pulls; canary rollouts by pinning servers to a digest or having them follow a tag; problems caught at build time instead of at deploy. The OS is read-only and resets on reboot (only /etc and /var persist). A repave is just the image plus a small per-server settings file"
+      tier: archive
+    - text: "Purpose: ship hardened caching servers into third-party CDN and ISP networks in regions with few presence options, putting cache closer to customers anywhere, securely; also designed to replace the legacy process for Disney's own servers"
+      tier: archive
     - text: Co-led the worldwide upgrade of all customer-facing and upstream caching servers to a current OS and in-house caching software, replacing a commercial vendor and saving millions per year in licensing
-      tier: highlight
+      tier: archive
     - text: Built a bare-metal provisioning pipeline (Foreman, Ansible, Python) unifying several teams' processes, cutting cluster provisioning from 2-3 weeks to hours
-      tier: highlight
+      tier: archive
     - text: Top 10% of Claude Code users company-wide; established the team's AI-assisted workflows (spec-driven development, AI agents) to ship infrastructure tooling faster and solve problems beyond my core domain
-      tier: highlight
+      tier: archive
     - text: Led provisioning for the in-house CDN's first POPs embedded in a third-party ISP, running our own DNS and admin servers on infrastructure we don't control, saving millions per year in CDN costs
-      tier: highlight
+      tier: archive
     - text: Provisioning lead for regional hardware refreshes; automated Redfish BIOS setup and LLDP-based host config, and wrote a custom iPXE bootloader for UEFI-only servers, turning a multi-team hand-off into a self-service script
-      tier: highlight
+      tier: archive
     - text: Built a NIST SP 800-88 disk-sanitization toolkit (crypto-erase over PXE) in days, wiping hundreds of drives across retired sites with zero failures and a full audit trail
-      tier: highlight
+      tier: archive
     - text: Built pre-deployment validation of each site's network, DHCP, and access config, catching misconfigurations weeks before upgrades
-      tier: standard
+      tier: archive
     - text: Resolved findings from a government-mandated security audit by upgrading caching software, routing software, and admin servers, weeks ahead of the deadline
-      tier: standard
+      tier: archive
     - text: Led on-site cabling and hardware fixes with network and facilities teams to migrate all dev and staging environments to a new data center with minimal downtime
-      tier: standard
+      tier: archive
     - text: Developed a maintenance tool to drain caching servers without user impact via routing and monitoring software and BGP, and led its pytest automation
-      tier: standard
+      tier: archive
     - text: Root-caused and fixed a DNS failure that took several upstream caching clusters offline
-      tier: standard
+      tier: archive
     - text: Team Python expert and go-to reviewer; mentor engineers on Ansible, Foreman, and provisioning tooling
-      tier: standard
+      tier: archive
 
 - company: VMware
   link: https://www.vmware.com

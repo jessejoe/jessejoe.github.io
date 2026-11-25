@@ -24,9 +24,16 @@
 
 - category: Bare-Metal & Data Center
   skills:
-    - {name: "Provisioning (Foreman, PXE/iPXE, UEFI)"}
+    - {name: "Provisioning (Foreman, Kickstart, PXE/iPXE, UEFI)"}
+    - {name: "Image-based OS (bootc on Rocky Linux/RHEL, OCI images) & custom Linux kernel builds"}
     - {name: "Out-of-band management (Redfish, IPMI)"}
     - {name: "Server hardware (Dell, consumer to enterprise)"}
+
+- category: Security & Hardening
+  skills:
+    - {name: "Secure Boot & TPM 2.0 (measured boot, PCR binding)"}
+    - {name: "Signed kernels, modules & container images"}
+    - {name: "Disk encryption (LUKS, Opal SED)"}
     - {name: "Data sanitization (NIST SP 800-88)"}
 
 - category: CDN & Networking
@@ -40,7 +47,7 @@
   skills:
     - {name: "Configuration Management (Ansible, Puppet, Chef, Salt)"}
     - {name: "Containerization/Orchestration (Docker, Kubernetes, Tanzu/TKG)"}
-    - {name: "CI/CD (Jenkins, GitLab CI)"}
+    - {name: "CI/CD & artifacts (Jenkins, GitLab CI, Artifactory)"}
     - {name: "AWS (EC2, S3, Lambda, etc.)"}
     - {name: "Virtualization (VMware vCenter/ESXi, Hyper-V)"}
     - {name: "Web Servers (Apache, NGINX)"}
