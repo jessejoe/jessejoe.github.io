@@ -189,13 +189,11 @@
   location: Remote
   tier: standard
   tags: [testing-qa, networking]
-  description: "QA for Avere's NAS caching appliances, focused on networking, install/upgrade, management, and GUI"
+  description: "QA for Avere's NAS caching appliances"
   description_bullets:
-    - text: "Built the Selenium web testing framework for cross-browser GUI automation"
+    - text: "Built the Selenium framework for cross-browser GUI automation"
       tier: standard
-    - text: "Wrote test automation and test plans for advanced networking, installation/upgrade, and configuration, verifying features before ship"
-      tier: standard
-    - text: "Worked with developers to find, fix, and verify bugs, and pushed usability improvements"
+    - text: "Wrote test automation and test plans for networking, install/upgrade, and configuration"
       tier: standard
     - text: "Responsible for writing software automation for testing and debugging Avere products"
       tier: archive
@@ -219,15 +217,13 @@
   location: Pittsburgh, PA
   tier: standard
   tags: [networking, support]
-  description: "Support engineer for enterprise customers running Avere appliances in complex network and storage environments"
+  description: "Enterprise support for Avere appliances in complex network and storage environments"
   description_bullets:
-    - text: "Root-caused customer issues end to end, using packet captures, logs, and OS debugging, and isolated problems outside the product (switching, routing, network bottlenecks, back-end storage)"
+    - text: "Root-caused customer issues end to end (packet captures, logs, OS debugging), including problems outside the product in switching, routing, and back-end storage"
       tier: standard
-    - text: "Worked directly with customers on everything from configuration to complex performance and network/storage troubleshooting, reproducing issues in-house to give engineering actionable data"
+    - text: "Worked directly with customers from setup to performance troubleshooting, reproducing issues in-house for engineering, and wrote tools for configuration and data analysis"
       tier: standard
-    - text: "Wrote tools and scripts for customer configuration, data analysis, and visualization"
-      tier: standard
-    - text: "Trained new engineers, interviewed candidates, and covered a 24x7 on-call rotation"
+    - text: "Trained new engineers, interviewed candidates, and covered 24x7 on-call"
       tier: standard
     - text: "Required to be resourceful and efficient in order to solve issues with minimal training or documentation"
       tier: archive
@@ -259,19 +255,17 @@
   location: Buffalo, NY
   tier: standard
   tags: [infrastructure, support]
-  description: "One of two on-site admins for a regional dial-up ISP and hosting provider's 300+ server infrastructure"
+  description: "On-site admin (one of two) for a dial-up ISP and hosting provider's 300+ servers"
   description_bullets:
-    - text: "Ran a power audit showing virtualization could save $13-15k per year, then built the VMware ESXi environment and led the physical-to-virtual migration, including hand-converting servers on unsupported hardware"
+    - text: "Found $13-15k/year in power savings through a power audit, then built the VMware ESXi environment and led the physical-to-virtual migration"
       tier: standard
-    - text: "Built from scratch the thin-client (LTSP) system that ran the entire call center, reusing aging desktops across shared servers instead of buying new machines and giving full control over agent access"
+    - text: "Built from scratch the thin-client (LTSP) system that ran the entire call center on reused desktops, avoiding new hardware purchases"
       tier: standard
-    - text: "Migrated the customer database to new hardware with replication and tuned InnoDB, improving performance up to 500% with under 3 hours of downtime"
+    - text: "Migrated the customer database to replicated, tuned MySQL on new hardware: up to 500% faster with under 3 hours of downtime"
       tier: standard
-    - text: "Rebuilt webmail with a load-balanced front end and server-side filtering for 250,000+ customers, without disrupting email delivery"
+    - text: "Rebuilt load-balanced webmail with server-side filtering for 250,000+ customers, with no delivery disruption"
       tier: standard
-    - text: "Improved reliability with RAID on core servers and a custom Nagios monitoring rollout; kept servers patched and compliant with Trustwave audits"
-      tier: standard
-    - text: "Hardware lead: built and troubleshot hundreds of servers across many vendors, trusted with full physical and system access, and covered on-call and off-hours maintenance windows"
+    - text: "Hardware and reliability lead: built and troubleshot hundreds of multi-vendor servers, added RAID and custom Nagios monitoring, and kept systems patched and Trustwave-compliant"
       tier: standard
     - text: "One of only two local admins who were responsible for all server hardware installation, troubleshooting, and maintenance, including being trusted with full security access to all buildings, hardware, and software"
       tier: archive
