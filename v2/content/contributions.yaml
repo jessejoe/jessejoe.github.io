@@ -2,7 +2,7 @@
 # and picks the icon (no more hand-embedded <i> markup like the old JSON).
 - name: linux-nfs
   lang: C
-  description: Caching bug in the readdirplus operation in the NFS client of the Linux kernel
+  description: "NFSv3 client regression that discarded readdirplus cookies; traced it to the exact commit by building kernels on either side, and the commit's author confirmed the cause"
   links:
     - {type: bug, url: "https://www.spinics.net/lists/linux-nfs/msg34682.html"}
     - {type: bug, url: "https://www.spinics.net/lists/linux-nfs/msg34729.html"}
