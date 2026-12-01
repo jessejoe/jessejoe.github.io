@@ -103,6 +103,7 @@ body { font-size: 10.1pt; }
 /* The category label runs inline too ("Languages: Python, Bash, ..."),
    saving a line per group. */
 .skill-group__name { display: inline; margin: 0; }
+.bullets strong { font-weight: 700; color: var(--body-text); }
 .skill-group__name::after { content: ": "; }
 
 /* Education and certifications are one line each in print:

@@ -1,9 +1,11 @@
 """Jinja2 rendering for the web (index.html) and print (print.html) templates."""
 
+import re
 import urllib.parse
 from pathlib import Path
 
 from jinja2 import Environment, FileSystemLoader
+from markupsafe import Markup, escape
 
 TEMPLATES_DIR = Path(__file__).parent / "templates"
 
@@ -34,6 +36,13 @@ def _icon_data_uri(name, color):
     return "data:image/svg+xml," + urllib.parse.quote(svg)
 
 
+def _emphasis(text):
+    """Escapes `text`, then turns **double-asterisk** spans into <strong>. Used on
+    bullets so key results (dollar figures, before/after times) can be bolded
+    from the YAML without allowing arbitrary HTML."""
+    return Markup(re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", str(escape(text))))
+
+
 def make_env(icon_color="#5B6B7A"):
     env = Environment(
         loader=FileSystemLoader(str(TEMPLATES_DIR)),
@@ -43,6 +52,7 @@ def make_env(icon_color="#5B6B7A"):
         extensions=["jinja2.ext.do"],
     )
     env.globals["icon_data_uri"] = lambda name: _icon_data_uri(name, icon_color)
+    env.filters["emph"] = _emphasis
     return env
 
 
