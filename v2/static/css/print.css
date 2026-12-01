@@ -3,7 +3,17 @@
   margin: 0.5in 0.6in;
 }
 
-body { font-size: 10.1pt; }
+/* The PDFs bundle Source Sans 3 (SIL Open Font License, from Google Fonts) so
+   they look the same whatever machine builds them; otherwise WeasyPrint falls
+   back to the system sans (Helvetica on macOS, an Arial clone on Linux). It's
+   also narrower than Arial, which buys room for slightly larger text. */
+@font-face { font-family: "Source Sans 3"; font-weight: 400; src: url("../fonts/source-sans-3-400.woff"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 600; src: url("../fonts/source-sans-3-600.woff"); }
+@font-face { font-family: "Source Sans 3"; font-weight: 700; src: url("../fonts/source-sans-3-700.woff"); }
+
+/* Text sizes are in rem, so the root size scales the whole page (16px is the default). */
+html { font-size: 16.8px; }
+body { font-size: 10.1pt; font-family: "Source Sans 3", sans-serif; }
 
 .page { max-width: none; padding: 0; }
 
@@ -103,6 +113,9 @@ body { font-size: 10.1pt; }
 /* The category label runs inline too ("Languages: Python, Bash, ..."),
    saving a line per group. */
 .skill-group__name { display: inline; margin: 0; }
+/* Same size as the skills after it, in the body color, so each group's label
+   reads as the start of its line instead of a small gray tag. */
+.skill-group__name { font-size: 0.82rem; color: var(--body-text); }
 .bullets strong { font-weight: 700; color: var(--body-text); }
 .skill-group__name::after { content: ": "; }
 
@@ -120,6 +133,11 @@ body { font-size: 10.1pt; }
 /* Darker than the web's muted gray: the summary and role descriptions must stay
    legible when the PDF is printed or run through an applicant tracking system. */
 .header__summary, .entry__desc { color: #3E4955; }
+
+/* One-line headers for earlier roles: the role matches the gray of the stacked
+   role lines above it, and the separator recedes. */
+.entry__title-role { color: var(--subheadings); font-size: 0.9rem; }
+.entry__sep { color: var(--muted-text); font-weight: 400; }
 
 .entry--earlier { font-size: 0.87rem; margin-top: 0.2rem; }
 .entry--earlier__label { font-weight: 700; color: var(--heading); }

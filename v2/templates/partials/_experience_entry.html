@@ -7,7 +7,7 @@
       save space (their names fit the full page width). The website's narrower
       column uses the stacked header for every role. -#}
   <div class="entry__head">
-    <div class="entry__title">{{ company_html }} | <span class="entry__title-role">{{ entry.role }}</span></div>
+    <div class="entry__title">{{ company_html }} <span class="entry__sep">|</span> <span class="entry__title-role">{{ entry.role }}</span></div>
     <div class="entry__meta">{{ entry.date }}{% if entry.location %} · {{ entry.location }}{% endif %}</div>
   </div>
   {% else %}
