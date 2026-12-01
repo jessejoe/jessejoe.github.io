@@ -13,9 +13,16 @@
     {% for sec in sections if content.get(sec.section) %}
       {% include "partials/section_wrapper.html" %}
     {% endfor %}
+    {% if mode == "summary" and personal_info.open_source_summary %}
+    {% set gh = (personal_info.github or [none])[0] %}
+    <section class="section">
+      <h2>Open Source</h2>
+      <p class="oss-line">{{ personal_info.open_source_summary }}{% if gh %} at <a href="{{ gh.url }}" target="_blank" rel="noopener">{{ gh.title }}</a>{% endif %}.</p>
+    </section>
+    {% endif %}
     {% if mode == "summary" and personal_info.personal_site %}
     <p class="pdf-note">
-      Condensed summary. Full résumé with projects, open-source work, and talks at
+      Projects, talks, and complete career history at
       <a href="{{ personal_info.personal_site.url }}" target="_blank" rel="noopener">{{ personal_info.personal_site.title }}</a>.
     </p>
     {% endif %}

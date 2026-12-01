@@ -6,6 +6,10 @@
 {% for entry in shown_entries %}
   {% include "partials/_experience_entry.html" %}
 {% endfor %}
+{#- Summary PDF only: the oldest roles as one undated sentence (see filtering.py). -#}
+{% if pdf and earlier_roles %}
+<p class="entry entry--earlier"><span class="entry--earlier__label">Earlier:</span> {{ earlier_roles | join("; ") }}.</p>
+{% endif %}
 
 {% if not pdf and standard_entries %}
 <div class="reveal reveal--entries">

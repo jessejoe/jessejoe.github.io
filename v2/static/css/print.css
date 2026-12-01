@@ -117,6 +117,15 @@ body { font-size: 10.1pt; }
 .section--joined + .section .simple-entry { display: inline; }
 .section--joined + .section .simple-entry:not(:last-child)::after { content: "  |  "; white-space: pre; color: var(--muted-text); }
 
+/* Darker than the web's muted gray: the summary and role descriptions must stay
+   legible when the PDF is printed or run through an applicant tracking system. */
+.header__summary, .entry__desc { color: #3E4955; }
+
+.entry--earlier { font-size: 0.87rem; margin-top: 0.2rem; }
+.entry--earlier__label { font-weight: 700; color: var(--heading); }
+.oss-line { font-size: 0.87rem; margin: 0; }
+.oss-line a { color: var(--heading); font-weight: 600; }
+
 .footer { display: none; }
 
 .pdf-note {

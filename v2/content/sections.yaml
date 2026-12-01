@@ -56,7 +56,7 @@
   title: Certifications & Training
   partial: certificates.html
   column: side
-  summary: true
+  summary: false
 - section: languages
   title: Languages
   partial: languages.html

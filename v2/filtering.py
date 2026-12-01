@@ -46,14 +46,31 @@ def apply_tier_mode(content, sections_meta, mode):
                 e["description_bullets"] = []
                 e.pop("description", None)
 
-    # Profile links (GitHub, Stack Overflow) stay on the website and full PDF only.
-    for key in ("github", "stackoverflow"):
-        content["personal_info"].pop(key, None)
+    # The summary PDF keeps only the first (personal) GitHub profile; the work
+    # accounts and Stack Overflow stay on the website and full PDF.
+    info = content["personal_info"]
+    info.pop("stackoverflow", None)
+    if info.get("github"):
+        info["github"] = info["github"][:1]
 
-    # A skill marked `summary: false` is kept everywhere except the summary PDF.
+    # The oldest roles (those with a `summary_line`) collapse into one
+    # undated "Earlier:" sentence after the dated roles, rendered by experience.html.
+    if "experiences" in content:
+        earlier = [e for e in content["experiences"] if e.get("summary_line")]
+        content["experiences"] = [e for e in content["experiences"] if not e.get("summary_line")]
+        content["earlier_roles"] = [e["summary_line"] for e in earlier]
+
+    # Graduation years add nothing for an experienced hire, so the 2-page resume omits them.
+    for e in content.get("education", []):
+        e.pop("date", None)
+
+    # A skill marked `summary: false` is kept everywhere except the summary PDF,
+    # which also drops proficiency levels to keep each group to a line or two.
     if "skills" in content:
         for group in content["skills"]:
             group["skills"] = [s for s in group["skills"] if s.get("summary", True)]
+            for s in group["skills"]:
+                s.pop("level", None)
         content["skills"] = [g for g in content["skills"] if g["skills"]]
 
     return content
