@@ -48,7 +48,7 @@ def build_one(env, content, sections_meta, theme, *, out_dir, modes, page_size, 
             print_html = render.render_print(env, pdf_content, sections_meta, theme, mode)
             pdf_module.render_pdf(print_html, out_dir / filename, page_size=page_size)
             print(f"  wrote {out_dir / filename}")
-            pdf_links.append({"label": PDF_LABELS[mode], "href": filename})
+            pdf_links.append({"label": PDF_LABELS[mode], "href": filename, "mode": mode})
 
     html = render.render_web(
         env, content, sections_meta, theme,
