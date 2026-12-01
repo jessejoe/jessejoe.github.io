@@ -1,61 +1,61 @@
-- category: AI-Assisted Engineering
-  skills:
-    - {name: "Agentic development (Claude Code, Claude Desktop, GitHub Copilot)"}
-    - {name: "Claude models via AWS Bedrock"}
-    - {name: "Spec-driven development & context engineering (reusable skills, project memory)"}
-    - {name: "Multi-agent workflows (subagents, parallel agents)"}
-    - {name: "Sandboxed agent execution (containerized, network-restricted)"}
-    - {name: "MCP tool integrations"}
-    - {name: "Team AI workflow design & adoption"}
-
-- category: Languages
-  skills:
-    - {name: Python, level: Advanced}
-    - {name: Bash, level: Advanced}
-    - {name: PowerShell, level: Intermediate}
-    - {name: HTML5 / CSS, level: Intermediate, summary: false}
-    - {name: JavaScript, level: Basic, summary: false}
-
-- category: Operating Systems
-  skills:
-    - {name: Linux, level: Advanced}
-    - {name: Windows, level: Experienced}
-    - {name: macOS, level: Experienced, summary: false}
-
+# Order matters: the most relevant groups for infrastructure roles come first.
+# `summary: false` keeps an item on the website and full PDF but out of the 2-page resume.
 - category: Bare-Metal & Data Center
   skills:
     - {name: "Provisioning (Foreman, Kickstart, PXE/iPXE, UEFI)"}
-    - {name: "Image-based OS (bootc on Rocky Linux/RHEL, OCI images) & custom Linux kernel builds"}
+    - {name: "Image-based OS (bootc, OCI images) & custom Linux kernel builds"}
     - {name: "Out-of-band management (Redfish, IPMI)"}
-    - {name: "Server hardware (Dell, consumer to enterprise)"}
+    - {name: "Server hardware, cabling & on-site diagnostics"}
 
-- category: Security & Hardening
+- category: Server Security & Hardening
   skills:
     - {name: "Secure Boot & TPM 2.0 (measured boot, PCR binding)"}
     - {name: "Signed kernels, modules & container images"}
     - {name: "Disk encryption (LUKS, Opal SED)"}
+    - {name: "OS lockdown (read-only images, SELinux)"}
     - {name: "Data sanitization (NIST SP 800-88)"}
 
-- category: CDN & Networking
+- category: Systems & Languages
   skills:
-    - {name: "Varnish Cache"}
-    - {name: "Apache Traffic Control (Traffic Router/Monitor)"}
-    - {name: "DNS, DHCP, BGP (BIRD), LLDP"}
-    - {name: "Packet analysis & firewalls (tcpdump, Wireshark)"}
+    - {name: "Linux (RHEL/Rocky/CentOS, Ubuntu/Debian, and most other distros; systemd)"}
+    - {name: "Python (pytest)", level: Advanced}
+    - {name: Bash, level: Advanced}
+    - {name: PowerShell, level: Intermediate}
+    - {name: Windows, level: Experienced}
+    - {name: macOS, level: Experienced, summary: false}
+    - {name: HTML5 / CSS, level: Intermediate, summary: false}
+    - {name: JavaScript, level: Basic, summary: false}
 
 - category: Infrastructure & DevOps
   skills:
-    - {name: "Configuration Management (Ansible, Puppet, Chef, Salt)"}
-    - {name: "Containerization/Orchestration (Docker, Kubernetes, Tanzu/TKG)"}
+    - {name: "Infrastructure as code & config management (Terraform, Ansible/AWX, Puppet, Chef, Salt)"}
+    - {name: "Containers (Docker, Kubernetes, Tanzu/TKG)"}
     - {name: "CI/CD & artifacts (Jenkins, GitLab CI, Artifactory)"}
-    - {name: "AWS (EC2, S3, Lambda, etc.)"}
-    - {name: "Virtualization (VMware vCenter/ESXi, Hyper-V)"}
-    - {name: "Web Servers (Apache, NGINX)"}
-    - {name: "Graylog / ELK (Elasticsearch, Logstash, Kibana)"}
-    - {name: "Storage Networking (SAN, NFS, SMB, NAS)", summary: false}
-    - {name: "MySQL, PostgreSQL"}
-    - {name: "Git / GitHub / GitLab"}
+    - {name: "AWS (EC2, S3, Lambda)"}
+    - {name: "Virtualization (VMware vSphere/ESXi, Hyper-V)"}
+    - {name: "Test automation (unit, integration, end-to-end; Selenium, Appium)", summary: false}
+    - {name: "Web servers (Apache, NGINX)", summary: false}
+    - {name: "MySQL, PostgreSQL", summary: false}
+    - {name: "Storage networking (SAN, NFS, SMB, NAS)", summary: false}
+    - {name: "Git / GitHub / GitLab", summary: false}
 
-- category: Testing & Quality
+- category: Observability & Operations
   skills:
-    - {name: "Automated testing (pytest; unit, integration, end-to-end)"}
+    - {name: "Monitoring (Grafana, Datadog, Nagios)"}
+    - {name: "Logging (Graylog, ELK)"}
+    - {name: "On-call, incident response & root-cause analysis"}
+
+- category: CDN & Networking
+  skills:
+    - {name: "Varnish Cache, Apache Traffic Control"}
+    - {name: "DNS, DHCP, BGP (BIRD), LLDP"}
+    - {name: "Load balancing (F5 BIG-IP, HAProxy)"}
+    - {name: "Packet analysis (tcpdump, Wireshark)"}
+
+- category: AI-Assisted Engineering
+  skills:
+    - {name: "Agentic development (Claude Code, GitHub Copilot, Claude via AWS Bedrock)"}
+    - {name: "Spec-driven development & context engineering"}
+    - {name: "Multi-agent workflows & MCP integrations"}
+    - {name: "Sandboxed agent execution (containerized, network-restricted)", summary: false}
+    - {name: "Team AI workflow design & adoption", summary: false}
