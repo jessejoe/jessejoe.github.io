@@ -5,7 +5,7 @@
   location: Remote
   tier: highlight
   tags: [python, leadership, streaming-video, sre-devops, infrastructure]
-  description: Bare-metal provisioning and configuration management for Disney's in-house CDN (Disney+, Hulu, ESPN+)
+  description: "Bare-metal provisioning and configuration management for Disney's in-house CDN: 500+ servers in 16 countries serving Disney+, Hulu, and ESPN+"
   description_bullets:
     - text: "Led the worldwide migration of every caching server to in-house software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
       tier: highlight
@@ -21,10 +21,10 @@
       tier: highlight
     - text: "Resolved government-mandated security audit findings weeks ahead of the deadline"
       tier: highlight
-    - text: "Team Python expert and go-to reviewer; mentor engineers on Ansible, Foreman, and provisioning, and established the team's spec-driven AI workflows"
-      tier: standard
-    - text: "Reduced upgrade and maintenance risk with pre-deployment validation of each site's network, DHCP, and access config (catching misconfigurations weeks early) and a BGP-based drain tool for zero-impact server maintenance"
-      tier: standard
+    - text: "Built pre-upgrade site validation that caught misconfigurations weeks early and a zero-impact BGP drain tool"
+      tier: highlight
+    - text: "Team Python expert and standout code reviewer; mentor engineers on Ansible, Foreman, and provisioning"
+      tier: highlight
     - text: "Rewrote bare-metal server deployment from the ground up, developed with AI. Legacy flow: ship servers to Disney-controlled or co-located sites, configure them with automated OOB/BMC scripts, register them in Foreman with the management NIC defined, iPXE-boot a kickstart install, reboot, then provision everything else from the bare OS with 1-2 hour Ansible plays over SSH"
       tier: archive
     - text: "Replaced it with bootc container-based OS images pulled from a private registry, on a custom LTS kernel we patch on our own schedule and sign ourselves"
@@ -69,9 +69,9 @@
   location: Remote
   tier: highlight
   tags: [sre-devops, leadership, infrastructure]
-  description: "Owned the Security Business Unit's shared test lab (vSphere, Jenkins, GitLab, Artifactory), running thousands of test VMs per week for hundreds of engineers"
+  description: "Owned the Security Business Unit's shared test lab (vSphere, Jenkins, GitLab, Artifactory), running thousands of test VMs a week for hundreds of engineers"
   description_bullets:
-    - text: "Owned sequencing and cutover for the lab's cross-country data center migration, with almost no downtime"
+    - text: "Drove sequencing and cutover for the lab's cross-country data center migration, with almost no downtime"
       tier: highlight
     - text: "Automated deployment with Puppet, Ansible, and containers, so engineers spin up full test systems in seconds"
       tier: highlight
@@ -112,7 +112,7 @@
   description_bullets:
     - text: "Architected the sensor's pytest framework: hundreds of tests across Windows, Linux, and macOS in Jenkins"
       tier: highlight
-    - text: "Drove the shift from manual to automated testing in full-cycle CI/CD, steadily cutting manual test hours"
+    - text: "Drove the shift from manual to automated testing in full-cycle CI/CD, freeing tester time and widening coverage"
       tier: highlight
     - text: "Built log aggregation (Graylog, Elasticsearch) that flagged anomalous test-run logs, catching bugs early"
       tier: highlight
@@ -152,13 +152,13 @@
   description_bullets:
     - text: "Authored the Python test framework (Selenium, Appium, REST/GraphQL) adopted by dozens of teams"
       tier: highlight
-    - text: "Built hundreds of automated tests and CI pipelines, significantly speeding up web and mobile releases"
+    - text: "Built hundreds of automated tests and CI pipelines for faster releases; helped run AWS infrastructure on call"
       tier: highlight
     - text: "Co-led the Security Guild; trusted interviewer from intern to VP level, helping hire dozens"
       tier: highlight
     - text: "Contributed upstream fixes to Appium and bug reports to Selenium"
       tier: standard
-    - text: "Helped maintain AWS infrastructure (on-call); reviewed code and mentored new engineers"
+    - text: "Reviewed code and mentored new engineers"
       tier: standard
     - text: Authored and maintained scalable and expandable automated testing framework in Python for Selenium (web) and Appium (mobile) testing, as well as HTTP/REST/GraphQL integration testing
       tier: archive
