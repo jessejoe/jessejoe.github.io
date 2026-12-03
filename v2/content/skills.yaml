@@ -15,9 +15,9 @@
     - {name: "OS lockdown (read-only images, SELinux)"}
     - {name: "Data sanitization (NIST SP 800-88)"}
 
-- category: Systems & Languages
+- category: OS & Languages
   skills:
-    - {name: "Linux (RHEL/Rocky/CentOS, Ubuntu/Debian, and most other distros; systemd)"}
+    - {name: "Linux (RHEL/Rocky, Ubuntu/Debian, most others)"}
     - {name: "Python (pytest)", level: Advanced}
     - {name: Bash, level: Advanced}
     - {name: PowerShell, level: Intermediate}
@@ -41,8 +41,7 @@
 
 - category: Observability & Operations
   skills:
-    - {name: "Monitoring (Grafana, Datadog, Nagios)"}
-    - {name: "Logging (Graylog, ELK)"}
+    - {name: "Grafana, Datadog, Nagios, Graylog/ELK"}
     - {name: "On-call, incident response & root-cause analysis"}
 
 - category: CDN & Networking
@@ -54,8 +53,8 @@
 
 - category: AI-Assisted Engineering
   skills:
-    - {name: "Agentic development (Claude Code, GitHub Copilot, Claude via AWS Bedrock)"}
-    - {name: "Spec-driven development & context engineering"}
-    - {name: "Multi-agent workflows & MCP integrations"}
+    - {name: "Claude Code, GitHub Copilot, AWS Bedrock"}
+    - {name: "Spec-driven & multi-agent workflows, MCP"}
+    - {name: "Context engineering (reusable skills, project memory)", summary: false}
     - {name: "Sandboxed agent execution (containerized, network-restricted)", summary: false}
     - {name: "Team AI workflow design & adoption", summary: false}
