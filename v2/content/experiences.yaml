@@ -13,7 +13,7 @@
       tier: highlight
     - text: "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
       tier: highlight
-    - text: "Re-architected deployment from Kickstart and 1-2 hour Ansible runs to immutable, signed bootc images with TPM-bound disk encryption, so servers run securely in third-party networks"
+    - text: "Re-architected deployment to immutable, signed bootc images with TPM-bound encryption, atomic rollback, and canary rollouts, so fixes ship fast and safely, even inside third-party networks"
       tier: highlight
     - text: "Provisioning lead for hardware refreshes: Redfish BIOS automation, LLDP-based host config, and a custom UEFI iPXE bootloader turned multi-team hand-offs into self-service scripts"
       tier: highlight
