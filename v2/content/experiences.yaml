@@ -108,9 +108,9 @@
   location: Remote
   tier: highlight
   tags: [python, testing-qa, leadership]
-  description: "Test automation and CI/CD for Carbon Black's endpoint detection and response (EDR) security sensor"
+  description: "Test automation and CI/CD for Carbon Black's EDR (endpoint security) sensor in a restricted, highly secure lab"
   description_bullets:
-    - text: "Architected the sensor's pytest framework: hundreds of tests across Windows, Linux, and macOS in Jenkins"
+    - text: "Architected the pytest framework: hundreds of Windows, Linux, and macOS tests, including simulated malware"
       tier: highlight
     - text: "Drove the shift from manual to automated testing in full-cycle CI/CD, freeing tester time and widening coverage"
       tier: highlight
