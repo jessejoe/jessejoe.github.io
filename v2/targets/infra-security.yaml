@@ -32,4 +32,4 @@ sections:
         - "Authored the Python test framework (Selenium, Appium, REST/GraphQL) adopted by dozens of teams"
         - "Built hundreds of automated tests and CI pipelines for faster releases; helped run AWS infrastructure on call"
 
-skills_order: [Server Security & Hardening, Bare-Metal & Data Center, OS & Languages, Infrastructure & DevOps, Observability & Operations]
+skills_order: [Server Security & Hardening, Bare-Metal & Data Center, AI-Assisted Engineering, OS & Languages, Infrastructure & DevOps, Observability & Operations]
