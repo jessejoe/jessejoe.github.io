@@ -1,4 +1,5 @@
-# Order matters: the most relevant groups for infrastructure roles come first.
+# Order matters: the most relevant groups for infrastructure roles come first, with AI
+# right after the core infrastructure and security groups because employers now screen for it.
 # `summary: false` keeps an item on the website and full PDF but out of the 2-page resume.
 - category: Bare-Metal & Data Center
   skills:
@@ -14,6 +15,14 @@
     - {name: "Disk encryption (LUKS, Opal SED)"}
     - {name: "OS lockdown (read-only images, SELinux)"}
     - {name: "Data sanitization (NIST SP 800-88)"}
+
+- category: AI-Assisted Engineering
+  skills:
+    - {name: "Claude Code, GitHub Copilot, AWS Bedrock"}
+    - {name: "Spec-driven & multi-agent workflows, MCP"}
+    - {name: "Context engineering (reusable skills, project memory)", summary: false}
+    - {name: "Sandboxed agent execution (containerized, network-restricted)"}
+    - {name: "Team AI workflow design & adoption", summary: false}
 
 - category: OS & Languages
   skills:
@@ -50,11 +59,3 @@
     - {name: "DNS, DHCP, BGP (BIRD), LLDP"}
     - {name: "Load balancing (F5 BIG-IP, HAProxy)"}
     - {name: "Packet analysis (tcpdump, Wireshark)"}
-
-- category: AI-Assisted Engineering
-  skills:
-    - {name: "Claude Code, GitHub Copilot, AWS Bedrock"}
-    - {name: "Spec-driven & multi-agent workflows, MCP"}
-    - {name: "Context engineering (reusable skills, project memory)", summary: false}
-    - {name: "Sandboxed agent execution (containerized, network-restricted)", summary: false}
-    - {name: "Team AI workflow design & adoption", summary: false}
