@@ -1,0 +1,29 @@
+# Bare-metal / AI infrastructure roles: GPU cloud and AI lab fleet engineering,
+# bare-metal infrastructure, hardware lifecycle. Leads with Redfish/PXE/UEFI
+# provisioning and fleet lifecycle. Claims no GPU-specific experience.
+name: "Bare-Metal / AI Infrastructure"
+mode: summary
+
+personal_info_overrides:
+  profession: "Lead Bare-Metal Infrastructure Engineer"
+  summary: >
+    Bare-metal infrastructure engineer with 20+ years provisioning and running server fleets. At
+    Disney I own CDN server provisioning: Redfish/BMC automation, PXE/iPXE and UEFI boot,
+    immutable OS images, and hardware lifecycle from rack to secure decommission. Python-first,
+    with AI-assisted engineering built into how I ship.
+
+sections:
+  experiences:
+    highlights:
+      the-walt-disney-company-lead-software-engineer:
+        - "Provisioning lead for hardware refreshes: Redfish BIOS automation, LLDP-based host config, and a custom UEFI iPXE bootloader turned multi-team hand-offs into self-service scripts"
+        - "Built the provisioning pipeline (Foreman, Ansible, Python) that powered the fleet-wide migration, unifying several teams' processes and cutting cluster builds from **2-3 weeks to hours**"
+        - "Re-architected deployment from Kickstart and 1-2 hour Ansible runs to immutable, signed bootc images with TPM-bound disk encryption, so servers run securely in third-party networks"
+        - "Led the worldwide migration of every caching server to in-house software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
+        - "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
+        - "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
+        - "Built pre-upgrade site validation that caught misconfigurations weeks early and a zero-impact BGP drain tool"
+        - "Led on-site cabling and hardware fixes with network and facilities teams for a data center migration"
+        - "Team Python expert and standout code reviewer; mentor engineers on Ansible, Foreman, and provisioning"
+
+skills_order: [Bare-Metal & Data Center, OS & Languages, Infrastructure & DevOps, Server Security & Hardening, Observability & Operations]

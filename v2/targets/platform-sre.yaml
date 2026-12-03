@@ -1,0 +1,27 @@
+# Platform engineering and SRE roles. Leads with reliability, safe change, and
+# scale; puts infrastructure, observability, and Kubernetes skills first.
+name: "Platform / SRE"
+mode: summary
+
+personal_info_overrides:
+  profession: "Lead Platform & Site Reliability Engineer"
+  summary: >
+    Platform and reliability engineer with 20+ years running production infrastructure. At
+    Disney I own CDN server provisioning, with zero-impact maintenance, pre-flight validation,
+    and safe image-based rollouts. Deep Python, CI/CD, and test automation experience, with AI-assisted
+    engineering built into how I ship.
+
+sections:
+  experiences:
+    highlights:
+      the-walt-disney-company-lead-software-engineer:
+        - "Led the worldwide migration of every caching server to in-house software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
+        - "Built the provisioning pipeline (Foreman, Ansible, Python) that powered the fleet-wide migration, unifying several teams' processes and cutting cluster builds from **2-3 weeks to hours**"
+        - "Built pre-upgrade site validation that caught misconfigurations weeks early and a zero-impact BGP drain tool"
+        - "Designed safe fleet changes on immutable, signed bootc images: every server runs the image digest staging approved, with atomic upgrades, rollback, and canary rollouts"
+        - "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
+        - "Root-caused and fixed a DNS failure that took several upstream caching clusters offline"
+        - "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
+        - "Team Python expert and standout code reviewer; mentor engineers on Ansible, Foreman, and provisioning"
+
+skills_order: [Infrastructure & DevOps, Observability & Operations, OS & Languages, Bare-Metal & Data Center, Server Security & Hardening]
