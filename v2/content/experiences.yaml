@@ -9,7 +9,7 @@
   description_bullets:
     - text: "Led the worldwide migration of every caching server to in-house software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
       tier: highlight
-    - text: "Built the bare-metal provisioning pipeline behind it (Foreman, Ansible, Python), unifying several teams' processes and cutting cluster builds from **2-3 weeks to hours**"
+    - text: "Built the provisioning pipeline (Foreman, Ansible, Python) that powered the fleet-wide migration, unifying several teams' processes and cutting cluster builds from **2-3 weeks to hours**"
       tier: highlight
     - text: "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
       tier: highlight
