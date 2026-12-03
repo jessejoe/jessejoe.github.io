@@ -17,7 +17,7 @@
       tier: highlight
     - text: "Provisioning lead for hardware refreshes: Redfish BIOS automation, LLDP-based host config, and a custom UEFI iPXE bootloader turned multi-team hand-offs into self-service scripts"
       tier: highlight
-    - text: "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST SP 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
+    - text: "Built a NIST SP 800-88 disk-sanitization toolkit in days with Claude Code (top 10% of users company-wide), wiping **500+ drives with zero failures** and a full audit trail"
       tier: highlight
     - text: "Resolved government-mandated security audit findings weeks ahead of the deadline"
       tier: highlight
@@ -29,7 +29,7 @@
       tier: archive
     - text: "Every server runs the exact image digest staging approved, with atomic upgrades, rollback, canary rollouts, and CVE scanning once per image instead of per server"
       tier: archive
-    - text: Co-led the worldwide upgrade of all customer-facing and upstream caching servers to a current OS and in-house caching software, replacing a commercial vendor and saving millions per year in licensing
+    - text: Led the worldwide upgrade of all customer-facing and upstream caching servers to a current OS and in-house caching software, replacing a commercial vendor and saving millions per year in licensing
       tier: archive
     - text: Built a bare-metal provisioning pipeline (Foreman, Ansible, Python) unifying several teams' processes, cutting cluster provisioning from 2-3 weeks to hours
       tier: archive
@@ -63,7 +63,7 @@
   tags: [sre-devops, leadership, infrastructure]
   description: "Owned the shared test lab (vSphere, Jenkins, GitLab) for VMware's Security Business Unit, formerly Carbon Black: thousands of test VMs a week for hundreds of engineers"
   description_bullets:
-    - text: "Drove sequencing and cutover for the lab's cross-country data center migration, with almost no downtime"
+    - text: "Drove sequencing and cutover for the lab's cross-country data center migration, with minimal downtime"
       tier: highlight
     - text: "Automated deployment with Puppet, Ansible, and containers, so engineers spin up full test systems in seconds"
       tier: highlight
@@ -71,7 +71,7 @@
       tier: highlight
     - text: "Go-to escalation point for lab pipeline and test-automation issues; mentored junior engineers"
       tier: standard
-    - text: Helped spearhead effort to move entire lab across the country from Massachusetts to Washington State with almost no downtime or impact to users
+    - text: Spearheaded moving the entire lab across the country from Massachusetts to Washington State with almost no downtime or impact to users
       tier: archive
     - text: Maintained large vSphere lab environment serving hundreds of engineers and thousands of VMs per week
       tier: archive
@@ -112,7 +112,7 @@
       tier: standard
     - text: "Mentored engineers, reviewed code, and interviewed candidates across roles"
       tier: standard
-    - text: Helped design and implement automated testing suite for multiple products across Windows/Linux/Mac using Python/pytest, Docker, vCenter, and Jenkins with Groovy pipelines
+    - text: Designed and implemented the automated testing suite for multiple products across Windows/Linux/Mac using Python/pytest, Docker, vCenter, and Jenkins with Groovy pipelines
       tier: archive
     - text: Automated existing manual test cases and test plans to free up manual tester time and provide more coverage
       tier: archive
@@ -144,7 +144,7 @@
   description_bullets:
     - text: "Authored the Python test framework (Selenium, Appium, REST/GraphQL) adopted by dozens of teams"
       tier: highlight
-    - text: "Built hundreds of automated tests and CI pipelines for faster releases; helped run AWS infrastructure on call"
+    - text: "Built hundreds of automated tests and CI pipelines for faster releases; joined the AWS on-call rotation"
       tier: highlight
     - text: "Co-led the Security Guild; trusted interviewer from intern to VP level, helping hire dozens"
       tier: highlight

@@ -2,10 +2,10 @@ name: Jesse Jarzynka
 photo: img/photo.png
 profession: Lead Infrastructure & Platform Engineer
 summary: >
-  Infrastructure engineer with 20+ years in bare-metal provisioning, SRE, and security
-  hardening, six of them at security companies. At Disney, cutting cost is core to my work: my
-  provisioning underpins $10M+ a year in ongoing CDN savings. Deep Python, CI/CD, and test
-  automation, with AI-assisted engineering built in.
+  Infrastructure engineer with 20+ years from data center hardware to fleet automation, six in
+  endpoint security (Carbon Black, VMware). At Disney I lead CDN bare-metal provisioning,
+  underpinning $10M+ a year in savings. Deep in Python, CI/CD, and test automation, with
+  AI-assisted engineering built in.
 # Written into the PDFs' Keywords metadata, which some applicant tracking systems read.
 pdf_keywords: [Infrastructure, Platform engineering, SRE, Bare-metal provisioning, Infrastructure security,
   Python, Ansible, Terraform, Foreman, Kubernetes, Redfish, PXE, iPXE, UEFI, bootc, Secure Boot, TPM,

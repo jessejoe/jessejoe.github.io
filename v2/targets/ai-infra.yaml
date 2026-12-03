@@ -21,7 +21,7 @@ sections:
         - "Re-architected deployment from Kickstart and 1-2 hour Ansible runs to immutable, signed bootc images with TPM-bound disk encryption, so servers run securely in third-party networks"
         - "Led the worldwide migration of every caching server to Disney's own caching software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
         - "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
-        - "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST SP 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
+        - "Built a NIST SP 800-88 disk-sanitization toolkit in days with Claude Code (top 10% of users company-wide), wiping **500+ drives with zero failures** and a full audit trail"
         - "Built pre-upgrade site validation that caught misconfigurations weeks early and a zero-impact BGP drain tool"
         - "Led on-site cabling and hardware fixes with network and facilities teams for a data center migration"
         - "Team's go-to Python expert and code reviewer; mentor engineers on Ansible, Foreman, and provisioning"

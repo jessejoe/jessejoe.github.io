@@ -20,7 +20,7 @@ sections:
         - "Re-architected deployment from Kickstart and 1-2 hour Ansible runs to immutable, signed bootc images with TPM-bound disk encryption, so servers run securely in third-party networks"
         - "Designed fleet patching to be fast and safe: every server runs the image digest staging approved, with atomic upgrades, rollback, canary rollouts, and CVE scans once per image"
         - "Resolved government-mandated security audit findings weeks ahead of the deadline"
-        - "Built a NIST SP 800-88 disk-sanitization toolkit in days with AI assistance, wiping **500+ drives with zero failures** and an audited evidence trail"
+        - "Built a NIST SP 800-88 disk-sanitization toolkit in days with Claude Code, wiping **500+ drives with zero failures** and an audited evidence trail"
         - "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
         - "Led the worldwide migration of every caching server to Disney's own caching software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
         - "Built the provisioning pipeline (Foreman, Ansible, Python) that powered the fleet-wide migration, cutting cluster builds from **2-3 weeks to hours**"
@@ -28,6 +28,6 @@ sections:
       hudl-quality-engineer:
         - "Co-led the Security Guild; trusted interviewer from intern to VP level, helping hire dozens"
         - "Authored the Python test framework (Selenium, Appium, REST/GraphQL) adopted by dozens of teams"
-        - "Built hundreds of automated tests and CI pipelines for faster releases; helped run AWS infrastructure on call"
+        - "Built hundreds of automated tests and CI pipelines for faster releases; joined the AWS on-call rotation"
 
 skills_order: [Server Security & Hardening, Bare-Metal & Data Center, AI-Assisted Engineering, OS & Languages, Infrastructure & DevOps, Observability & Operations]

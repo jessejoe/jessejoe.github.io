@@ -21,7 +21,7 @@ sections:
         - "Designed safe fleet changes on immutable, signed bootc images: every server runs the image digest staging approved, with atomic upgrades, rollback, and canary rollouts"
         - "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
         - "Root-caused and fixed a DNS failure that took several upstream caching clusters offline"
-        - "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST SP 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
+        - "Built a NIST SP 800-88 disk-sanitization toolkit in days with Claude Code (top 10% of users company-wide), wiping **500+ drives with zero failures** and a full audit trail"
         - "Team's go-to Python expert and code reviewer; mentor engineers on Ansible, Foreman, and provisioning"
 
 skills_order: [Infrastructure & DevOps, Observability & Operations, AI-Assisted Engineering, OS & Languages, Bare-Metal & Data Center, Server Security & Hardening]
