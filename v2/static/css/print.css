@@ -146,15 +146,6 @@ body { font-size: 10.1pt; font-family: "Source Sans 3", sans-serif; }
 
 .footer { display: none; }
 
-.pdf-note {
-  margin-top: 0.5rem;
-  padding-top: 0.4rem;
-  border-top: 1px solid var(--panel-background);
-  font-size: 0.78rem;
-  color: var(--muted-text);
-  break-inside: avoid-page;
-}
-.pdf-note a { color: var(--heading); font-weight: 600; }
 
 /* no reveal/overflow affordances exist in the PDF build (content is fully
    pre-filtered in Python before rendering -- see cli.py/render.py), but keep
