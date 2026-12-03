@@ -109,7 +109,8 @@ base site.
 ## Swapping this in as the live site
 
 When you're happy with the output: copy `dist/` into `../docs/` (GitHub Pages serves
-from there), keeping `docs/CNAME` and `docs/other/` as they are, then delete
+from there), leaving out any `dist/<target>/` folders unless you want the tailored
+versions public, and keeping `docs/CNAME` and `docs/other/` as they are, then delete
 `../src/`, `../Gruntfile.js`, `../package.json`, `../package-lock.json`, and
 `../node_modules/`. Nothing here does that automatically — do it yourself, in one
 commit, whenever you're ready.
