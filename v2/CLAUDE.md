@@ -66,6 +66,12 @@ python build.py --target=all   # base site, both PDFs, and every target
 - Look at the rendered pages, not only the extracted text: wrapping depends on the
   bundled font.
 
+## Publishing
+
+The live site is `../docs/`, a copy of the base build. After content changes, run
+`python build.py` (no `--target`), copy `dist/.` into `../docs/`, and check the diff
+contains no `dist/<target>/` folders. See README "Publishing".
+
 ## Design decisions
 
 - **Legibility first:** the PDFs bundle Source Sans 3 (`static/fonts/`) at a 16.8px
@@ -77,9 +83,7 @@ python build.py --target=all   # base site, both PDFs, and every target
 
 ## Open items
 
-- **Go live:** copy the base site from `dist/` into `../docs/` (see README). Leave out
-  the `dist/<target>/` folders unless the tailored versions should be public.
-- **New photo:** replaces `static/img/photo.png` (and `../docs/img/photo.png` until v2
-  is live, since the link-preview image points there).
+- **New photo:** replaces `static/img/photo.png`; rebuild and publish so
+  `../docs/img/photo.png` (the link-preview image) updates too.
 - Measurable results for the Carbon Black and Hudl bullets, if any turn up.
 - Move the generator into its own repo (TODO in README).

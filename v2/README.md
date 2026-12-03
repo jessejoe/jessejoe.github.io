@@ -20,11 +20,6 @@ I used AI for implementation and for working through WeasyPrint's PDF quirks.
 > pinned on my GitHub profile, and links to it would land directly on the project.
 > Then update the GitHub link in `content/projects.yaml`.
 
-## Developer notes
-
-This replaces the old Grunt/`grunt-bake` toolchain in `../src/` (untouched for now; see
-"Swapping this in" below).
-
 ## Setup
 
 ```bash
@@ -106,11 +101,16 @@ python build.py --target=<name>
 produces `dist/<name>/index.html` + `dist/<name>/resume.pdf`, without touching the
 base site.
 
-## Swapping this in as the live site
+## Publishing
 
-When you're happy with the output: copy `dist/` into `../docs/` (GitHub Pages serves
-from there), leaving out any `dist/<target>/` folders unless you want the tailored
-versions public, and keeping `docs/CNAME` and `docs/other/` as they are, then delete
-`../src/`, `../Gruntfile.js`, `../package.json`, `../package-lock.json`, and
-`../node_modules/`. Nothing here does that automatically — do it yourself, in one
-commit, whenever you're ready.
+GitHub Pages serves the site from `../docs/`. To publish a change, rebuild the base site
+and copy it over, leaving `docs/CNAME` and `docs/other/` alone:
+
+```bash
+python build.py                    # base site only, no --target
+cp -R dist/. ../docs/
+```
+
+Build without `--target` first: `dist/<target>/` folders hold the tailored versions, and
+copying them would make them public pages. Commit and push, and GitHub usually serves the
+change within a minute or two.

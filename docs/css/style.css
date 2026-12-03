@@ -77,6 +77,8 @@ body {
   box-shadow: 0 0 0 1px var(--heading);
 }
 
+.header__body { flex: 1 1 auto; min-width: 0; }
+
 .header__name {
   font-size: 2rem;
   font-weight: 700;
@@ -95,8 +97,7 @@ body {
 .header__summary {
   font-size: 0.92rem;
   color: var(--muted-text);
-  max-width: 62ch;
-  margin: 0 0 0.7em;
+  margin: 0;
 }
 
 .contact-list {
@@ -104,10 +105,12 @@ body {
   flex-wrap: wrap;
   gap: 0.45rem 1.1rem;
   font-size: 0.85rem;
+  margin: 0 0 0.7rem;
 }
 
 .contact-list a, .contact-list span {
   display: inline-flex;
+  white-space: nowrap;
   align-items: center;
   gap: 0.35rem;
   color: var(--subheadings);
@@ -245,22 +248,39 @@ body {
   justify-content: space-between;
   align-items: baseline;
   gap: 1rem;
-  flex-wrap: wrap;
 }
 
+/* A long title wraps within its own column so the date stays top-right, in
+   line with every other entry; only on phones does the date drop below. */
 .entry__title {
+  flex: 1 1 auto;
+  min-width: 0;
   font-size: 0.98rem;
   font-weight: 700;
   color: var(--body-text);
 }
 
+@media (max-width: 760px) {
+  .entry__head { flex-wrap: wrap; }
+}
+
 .entry__title a { color: var(--heading); }
 .entry__title a:hover { text-decoration: underline; }
 
-.entry__role { font-weight: 600; }
+.entry__title-role { font-weight: 600; }
+.entry__acquired { font-size: 0.8rem; font-weight: 400; color: var(--muted-text); }
 .entry__company { color: var(--subheadings); font-weight: 500; }
+.entry__head--sub { margin-top: 0.05rem; }
+.entry__role {
+  flex: 1 1 auto;
+  min-width: 0;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--subheadings);
+}
 
 .entry__meta {
+  flex: 0 0 auto;
   font-size: 0.8rem;
   color: var(--muted-text);
   white-space: nowrap;
@@ -305,7 +325,9 @@ body {
 .reveal--entries .entry { margin-top: 1.1rem; }
 
 /* section-level "show N more" (Projects, Contributions, Talks, etc.) */
-.reveal--list { margin-top: 0.7rem; }
+/* the last item shown above already carries its own bottom margin, so adding
+   more here made the gap before the hidden items bigger than between items */
+.reveal--list { margin-top: 0; }
 
 /* ---- skills ---- */
 .skill-group { margin-bottom: 1rem; }
@@ -363,12 +385,22 @@ body {
 .contribution__links a:hover { color: var(--accent); }
 
 /* ---- recommendations ---- */
-.recommendation { margin-bottom: 1.1rem; font-size: 0.86rem; }
+/* The accent bar spans quote + name, so each attribution clearly belongs to
+   the quote above it. */
+.recommendation {
+  margin-bottom: 1.1rem;
+  font-size: 0.86rem;
+  padding-left: 0.8rem;
+  border-left: 3px solid var(--accent);
+}
 .recommendation:last-child { margin-bottom: 0; }
-.recommendation__quote { color: var(--subheadings); font-style: italic; }
+/* margin: 0 matters: the <p>'s default margins collapse between visible
+   items but not into the clipped "show more" area, which doubled that gap. */
+.recommendation__quote { margin: 0; color: var(--subheadings); font-style: italic; }
 .recommendation__quote::before { content: "\201C"; }
 .recommendation__quote::after { content: "\201D"; }
-.recommendation__attribution { margin-top: 0.3rem; font-weight: 700; font-size: 0.8rem; }
+.recommendation__attribution { margin-top: 0.35rem; font-weight: 700; font-size: 0.8rem; }
+.recommendation__attribution::before { content: "\2014\00a0"; font-weight: 400; }
 .recommendation__attribution span { font-weight: 500; color: var(--muted-text); }
 
 /* ---- talks / volunteering ---- */

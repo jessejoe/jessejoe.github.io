@@ -1,850 +1,550 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta name="description" content="CV / Resume of Jesse Jarzynka.">
-    <meta name="robots" content="index,follow,noodp">
-    <meta name="googlebot" content="index,follow">
-    <meta name="google" content="notranslate">
-    <meta name="format-detection" content="telephone=no">
-    <meta http-equiv="x-dns-prefetch-control" content="off">
-    <meta http-equiv="Expires" content="0">
-    <meta http-equiv="Pragma" content="no-cache">
-    <meta http-equiv="Cache-Control" content="no-cache">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <script>
+    /* Runs before the stylesheet paints anything, so an explicit saved
+       preference applies immediately -- no flash of the wrong theme. If
+       nothing is saved, this does nothing and the prefers-color-scheme
+       media query in theme_vars.html handles the OS default. */
+    try {
+      var savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "light" || savedTheme === "dark") {
+        document.documentElement.setAttribute("data-theme", savedTheme);
+      }
+    } catch (e) {}
+  </script>
+  <title>Jesse Jarzynka | Lead Infrastructure &amp; Platform Engineer</title>
+<meta name="description" content="Infrastructure engineer with 20+ years in bare-metal provisioning, SRE, and security hardening, six of them at security companies. At Disney, cutting cost is core to my work: my provisioning underpins $10M+ a year in ongoing CDN savings. Deep Python, CI/CD, and test automation, with AI-assisted engineering built in.
+">  <link rel="canonical" href="https://jessejoe.com/">
+  <meta property="og:type" content="profile">
+  <meta property="og:url" content="https://jessejoe.com/">
+  <meta property="og:title" content="Jesse Jarzynka | Lead Infrastructure &amp; Platform Engineer">
+<meta property="og:description" content="Infrastructure engineer with 20+ years in bare-metal provisioning, SRE, and security hardening, six of them at security companies. At Disney, cutting cost is core to my work: my provisioning underpins $10M+ a year in ongoing CDN savings. Deep Python, CI/CD, and test automation, with AI-assisted engineering built in.
+"><meta property="og:image" content="https://jessejoe.com/img/photo.png">  <meta name="twitter:card" content="summary">
+  <link rel="icon" type="image/x-icon" href="img/favicon.ico">
+  <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="img/apple-touch-icon.png">
+  <link rel="manifest" href="img/site.webmanifest">
+  <link rel="stylesheet" href="css/style.css">
+<style>
+:root {
+  --heading: #3B5B7C;
+  --accent: #B4884D;
+  --subheadings: #5B6B7A;
+  --body-text: #242B33;
+  --muted-text: #6B7684;
+  --background: #FFFFFF;
+  --panel-background: #F4F6F8;
+  color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --heading: #8FB4DE;
+    --accent: #D9A868;
+    --subheadings: #A6B0BC;
+    --body-text: #E7E9EC;
+    --muted-text: #8B94A0;
+    --background: #14171B;
+    --panel-background: #1F242B;
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --heading: #8FB4DE;
+  --accent: #D9A868;
+  --subheadings: #A6B0BC;
+  --body-text: #E7E9EC;
+  --muted-text: #8B94A0;
+  --background: #14171B;
+  --panel-background: #1F242B;
+  color-scheme: dark;
+}
+</style></head>
+<body>
+  <button id="theme-toggle" class="theme-toggle" type="button" aria-label="Toggle dark mode">
+    <svg class="icon icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 14.5A8.5 8.5 0 019.5 4a8.5 8.5 0 1010.5 10.5z"/></svg>
+    <svg class="icon icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4.5"/><path d="M12 2.5v2.5M12 19v2.5M4.9 4.9l1.8 1.8M17.3 17.3l1.8 1.8M2.5 12H5M19 12h2.5M4.9 19.1l1.8-1.8M17.3 6.7l1.8-1.8"/></svg>
+  </button>
+  <div class="page">
 
-    <meta name="theme-color" content="#FFFFFF">
-    <meta name="mobile-web-app-capable" content="yes">
+<header class="header">  <img class="header__photo" src="img/photo.png" alt="Jesse Jarzynka">
+  <div class="header__body">
+    <h1 class="header__name">Jesse Jarzynka</h1>
+    <div class="header__profession">Lead Infrastructure &amp; Platform Engineer</div>    <div class="contact-list">
+<a href="mailto:j@jessejoe.com"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="4.5" width="19" height="15" rx="2"/><path d="M3.5 6l8.5 7 8.5-7"/></svg>j@jessejoe.com</a><a href="tel:716-222-2325"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M6.6 10.8c1.4 2.7 3.6 4.9 6.3 6.3l2.1-2.1c.3-.3.7-.4 1.1-.2 1.1.4 2.4.6 3.6.6.6 0 1 .4 1 1V20c0 .6-.4 1-1 1C10.9 21 3 13.1 3 3.6c0-.6.4-1 1-1h3.6c.6 0 1 .4 1 1 0 1.3.2 2.5.6 3.6.1.4 0 .8-.2 1.1z"/></svg>716-222-2325</a><a href="https://www.google.com/maps/place/Buffalo,+NY/@42.8962176,-78.9344818,12z/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s7-6.5 7-12a7 7 0 10-14 0c0 5.5 7 12 7 12z"/><circle cx="12" cy="10" r="2.4"/></svg>Buffalo, NY</a><a href="https://jessejoe.com/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.8 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.8-3.8-9S9.5 5.6 12 3z"/></svg>jessejoe.com</a><a href="https://github.com/jessejoe" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg>github.com/jessejoe</a><a href="https://github.com/jessecarbon" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg>github.com/jessecarbon</a><a href="https://github.com/jessehudl" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg>github.com/jessehudl</a><a href="https://stackoverflow.com/users/2149641" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M15.725 0l-1.72 1.277 6.39 8.588 1.716-1.277L15.725 0zm-3.94 3.418l-1.369 1.644 8.225 6.85 1.369-1.644-8.225-6.85zm-3.15 4.465l-.905 1.94 9.702 4.517.904-1.94-9.701-4.517zm-1.85 4.86l-.44 2.093 10.473 2.201.44-2.092-10.473-2.203zM1.89 15.47V24h19.19v-8.53h-2.133v6.397H4.021v-6.396H1.89zm4.265 2.133v2.13h10.66v-2.13H6.154Z"/></svg>stackoverflow.com/users/2149641</a><a href="JesseJarzynkaResume.pdf" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3.5v11.5M7 10.5l5 5 5-5M4.5 20.5h15"/></svg>Resume (PDF)</a>    </div>
+<p class="header__summary">Infrastructure engineer with 20+ years in bare-metal provisioning, SRE, and security hardening, six of them at security companies. At Disney, cutting cost is core to my work: my provisioning underpins $10M+ a year in ongoing CDN savings. Deep Python, CI/CD, and test automation, with AI-assisted engineering built in.
+</p>  </div>
+</header>    <div class="layout">
+      <div class="col-main">
+<section class="section">
+  <h2>Experience</h2>
 
-    <meta name="apple-mobile-web-app-capable" content="yes">
-    <meta name="apple-mobile-web-app-status-bar-style" content="black">
-    <meta name="apple-mobile-web-app-title" content="My CV">
+<div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><a href="https://thewaltdisneycompany.com/" target="_blank" rel="noopener">The Walt Disney Company</a></div>
+    <div class="entry__meta">Aug 2022 - Present</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Lead Software Engineer</div>
+<div class="entry__meta">Remote</div>  </div>
+<p class="entry__desc">Bare-metal provisioning and configuration management for Disney&#39;s in-house CDN: 500+ servers in 16 countries serving Disney+, Hulu, and ESPN+</p>      <ul class="bullets"><li>Led the worldwide migration of every caching server to in-house software and a current OS, replacing a commercial vendor and saving <strong>$3M+ a year</strong> in licensing</li><li>Built the provisioning pipeline (Foreman, Ansible, Python) that powered the fleet-wide migration, unifying several teams&#39; processes and cutting cluster builds from <strong>2-3 weeks to hours</strong></li><li>Led provisioning for the CDN&#39;s first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don&#39;t control, cutting CDN costs <strong>$7M+ a year</strong></li><li>Re-architected deployment to immutable, signed bootc images with TPM-bound encryption, atomic rollback, and canary rollouts, so fixes ship fast and safely, even inside third-party networks</li><li>Provisioning lead for hardware refreshes: Redfish BIOS automation, LLDP-based host config, and a custom UEFI iPXE bootloader turned multi-team hand-offs into self-service scripts</li><li>Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST 800-88 disk-sanitization toolkit built in days (<strong>500+ drives, zero failures</strong>)</li><li>Resolved government-mandated security audit findings weeks ahead of the deadline</li><li>Built pre-upgrade site validation that caught misconfigurations weeks early and a zero-impact BGP drain tool</li><li>Team Python expert and standout code reviewer; mentor engineers on Ansible, Foreman, and provisioning</li></ul>
 
-    <link rel="apple-touch-icon" sizes="180x180" href="img//apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="img/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="img/favicon-16x16.png">
-    <link rel="manifest" href="img/site.webmanifest">
-
-    <link rel="stylesheet" href="css/main.min.less.css" type="text/css">
-    <link rel="stylesheet" href="css/print.min.less.css" type="text/css" media="print">
-    <style>
-
-    	body,
-    	main section p {
-    		color: initial;
-    	}
-
-    	h1,
-    	header .name {
-    		color: #4682b4;
-    	}
-
-    	h2,
-    	header .profession {
-    		color: #778899;
-    	}
-
-    	.section-header {
-    		border-bottom-color: #4682b4;
-    	}
-
-    	.fa,
-    	.fa-brands,
-    	.fa-solid,
-    	.fa-regular {
-    		color: #808080;
-    	}
-
-    	body {
-    		background: initial;
-    	}
-
-    </style>
-
-    <title>Jesse Jarzynka - Resume</title>
-  </head>
-  <body>
-    <header class="container">
-      <div class="flex-row flex-space-between flex-align-center">
-        <div class="info-pic">
-          <img src="img/photo.png" alt="Photo of Jesse Jarzynka"
-               class="pic bordered-pic"/>
-        </div>
-
-        <div class="flex-column info-left">
-          <h1 class="name">Jesse Jarzynka</h1>
-          <h2 class="profession">Lead Software and Automation Engineer</h2>
-          <p><b>Experienced engineer with diverse background in Python development, devops/automation, CI/CD, release engineering, systems administration, networking, video streaming, and working remote. Obsessively curious, continuously learning new things, and looking for new challenges.</b></p>
-        </div>
-
-        <div class="flex-column flex-nowrap info-right">
-          <div>
-            <a href="mailto:j@jessejoe.com">j@jessejoe.com
-            <i class="fa-solid fa-envelope"></i></a>
-          </div>
-
-          <div>
-            <a href="tel:716-222-2325">716-222-2325
-            <i class="fa-solid fa-mobile-button" style="margin-left: 2.5px; margin-right: 2.5px;"></i></a>
-          </div>
-
-          <div>
-            <a href="https://www.google.com/maps/place/Buffalo,+NY/@42.8962176,-78.9344818,12z/" target="_blank">Buffalo, NY
-            <i class="fa fa-map-marker" style="margin-left: 2.5px; margin-right: 2.5px;"></i></a>
-          </div>
-
-          <div>
-            <a href="https://jessejoe.com/" target="_blank">jessejoe.com
-            <i class="fa fa-home"></i></a>
-          </div>
-      
-          <div>
-            <a href="https://github.com/jessejoe" target="_blank">github.com/jessejoe
-            <i class="fa-brands fa-github"></i></a>
-          </div>      
-          <div>
-            <a href="https://github.com/jessecarbon" target="_blank">github.com/jessecarbon
-            <i class="fa-brands fa-github"></i></a>
-          </div>      
-          <div>
-            <a href="https://github.com/jessehudl" target="_blank">github.com/jessehudl
-            <i class="fa-brands fa-github"></i></a>
-          </div>
-
-          <div>
-            <a href="https://stackoverflow.com/users/2149641" target="_blank">stackoverflow.com/users/2149641
-            <i class="fa-brands fa-stack-overflow" style="margin-left: 2.5px; margin-right: 2.5px;"></i></a>
-          </div>
-
-          <div>
-            <a href="https://www.jessejoe.com/JesseJarzynkaResume.pdf">Download PDF
-            <i class="fa-solid fa-file-pdf" style="margin-left: 2.5px; margin-right: 2.5px;"></i></a>
-          </div>
-          
-
-        </div>
+</div><div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><a href="https://www.vmware.com" target="_blank" rel="noopener">VMware</a></div>
+    <div class="entry__meta">Oct 2019 - Aug 2022</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Senior Site Reliability Engineer</div>
+<div class="entry__meta">Remote</div>  </div>
+<p class="entry__desc">Owned the shared test lab (vSphere, Jenkins, GitLab) for VMware&#39;s Security Business Unit, formerly Carbon Black: thousands of test VMs a week for hundreds of engineers</p>      <ul class="bullets"><li>Drove sequencing and cutover for the lab&#39;s cross-country data center migration, with almost no downtime</li><li>Automated deployment with Puppet, Ansible, and containers, so engineers spin up full test systems in seconds</li><li>Migrated lab services to on-prem Kubernetes (Tanzu/TKG)</li></ul>
+    <div class="reveal reveal--bullets">
+      <input type="checkbox" id="reveal-bullets-vmware-senior-site-reliability-engineer" class="reveal__checkbox">
+      <div class="reveal__peek" style="--reveal-collapsed-height: 1.55em;">
+        <ul class="bullets"><li>Go-to escalation point for lab pipeline and test-automation issues; mentored junior engineers</li></ul>
       </div>
-    </header>
+      <label for="reveal-bullets-vmware-senior-site-reliability-engineer" class="reveal__btn">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+        <span class="reveal__label-more">Show 1 more</span>
+        <span class="reveal__label-less">Show less</span>
+      </label>
+    </div>
 
-    <main class="container">
-      <div class="col-sm-12 col-md-6 half-page" id="first-half-page">
-        <div class="block">
-          <h1 class="section-header">Work Experience</h1>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                      <a href="https://dmedmedia.disney.com/" target="_blank">
-                    Disney Streaming
-                      </a>
-                  </h1>
-                <h2>Lead Software Engineer</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Aug 2022 - Present</b></h6>
-                <h6 class="location">Remote</h6>
-              </div>
-            </div>
-            <p class="description">Member of Content Distribution & Origin team serving content for Disney+, Hulu, ESPN+, etc.</p>
-
-            <ul class="bullets">
-              <li><span>Contribute to the implementation and deployment of the data plane and supporting software for the Disney Origin, Mid-Tier, and Edge appliances and CDNs</span></li>
-              <li><span>Update Varnish HTTP cache VCL configurations and add Varnish Test Cases (VTC) for testing HTTP request behavior</span></li>
-              <li><span>Expand Python CLI utilities to administer and maintain caching infrastructure</span></li>
-              <li><span>Improve Server Maintenance feature to pull Varnish servers out of cluster without impacting users including coordination with Varnish, Apache Traffic Router/Monitor, internal monitoring/configuration management, and Bird/BGP</span></li>
-              <li><span>Expand testing of Varnish and Server Maintenance into containers to improve test coverage before deploying changes (Python/pytest)</span></li>
-              <li><span>Design and implement operational tooling for health monitoring, traffic engineering, and other critical functions</span></li>
-              <li><span>Apply principled engineering practices including unit testing, integration testing, continuous integration</span></li>
-            </ul>
-          </section>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                      <a href="https://www.vmware.com" target="_blank">
-                    VMware
-                      </a>
-                  </h1>
-                <h2>Senior Site Reliability Engineer</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Oct. 2019 - Aug. 2022</b></h6>
-                <h6 class="location">Remote</h6>
-              </div>
-            </div>
-            <p class="description">Maintained and managed testing lab for all of VMware Security Business Unit (Carbon Black)</p>
-
-            <ul class="bullets">
-              <li><span>Helped spearhead effort to move entire lab across the country from Massachusetts to Washington State with almost no downtime or impact to users</span></li>
-              <li><span>Maintained large vSphere lab environment serving hundreds of engineers and thousands of VMs per week</span></li>
-              <li><span>Maintained core services for testing including multiple Jenkins servers, Gitlab, Artifactory, vSphere/vCenter, DNS/firewalls/networking, etc.</span></li>
-              <li><span>Migrated existing services to on-prem Kubernetes solutions using Tanzu (TKG)</span></li>
-              <li><span>Helped users debug complex pipelines and automated testing workflows, as well as handled all issues that occur within the lab</span></li>
-              <li><span>Automated deployment of servers and services using Infrastructure as Code (IaC) and containers</span></li>
-              <li><span>Automated common tasks and monitoring using scripts and CI/CD</span></li>
-              <li><span>Automated deployment and management of servers with Puppet/Ansible</span></li>
-              <li><span>Advocated for security across VMware and proactively looked for improvements and weaknesses</span></li>
-              <li><span>Mentored and assisted junior engineers</span></li>
-            </ul>
-          </section>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                      <a href="https://www.carbonblack.com" target="_blank">
-                    Carbon Black
-                      </a>
-                  </h1>
-                <h2>Senior Software Development Engineer in Test</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Aug. 2016 - Oct. 2019</b></h6>
-                <h6 class="location">Remote</h6>
-              </div>
-            </div>
-            <p class="description">Automation, continuous integration, QA testing</p>
-
-            <ul class="bullets">
-              <li><span>Helped design and implement automated testing suite for multiple products across Windows/Linux/Mac using Python/pytest, Docker, vCenter, and Jenkins w/Groovy pipelines</span></li>
-              <li><span>Automated existing manual test cases and test plans to free up manual tester time and provide more coverage</span></li>
-              <li><span>Worked with Release Engineering to hook automation and testing into the build process</span></li>
-              <li><span>Implemented Graylog (ELK) for log monitoring in test environments to monitor hard to find bugs and crashes</span></li>
-              <li><span>Assisted with containerizing the product with Docker in order to deploy on-demand test environments</span></li>
-              <li><span>Mentored existing engineers on best practices and provide code reviews</span></li>
-              <li><span>Evangelized and promoted automation across the company and leadership</span></li>
-              <li><span>Collaborated with developers on improving system quality and establishing efficient and thorough testing</span></li>
-              <li><span>Assisted DevOps and Systems Engineering teams on creating test environments, test labs, and consult on technologies and products used</span></li>
-              <li><span>Interviewed new hire candidates across roles</span></li>
-            </ul>
-          </section>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                      <a href="https://www.hudl.com" target="_blank">
-                    Hudl
-                      </a>
-                  </h1>
-                <h2>Quality Engineer</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Sept. 2014 - Aug. 2016</b></h6>
-                <h6 class="location">Remote</h6>
-              </div>
-            </div>
-            <p class="description">Automation, continuous integration, QA testing</p>
-
-            <ul class="bullets">
-              <li><span>Authored and maintained scalable and expandable automated testing framework in Python for Selenium (web) and Appium (mobile) testing, as well as HTTP/REST/GraphQL integration testing</span></li>
-              <li><span>Added new automation, tests, and CI across many different areas of the product team and internal infrastructure, wherever needed</span></li>
-              <li><span>Provided code reviews and assistance to other Quality Engineers and Analysts</span></li>
-              <li><span>Helped maintain Hudl's AWS cloud infrastructure and participated in on-call rotation</span></li>
-              <li><span>Documented limitations and continually pushed for improvements to infrastructure and processes to increase testing consistency</span></li>
-              <li><span>Interviewed, graded projects, and helped hire dozens of candidates across all roles including interns, engineers, PMs, and VPs</span></li>
-              <li><span>Co-lead "Security Guild", focused on security related issues at Hudl, and best practices</span></li>
-              <li><span>Continually researched new technologies, testing frameworks, and libraries</span></li>
-              <li><span>Improved and pushed bug fixes upstream to open source projects Hudl uses</span></li>
-              <li><span>Mentored new employees</span></li>
-            </ul>
-          </section>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                      <a href="https://www.averesystems.com" target="_blank">
-                    Avere Systems
-                      </a>
-                  </h1>
-                <h2>Software QA Engineer</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Feb. 2013 - Aug. 2014</b></h6>
-                <h6 class="location">Remote</h6>
-              </div>
-            </div>
-            <p class="description">Tested products and features to maintain quality and find bugs</p>
-
-            <ul class="bullets">
-              <li><span>Responsible for writing software automation for testing and debugging Avere products</span></li>
-              <li><span>Worked with developers finding, fixing, and verifying product bugs and solutions</span></li>
-              <li><span>Discovered weaknesses or enhancements that make the product better or easier to use</span></li>
-              <li><span>Wrote and improved existing test plans and documentation</span></li>
-              <li><span>Verified new product features are well tested and working properly before shipping</span></li>
-              <li><span>Implemented Selenium web testing framework for cross-browser automation</span></li>
-              <li><span>Test focus areas: advanced networking, installation/upgrade, management and configuration, and GUI</span></li>
-            </ul>
-          </section>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                      <a href="https://www.averesystems.com" target="_blank">
-                    Avere Systems
-                      </a>
-                  </h1>
-                <h2>Customer Experience Engineer</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Jul. 2011 - Feb. 2013</b></h6>
-                <h6 class="location">Pittsburgh, PA</h6>
-              </div>
-            </div>
-            <p class="description">Member of team of versatile support engineers handling all customer and internal support requests</p>
-
-            <ul class="bullets">
-              <li><span>Required to be resourceful and efficient in order to solve issues with minimal training or documentation</span></li>
-              <li><span>Utilizing a large variety of skill sets to take each issue from initial troubleshooting to resolution including log/statistic analysis, internal troubleshooting commands, OS debugging, packet capture analysis, internal process tracing and debugging, as well as engaging engineers when necessary</span></li>
-              <li><span>Required to discover root cause of each issue, including isolation to outside problems not related to the Avere product such as switch or routing problems, network bottlenecks, hardware failures, back-end storage communication, etc.</span></li>
-              <li><span>Direct customer interaction via phone, email, and desktop sharing resolving a wide range of issues from initial configuration, to performance analysis, to complex network/storage/product troubleshooting</span></li>
-              <li><span>Required to document, collect data, and reproduce issues in house if possible, providing engineers with as much information as possible to fix software issues</span></li>
-              <li><span>Providing feedback on product shortcomings, product enhancements, and customer pains</span></li>
-              <li><span>Interfacing with all aspects of company including sales, engineers, marketing, customers, devops, etc.</span></li>
-              <li><span>Trained new engineers as well as interviewing potential new candidates</span></li>
-              <li><span>Wrote tools and scripts for customer configuration, data analysis, and visualization</span></li>
-              <li><span>Documented common problems and solutions</span></li>
-              <li><span>Participated in weekly 24x7 on-call rotation</span></li>
-            </ul>
-          </section>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                      <a href="https://www.localnet.com" target="_blank">
-                    LocalNet Corp.
-                      </a>
-                  </h1>
-                <h2>Linux Systems Administrator</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Feb. 2009 - Jul. 2011</b></h6>
-                <h6 class="location">Buffalo, NY</h6>
-              </div>
-            </div>
-            <p class="description">Member of small team of administrators responsible for 300+ server infrastructure</p>
-
-            <ul class="bullets">
-              <li><span>One of only two local admins who were responsible for all server hardware installation, troubleshooting and maintenance including being trusted with full security access to all buildings, hardware, and software</span></li>
-              <li><span>Regularly on-call in rotation with other admins, as well as "hands-on" on-call for remote admins when hardware needs physical interaction or maintenance</span></li>
-              <li><span>Performed complete power audit of server infrastructure and found that power could be reduced between $13-15k per year by virtualizing physical servers</span></li>
-              <li><span>Created VMware ESXi infrastructure and began complete physical-to-virtual conversion of entire server infrastructure, even manually converting outdated servers that rely on unsupported hardware</span></li>
-              <li><span>Greatly improved server infrastructure by instituting RAID on core non-load-balanced servers as well as helped roll out completely customized Nagios monitoring system</span></li>
-              <li><span>Upgraded customer database from an outdated version of MySQL to new updated hardware with RAID w/BBWC, replication, optimized configuration settings, and appropriate tables converted to InnoDB from MyISAM with performance improvements of 500% in some cases, all with less than 3 hours of downtime</span></li>
-              <li><span>Set up new load-balanced webmail front end and customized distributed email system serving over 250,000 customers in order to institute server side email filtering, without any disruption to email delivery</span></li>
-              <li><span>Inventoried entire server infrastructure using open source software creating complete audit of hardware and software on all servers</span></li>
-              <li><span>Designed server hardware for digital signage distributed enterprise server product</span></li>
-              <li><span>Set up LTSP environment for the company’s call center, re-using old Pentium III desktop PCs distributed across multiple servers saving the company thousands of dollars on machines for tech agents, and giving complete control over what they can do and access</span></li>
-              <li><span>Designated “hardware guy” for all equipment, have built and troubleshot hundreds of servers in a completely heterogeneous environment from many different vendors</span></li>
-              <li><span>Responsible for documenting all completed projects as well as interviewing/training of new admins</span></li>
-              <li><span>Daily monitoring and support of email systems, distributed hosting environments, and disk/tape backups</span></li>
-              <li><span>Kept servers patched for vulnerabilities and compliant with TrustKeeper/Trustwave auditing</span></li>
-              <li><span>Dozens of upgrade/security maintenance windows performed during off hours, usually 2-6am, many times involving coordination with other departments</span></li>
-            </ul>
-          </section>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                      <a href="https://www.ingrammicro.com" target="_blank">
-                    Ingram Micro
-                      </a>
-                  </h1>
-                <h2>Technical Support Engineer II</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Sept. 2006 - Feb. 2009</b></h6>
-                <h6 class="location">Buffalo, NY</h6>
-              </div>
-            </div>
-
-            <ul class="bullets">
-              <li><span>Pre-sales infrastructure and design consultation with worldwide VAR accounts to design and configure solutions for business needs in the areas of networking, wireless, IP telephony, servers/blades, PCs, fibre channel storage, load balancing, and others</span></li>
-              <li><span>Post-sales configuration and troubleshooting of Cisco networks including routers, switches/chassis, voice gateways, firewalls, IP Telephony and Unified Communications, as well as Linux software deployments</span></li>
-              <li><span>Maintenance, configuration, and redesign of a fully functional internal enterprise network for hundreds of users including servers, tape libraries and SAN</span></li>
-              <li><span>Level 2 technician with responsibility of full knowledge of the supported products including escalations from level 1 technicians</span></li>
-              <li><span>Training for new technicians, licensing specialists, and re-sellers in person or via WebEx on all areas of technology including networking, systems/servers, storage, and power</span></li>
-              <li><span>Proactively discovering gaps in knowledge of the team and resolving via team or 1-on-1 training sessions</span></li>
-              <li><span>Provided feedback in multiple areas of Ingram Micro's business directly resulting in improvement of business operations, expenses, efficiency, and reliability including in house applications, remotely located servers and networking equipment</span></li>
-              <li><span>Leader in Ingram Micro's World Class Tech Support which is renowned worldwide as the best in distribution including consistently being voted #1 by CRN magazine and CompTIA; excelling in consistency, accuracy, and prompt response</span></li>
-              <li><span>Leader of the F5 Networks team including off-site training on BIG-IP from F5 in NYC</span></li>
-              <li><span>Installation and configuration of Windows Active Directory/IIS/Exchange servers</span></li>
-            </ul>
-          </section>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                  <h1>
-                    Cyber Source
-                  </h1>
-                <h2>Admin/System Builder/Web Developer</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>Jan. 2002 - Sept. 2006</b></h6>
-                <h6 class="location">Buffalo, NY</h6>
-              </div>
-            </div>
-
-            <ul class="bullets">
-              <li><span>Linux systems administrator including configuration and regular maintenance of production e-mail, web, and backup servers</span></li>
-              <li><span>Website authoring and maintaining</span></li>
-              <li><span>Linux desktop installer including configuration of end user ready Linux machines for home or office use including VMware Workstation, Server, and Player</span></li>
-              <li><span>Configuration and installation of medium-sized office networks including LAN, WAN, and on-site calls</span></li>
-              <li><span>Building complete systems/servers unsupervised</span></li>
-              <li><span>Repairing and troubleshooting software and hardware errors of desktops/laptops</span></li>
-            </ul>
-          </section>
-
-        </div>
+</div><div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><a href="https://www.carbonblack.com" target="_blank" rel="noopener">Carbon Black</a> <span class="entry__acquired">(acquired by VMware)</span></div>
+    <div class="entry__meta">Aug 2016 - Oct 2019</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Senior Software Development Engineer in Test</div>
+<div class="entry__meta">Remote</div>  </div>
+<p class="entry__desc">Test automation and CI/CD for Carbon Black&#39;s EDR (endpoint security) sensor in a restricted, highly secure lab</p>      <ul class="bullets"><li>Architected the pytest framework: hundreds of Windows, Linux, and macOS tests, including simulated malware</li><li>Drove the shift from manual to automated testing in full-cycle CI/CD, freeing tester time and widening coverage</li><li>Built log aggregation (Graylog, Elasticsearch) that flagged anomalous test-run logs, catching bugs early</li></ul>
+    <div class="reveal reveal--bullets">
+      <input type="checkbox" id="reveal-bullets-carbon-black-senior-software-development-engineer-in-test" class="reveal__checkbox">
+      <div class="reveal__peek" style="--reveal-collapsed-height: 1.55em;">
+        <ul class="bullets"><li>Helped containerize the product with Docker for on-demand test environments</li><li>Mentored engineers, reviewed code, and interviewed candidates across roles</li></ul>
       </div>
+      <label for="reveal-bullets-carbon-black-senior-software-development-engineer-in-test" class="reveal__btn">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+        <span class="reveal__label-more">Show 2 more</span>
+        <span class="reveal__label-less">Show less</span>
+      </label>
+    </div>
 
-      <div class="col-sm-12 col-md-6 half-page" id="second-half-page">
-        <div class="block">
-          <h1 class="section-header">Recommendations</h1>
-
-            <section class="experience">
-              <div class="flex-row flex-space-between">
-              </div>
-              <p><i>"Jesse has that rare combination of attributes that make him a delight to have on a team. He is a consummate professional and consistently reliable and conscientious; he is highly skilled in a number of technologies and always adding to his tool belt as a continuous learner; AND he is easy going and just a generally very pleasant human being to be around. If given the opportunity I would hire Jesse without hesitation and very much hope we can work together again someday when the stars align for that. You will not regret a decision to hire him. He's driven and delivers value with whatever he sets his professional mind to accomplishing."</i></p>
-              <footer class="blockquote-footer" style="font-size: 1em;">Mark Schmitt - Director of SaaS Operations, Brainshark</footer>
-            </section>
-            <section class="experience">
-              <div class="flex-row flex-space-between">
-              </div>
-              <p><i>"Jesse joined my team at Carbon Black at an early stage of building a complex automation environment. He got up to speed fast and contributed to both implementation and architecture. Jesse is highly regarded by his teammates and is a great addition to any team. Our automation framework needed to run in a highly secure environment and Jesse was part of the team that made it happen. I highly recommend Jesse, he will elevate any team's technical ability."</i></p>
-              <footer class="blockquote-footer" style="font-size: 1em;">Issam Gharios - VP of Software, HighRes Biosolutions</footer>
-            </section>
-            <section class="experience">
-              <div class="flex-row flex-space-between">
-              </div>
-              <p><i>"I was the first engineer to interview Jesse when he applied for a role at Carbon Black. After speaking with him, I told my manager "You must hire this guy" and we did. As it turned out, Jesse was even better than I had expected. Jesse is meticulous and hard working but also collaborative and friendly. I could distill this down to one word, he's _solid_. He is an exceptional engineer and one of the best Python developers I've ever worked with. I would happily work with Jesse again, in any capacity."</i></p>
-              <footer class="blockquote-footer" style="font-size: 1em;">Matt Cummings - Staff Engineer, Panther Labs</footer>
-            </section>
-            <section class="experience">
-              <div class="flex-row flex-space-between">
-              </div>
-              <p><i>"Jesse is one of the most talented and passionate engineers I have come across throughout my career. His ability to quickly debug and troubleshoot problems, architect elegant solutions, and patiently mentor his peers makes Jesse a rare gem in the field. I haven’t worked with him for a few years now, but we still keep in touch and share new ideas and things we’ve learned along the way. I wouldn’t hesitate to work with Jesse again, and have certainly tried a number of times to no avail!"</i></p>
-              <footer class="blockquote-footer" style="font-size: 1em;">Dave Garbus - SRE/DevOps Consultant</footer>
-            </section>
-            <section class="experience">
-              <div class="flex-row flex-space-between">
-              </div>
-              <p><i>"Jesse is an essential piece of any team he is on. He is excellent at providing direction, feedback, and work quality. Some of my favorite interactions with Jesse were through the code review process, and utilizing that to help grow a culture of quality reviews, and using those reviews as a great learning opportunity. Aside from that, Jesse has great insight on direction and focus for products and roadmaps. Easily one of my favorite coworkers to date."</i></p>
-              <footer class="blockquote-footer" style="font-size: 1em;">Ray Williams - ScrumMaster, Red Hat</footer>
-            </section>
-            <section class="experience">
-              <div class="flex-row flex-space-between">
-              </div>
-              <p><i>"It is always a pleasure to work with Jesse on any project. I've been fortunate enough to have worked with him in two different companies. He has a wide breadth and depth of knowledge around Python, test automation, system administration, vSphere, and many others. He is usually the first person I go to for a review of my code, as he will suggest and guide anyone who asks to get the best code possible merged."</i></p>
-              <footer class="blockquote-footer" style="font-size: 1em;">Joshua Moravec - SDET, Meta</footer>
-            </section>
-        </div>
-
-        <div class="block">
-          <h1 class="section-header">Skills</h1>
-
-          <section class="skills">
-            <ul class="bullets">
-              <li><span>Programming - Python, Advanced</span></li>
-              <li><span>Programming - Bash, Advanced</span></li>
-              <li><span>Programming - PowerShell, Advanced</span></li>
-              <li><span>Programming - PHP, Perl, Java, Basic</span></li>
-              <li><span>Programming - Javascript, Basic</span></li>
-              <li><span>Programming - Ruby, Basic</span></li>
-              <li><span>Systems Administration - Linux, Advanced</span></li>
-              <li><span>Systems Administration - Windows, Experienced</span></li>
-              <li><span>Systems Administration - macOS, Experienced</span></li>
-              <li><span>Web Development - CSS/HTML/HTML5, Intermediate</span></li>
-              <li><span>Varnish Cache (HTTP accelerator)</span></li>
-              <li><span>Amazon Web Services (AWS) (EC2, S3, Lambda, etc.)</span></li>
-              <li><span>Automated testing (Unit, Integration, End-To-End Testing)</span></li>
-              <li><span>Containerization/Orchestration (Tanzu (TKG), Docker, Kubernetes, etc.)</span></li>
-              <li><span>Continuous Integration (CI/CD) (Jenkins, TeamCity, GitLab CI, Travis CI)</span></li>
-              <li><span>Configuration Management (Puppet, Chef, Ansible, Salt, etc.)</span></li>
-              <li><span>Graylog, ELK (Elasticsearch, Logstash, Kibana)</span></li>
-              <li><span>Web Servers (Apache, NGINX, etc.)</span></li>
-              <li><span>Software Version Control (Git/Github/Gitlab, SVN, CVS, etc.)</span></li>
-              <li><span>JMeter load testing</span></li>
-              <li><span>Networking and packet analysis (tcpdump, Wireshark, firewalls, etc.)</span></li>
-              <li><span>Building servers/hardware from consumer to enterprise</span></li>
-              <li><span>Virtualization (VMware vCenter/ESXi, Hyper-V, Xen, OpenVZ, VirtualBox)</span></li>
-              <li><span>Agile Methodologies - Scrum, Kanban</span></li>
-              <li><span>Mail servers (Sendmail, Postfix, qmail, etc.)</span></li>
-              <li><span>Storage Networking (SAN, NFS, SMB, NAS, etc.)</span></li>
-              <li><span>MySQL, PostgreSQL</span></li>
-            </ul>
-          </section>
-        </div>
-        
-        <div class="block">
-          <h1 class="section-header">Talks/Presentations</h1>
-
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Intro to pdb or: How I Found a bug in Requests
-                  <a href="https://www.meetup.com/Python-Buffalo/events/243473519/" target="_blank"><i class="fa-brands fa-meetup"></i></a>
-                  <a href="https://www.jessejoe.com/other/intro_to_pdb/slides/" target="_blank"><i class="fa-solid fa-person-chalkboard"></i></a>
-                </h1>
-              </div>
-              <p>Talk at local Python Buffalo meetup: "Covering basic debugging using the Python debugger (pdb) without an IDE, as well as some more efficient debugging with the more feature-rich iPython debugger (ipdb). We'll mix in a little HTTP troubleshooting to show how I found a bug in the popular Python Requests module."</p>
-            </section>
-        </div>
-
-        <div class="block">
-          <h1 class="section-header">Open Source Projects</h1>
-
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>webcal-combiner
-                  <a href="https://github.com/jessejoe/webcal-combiner" target="_blank"><i class="fa-brands fa-github"></i></a>
-                </h1>
-              </div>
-              <p>Utility to combine multiple webcals into a single calendar</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>vmw-avgo-calculator
-                  <a href="https://vmw-avgo-calculator.streamlit.app/" target="_blank"><i class="fa fa-globe"></i></a>
-                  <a href="https://github.com/jessejoe/vmw-avgo-calculator" target="_blank"><i class="fa-brands fa-github"></i></a>
-                </h1>
-              </div>
-              <p>Streamlit app for calculating values of VMW/AVGO acquisition related stock</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>wcsd-covid
-                  <a href="https://wcsd-covid.github.io/" target="_blank"><i class="fa fa-globe"></i></a>
-                  <a href="https://github.com/jessejoe/wcsd-covid" target="_blank"><i class="fa-brands fa-github"></i></a>
-                </h1>
-              </div>
-              <p>Script for pulling Covid data from the Williamsville Central School District daily updates and publishing them to public charts using Python for web scraping, and Pandas for data analysis</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>boom-client
-                  <a href="https://github.com/jessejoe/boom_client" target="_blank"><i class="fa-brands fa-github"></i></a>
-                </h1>
-              </div>
-              <p>Library for controlling the Boom Equalizer software for Mac, reverse engineered from packet captures</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>kisi-python
-                  <a href="https://github.com/jessejoe/kisi-python" target="_blank"><i class="fa-brands fa-github"></i></a>
-                </h1>
-              </div>
-              <p>Client and scripts for interacting with the KISI lock API</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Streaming Album Playlist Maker
-                  <a href="https://github.com/jessejoe/streaming_album_playlist_maker" target="_blank"><i class="fa-brands fa-github"></i></a>
-                </h1>
-              </div>
-              <p>Script to create playlists from lists of album names for music services like Spotify</p>
-            </section>
-        </div>
-
-        <div class="block">
-          <h1 class="section-header">Open Source Contributions</h1>
-
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>linux-nfs <i class="fa-solid fa-c" title="C"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://www.spinics.net/lists/linux-nfs/msg34682.html" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-                <a href="https://www.spinics.net/lists/linux-nfs/msg34729.html" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-                <a href="https://docs.google.com/document/d/1saQV-yRXCnmLDWrNd2korc-TiAo9eMPf1WwoSej7rJU/edit?usp=sharing" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-              Caching bug in the readdirplus operation in the NFS client of the Linux kernel</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Jenkins - Pipeline: Job plugin <i class="fa-brands fa-jenkins" title="Javascript/Groovy"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/jenkinsci/workflow-job-plugin/pull/164#issuecomment-1029380147" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-              Console for multi-branch pipelines has gotten progressively slower over time</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Selenium <i class="fa-brands fa-java" title="Java"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/SeleniumHQ/selenium/issues/2332" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-              When a Windows client is killed, Grid nodes can leave sessions/browsers open indefinitely</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Appium <i class="fa-brands fa-js-square" title="JavaScript"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/appium/appium/issues/6412" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-                <a href="https://github.com/appium/appium-ios-driver/pull/127" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-                <a href="https://github.com/appium/appium-android-driver/pull/139" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Can no longer specify browserName with Grid desiredcaps</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Twine <i class="fa-brands fa-python" title="Python"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/pypa/twine/pull/337" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Print the response content when upload fails</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>nginx-proxy <i class="fa-brands fa-docker" title="Bash/Docker"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/nginx-proxy/nginx-proxy/pull/913#issuecomment-478276705" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-                <a href="https://github.com/nginx-proxy/nginx-proxy/pull/1263" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Change dhparam positional args to be inherited vars, standardize naming</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Graylog/collector-sidecar <i class="fa-regular fa-gem" title="Ruby"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/Graylog2/collector-sidecar/pull/94" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Specify OS when building packages so they can be built on Mac</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Golang service library <i class="fa-brands fa-golang" title="Go/Bash"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/kardianos/service/issues/78" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-                <a href="https://github.com/kardianos/service/pull/79" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              SysV init script can lead to multiple processes running</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Golang service library <i class="fa-brands fa-golang" title="Go/Bash"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/kardianos/service/pull/80" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Add support for loading environment variables from optional file</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>BitBar <i class="fa-solid fa-scroll" title="Bash"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/matryer/bitbar-plugins/pull/388" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Add more advanced VPN status/connection script</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Ics.py <i class="fa-brands fa-python" title="Python"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/C4ptainCrunch/ics.py/pull/148" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Improve trigger duration parsing logic</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Spotipy <i class="fa-brands fa-python" title="Python"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/plamere/spotipy/issues/167" target="_blank" "><i class="fa-solid fa-bug" title="Bug"></i></a>
-                <a href="https://github.com/plamere/spotipy/pull/169" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Add cache_path as a parameter to prompt_for_user_token()</p>
-            </section>
-            <section class="project">
-              <div class="flex-row flex-space-between">
-                <h1>Falcon <i class="fa-brands fa-python" title="Python"></i>
-                </h1>
-              </div>
-              <p>
-                <a href="https://github.com/falconry/falcon/pull/808" target="_blank" "><i class="fa-solid fa-code-pull-request" title="Pull Request"></i></a>
-              Fix flake8 errors and add additional linting coverage as part of PyCon 2016 Open Source sprints</p>
-            </section>
-        </div>
-        
-        <div class="block">
-          <h1 class="section-header">Education</h1>
-
-          <section class="education">
-            <div class="section-inner-header flex-row flex-space-between">
-              <div class="padding-right-10">
-                <h1>Associate of Occupational Studies Information Technology - Computer Network Systems</h1>
-                <h2>ITT Technical Institute</h2>
-              </div>
-              <h6 class="date">2004 - 2006</h6>
-            </div>
-          </section>
-        </div>
-
-        <div class="block">
-          <h1 class="section-header">Certifications and Training</h1>
-
-          <section class="certificate">
-            <div class="flex-row flex-space-between">
-              <div>
-                <h1>CCNA - Cisco Certified Network Associate</h1>
-                <h2>Cisco</h2>
-              </div>
-            </div>
-          </section>
-          <section class="certificate">
-            <div class="flex-row flex-space-between">
-              <div>
-                <h1>Security Engineering on AWS training</h1>
-                <h2>AWS</h2>
-              </div>
-            </div>
-          </section>
-          <section class="certificate">
-            <div class="flex-row flex-space-between">
-              <div>
-                <h1>Architecting on AWS training</h1>
-                <h2>AWS</h2>
-              </div>
-            </div>
-          </section>
-        </div>
-
-        <div class="block">
-          <h1 class="section-header">Volunteering</h1>
-
-          <section class="experience">
-            <div class="section-inner-header flex-row flex-nowrap flex-space-between">
-              <div class="padding-right-10">
-                <h2>Coach</h2>
-                  <h2>Amherst Youth Basketball</h2>
-              </div>
-              <div class="experience-dateloc">
-                <h6 class="date"><b>2019 - Present</b></h6>
-              </div>
-            </div>
-            <p class="description">Coaching youth basketball and teaching teams to work together</p>
-
-          </section>
-
-        </div>
-
-
-        <!-- (bake-start _if="honors.length") -->
-        <div class="block">
-          <h1 class="section-header"></h1>
-
-          <section class="honors">
-            <ul class="bullets">
-            </ul>
-          </section>
-        </div>
-        <!--(bake-end) -->
+</div><div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><a href="https://www.hudl.com" target="_blank" rel="noopener">Hudl</a></div>
+    <div class="entry__meta">Sep 2014 - Aug 2016</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Quality Engineer</div>
+<div class="entry__meta">Remote</div>  </div>
+<p class="entry__desc">Test automation and CI for Hudl&#39;s sports video platform</p>      <ul class="bullets"><li>Authored the Python test framework (Selenium, Appium, REST/GraphQL) adopted by dozens of teams</li><li>Built hundreds of automated tests and CI pipelines for faster releases; helped run AWS infrastructure on call</li><li>Co-led the Security Guild; trusted interviewer from intern to VP level, helping hire dozens</li></ul>
+    <div class="reveal reveal--bullets">
+      <input type="checkbox" id="reveal-bullets-hudl-quality-engineer" class="reveal__checkbox">
+      <div class="reveal__peek" style="--reveal-collapsed-height: 1.55em;">
+        <ul class="bullets"><li>Contributed upstream fixes to Appium and bug reports to Selenium</li><li>Reviewed code and mentored new engineers</li></ul>
       </div>
-    </main>
-    <!--(bake-start _if="dev=='true'")-->
-    <script src="http://localhost:9002/livereload.js"></script>
-    <!--(bake-end)-->
-    <!--(bake-start _if="personal_info.google_analytics")-->
-    <script async src="https://www.googletagmanager.com/gtag/js?id="></script>
-    <script>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments)};
-      gtag('js', new Date());
-      gtag('config', '');
-    </script>
-    <!--(bake-end)-->
-    <script>
-      (function() {
-        // If the height/width ratio is bigger than or equal to A4 height/width ratio,
-        // it should be portrait.
-        var shouldBePortrait = document.body.offsetHeight / document.body.offsetWidth >= 297 / 210;
+      <label for="reveal-bullets-hudl-quality-engineer" class="reveal__btn">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+        <span class="reveal__label-more">Show 2 more</span>
+        <span class="reveal__label-less">Show less</span>
+      </label>
+    </div>
 
-        var setPageSize = function(size) {
-          var style = document.createElement('style');
-          style.type = 'text/css';
-          style.id = 'print-style';
-          style.media = 'print';
-          // If the style already exists, remove it.
-          var existingEl = document.getElementById(style.id);
-          if (existingEl) {
-            existingEl.parentNode.removeChild(existingEl);
-          }
-          var css = '@media print {' +
-                      '@page {' +
-                        'size: ' + size + ';' +
-                      '}' +
-                    '}';
-          style.appendChild(document.createTextNode(css));
-          document.head.appendChild(style);
-        }
+</div>
+<div class="reveal reveal--entries">
+  <input type="checkbox" id="reveal-earlier-roles" class="reveal__checkbox">
+  <div class="reveal__peek" style="--reveal-collapsed-height: 3.6em;">
+<div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><a href="https://blogs.microsoft.com/blog/2018/01/03/microsoft-to-acquire-avere-systems-accelerating-high-performance-computing-innovation-for-media-and-entertainment-industry-and-beyond/" target="_blank" rel="noopener">Avere Systems</a> <span class="entry__acquired">(acquired by Microsoft)</span></div>
+    <div class="entry__meta">Feb 2013 - Aug 2014</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Software QA Engineer</div>
+<div class="entry__meta">Remote</div>  </div>
+<p class="entry__desc">QA for Avere&#39;s NAS caching appliances</p>      <ul class="bullets"><li>Built the Selenium framework for cross-browser GUI automation</li><li>Wrote test automation and test plans for networking, install/upgrade, and configuration</li></ul>
 
-        var prepareSinglePagePrint = function() {
-          var div = document.createElement('div');
-          div.id = 'dummy-div';
-          div.style.width = '1cm';
-          document.body.appendChild(div);
-          while (!document.getElementById(div.id)) true; // wait until the element is rendered
-          var pixelCmRatio = div.offsetWidth; // get the pixel / cm ratio
-          div.parentNode.removeChild(div); // remove the dummy element from DOM
+</div><div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><a href="https://blogs.microsoft.com/blog/2018/01/03/microsoft-to-acquire-avere-systems-accelerating-high-performance-computing-innovation-for-media-and-entertainment-industry-and-beyond/" target="_blank" rel="noopener">Avere Systems</a></div>
+    <div class="entry__meta">Jul 2011 - Feb 2013</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Customer Experience Engineer</div>
+<div class="entry__meta">Pittsburgh, PA</div>  </div>
+<p class="entry__desc">Enterprise support for Avere appliances in complex network and storage environments</p>      <ul class="bullets"><li>Root-caused customer issues end to end (packet captures, logs, OS debugging), including problems outside the product in switching, routing, and back-end storage</li><li>Worked directly with customers from setup to performance troubleshooting, reproducing issues in-house for engineering, and wrote tools for configuration and data analysis</li><li>Trained new engineers, interviewed candidates, and covered 24x7 on-call</li></ul>
 
-          var pageWidth, pageHeight;
-          if (shouldBePortrait) {
-            pageHeight = document.body.offsetHeight / pixelCmRatio + 0.1;
-            pageWidth = pageHeight * 210 / 297;
-          } else {
-            pageWidth = document.body.offsetWidth / pixelCmRatio + 0.1;
-            pageHeight = pageWidth * 210 / 297;
-          }
-          setPageSize(pageWidth + 'cm ' + pageHeight + 'cm');
-        };
+</div><div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><a href="https://www.localnet.com" target="_blank" rel="noopener">LocalNet Corp.</a></div>
+    <div class="entry__meta">Feb 2009 - Jul 2011</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Linux Systems Administrator</div>
+<div class="entry__meta">Buffalo, NY</div>  </div>
+<p class="entry__desc">On-site admin (one of two) for a dial-up ISP and hosting provider&#39;s 300+ servers</p>      <ul class="bullets"><li>Found $13-15k/year in power savings through a power audit, then built the VMware ESXi environment and led the physical-to-virtual migration</li><li>Built from scratch the thin-client (LTSP) system that ran the entire call center on reused desktops, avoiding new hardware purchases</li><li>Migrated the customer database to replicated, tuned MySQL on new hardware: up to 500% faster with under 3 hours of downtime</li><li>Rebuilt load-balanced webmail with server-side filtering for 250,000+ customers, with no delivery disruption</li><li>Hardware and reliability lead: built and troubleshot hundreds of multi-vendor servers, added RAID and custom Nagios monitoring, and kept systems patched and Trustwave-compliant</li></ul>
 
-        var prepareA4Print = function() {
-          if (shouldBePortrait) {
-            setPageSize('A4 portrait');
-          } else {
-            setPageSize('A4 landscape');
-          }
-        };
+</div><div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><a href="https://www.ingrammicro.com" target="_blank" rel="noopener">Ingram Micro</a></div>
+    <div class="entry__meta">Sep 2006 - Feb 2009</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Technical Support Engineer II</div>
+<div class="entry__meta">Buffalo, NY</div>  </div>
+<p class="entry__desc">Level 2 support and pre-sales design for worldwide reseller accounts</p>      <ul class="bullets"><li>Designed pre-sales solutions for worldwide resellers (networking, IP telephony, servers, Fibre Channel storage, load balancing) and handled post-sales Cisco troubleshooting</li><li>Formal lead and top expert of the F5 Networks support team, in a support org voted #1 in distribution by CRN and CompTIA</li><li>Maintained and redesigned the internal enterprise network (servers, tape libraries, SAN) for hundreds of users</li><li>Trained technicians and resellers on networking, servers, storage, and power</li></ul>
 
-        var preparePrint = function() {
-          var isSinglePage = confirm('Fit on a single page?');
-          if (isSinglePage) {
-            prepareSinglePagePrint();
-          } else {
-            prepareA4Print();
-          }
-        };
+</div><div class="entry">
+<div class="entry__head">
+    <div class="entry__title"><span class="entry__company">Cyber Source</span></div>
+    <div class="entry__meta">Jan 2002 - Sep 2006</div>
+  </div>
+  <div class="entry__head entry__head--sub">
+    <div class="entry__role">Admin/System Builder/Web Developer</div>
+<div class="entry__meta">Buffalo, NY</div>  </div>
+<p class="entry__desc">Local computer business: custom-built PCs, repair, dial-up internet, and web and email hosting</p>      <ul class="bullets"><li>Administered the production Linux email, web, and backup servers behind the company&#39;s hosting and dial-up customers, and built customer websites</li><li>Hand-built custom systems and servers, and installed office networks (LAN/WAN)</li></ul>
 
-        window.onload = prepareSinglePagePrint;
+</div>  </div>
+  <label for="reveal-earlier-roles" class="reveal__btn">
+    <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+    <span class="reveal__label-more">Show 5 earlier roles</span>
+    <span class="reveal__label-less">Show less</span>
+  </label>
+</div>
+</section>
+<section class="section">
+<h2>Projects</h2>    <div class="project">
+  <span class="project__name">Resume generator (this site)</span>
+  <span class="project__links">
+<a href="https://github.com/jessejoe/jessejoe.github.io/tree/master/v2" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg> source</a>  </span>
+  <div class="project__desc">Python tool, built with AI-assisted development (Claude Code), that generates this website and two PDF resumes from one set of YAML content. Highlight, standard, and archive tiers condense 20+ years into a 2-page resume without losing the complete record, and per-job targets tailor versions by tag. Jinja2 templates, WeasyPrint PDFs, light and dark themes.
+</div>
+</div>
+<div class="project">
+  <span class="project__name">webcal-combiner</span>
+  <span class="project__links">
+<a href="https://github.com/jessejoe/webcal-combiner" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg> source</a>  </span>
+  <div class="project__desc">Utility to combine multiple webcals into a single calendar</div>
+</div>
 
-        // Prepare the page for printing before the print dialog.
-        document.addEventListener('keydown', function (e) {
-          e = e || window.event;
-          var isMac = window.navigator.platform.toUpperCase().indexOf('MAC') >= 0;
-          if (e.keyCode === 80 && (isMac ? e.metaKey : e.ctrlKey)) {
-            // Cmd+P (on Mac) or Ctrl+P (on non-Mac) is pressed.
-            e.preventDefault(); // cancel the default print event
-            preparePrint();
-            window.print();
-          }
-        }, true);
-      }());
-    </script>
-  </body>
+    <div class="reveal reveal--list">
+      <input type="checkbox" id="reveal-section-projects" class="reveal__checkbox">
+      <div class="reveal__peek" style="--reveal-collapsed-height: 3.6em;">
+        <div class="project">
+  <span class="project__name">vmw-avgo-calculator</span>
+  <span class="project__links">
+<a href="https://vmw-avgo-calculator.streamlit.app/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1.5 1.5M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1.5-1.5"/></svg> demo</a><a href="https://github.com/jessejoe/vmw-avgo-calculator" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg> source</a>  </span>
+  <div class="project__desc">Streamlit app for calculating values of the VMW/AVGO acquisition-related stock</div>
+</div>
+<div class="project">
+  <span class="project__name">wcsd-covid</span>
+  <span class="project__links">
+<a href="https://wcsd-covid.github.io/" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M10 14a5 5 0 007 0l3-3a5 5 0 00-7-7l-1.5 1.5M14 10a5 5 0 00-7 0l-3 3a5 5 0 007 7l1.5-1.5"/></svg> demo</a><a href="https://github.com/jessejoe/wcsd-covid" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg> source</a>  </span>
+  <div class="project__desc">Script for pulling COVID data from the Williamsville Central School District daily updates and publishing them to public charts using Python for web scraping and pandas for data analysis</div>
+</div>
+<div class="project">
+  <span class="project__name">boom-client</span>
+  <span class="project__links">
+<a href="https://github.com/jessejoe/boom_client" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg> source</a>  </span>
+  <div class="project__desc">Library for controlling the Boom Equalizer software for Mac, reverse engineered from packet captures</div>
+</div>
+<div class="project">
+  <span class="project__name">kisi-python</span>
+  <span class="project__links">
+<a href="https://github.com/jessejoe/kisi-python" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg> source</a>  </span>
+  <div class="project__desc">Client and scripts for interacting with the KISI lock API</div>
+</div>
+<div class="project">
+  <span class="project__name">Streaming Album Playlist Maker</span>
+  <span class="project__links">
+<a href="https://github.com/jessejoe/streaming_album_playlist_maker" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.5 2 2 6.6 2 12.3c0 4.5 2.9 8.4 7 9.7.5.1.7-.2.7-.5v-1.9c-2.9.6-3.5-1.4-3.5-1.4-.5-1.2-1.1-1.6-1.1-1.6-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.6 2.4 1.1 3 .9.1-.7.4-1.1.6-1.4-2.3-.3-4.7-1.2-4.7-5.2 0-1.1.4-2 1-2.8-.1-.3-.5-1.4.1-2.9 0 0 .8-.3 2.7 1a9.2 9.2 0 015 0c1.9-1.3 2.7-1 2.7-1 .5 1.5.2 2.6.1 2.9.6.8 1 1.7 1 2.8 0 4-2.4 4.9-4.7 5.1.4.3.7 1 .7 2v3c0 .3.2.6.7.5 4.1-1.3 7-5.2 7-9.7C22 6.6 17.5 2 12 2z"/></svg> source</a>  </span>
+  <div class="project__desc">Script to create playlists from lists of album names for music services like Spotify</div>
+</div>
+
+      </div>
+      <label for="reveal-section-projects" class="reveal__btn">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+        <span class="reveal__label-more">Show 5 more</span>
+        <span class="reveal__label-less">Show less</span>
+      </label>
+    </div>
+</section>
+<section class="section">
+<h2>Open Source Contributions</h2>    <div class="contribution">
+  <div>
+    <span class="contribution__name">linux-nfs</span><span class="contribution__badge">C</span>    <div class="contribution__desc">NFSv3 client regression that discarded readdirplus cookies; traced it to the exact commit by building kernels on either side, and the commit&#39;s author confirmed the cause</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://www.spinics.net/lists/linux-nfs/msg34682.html" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a><a href="https://www.spinics.net/lists/linux-nfs/msg34729.html" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a><a href="https://docs.google.com/document/d/1saQV-yRXCnmLDWrNd2korc-TiAo9eMPf1WwoSej7rJU/edit?usp=sharing" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">Jenkins - Pipeline: Job plugin</span><span class="contribution__badge">Java</span>    <div class="contribution__desc">Console for multi-branch pipelines has gotten progressively slower over time</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/jenkinsci/workflow-job-plugin/pull/164#issuecomment-1029380147" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">Selenium</span><span class="contribution__badge">Java</span>    <div class="contribution__desc">When a Windows client is killed, Grid nodes can leave sessions/browsers open indefinitely</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/SeleniumHQ/selenium/issues/2332" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a>  </div>
+</div>
+
+    <div class="reveal reveal--list">
+      <input type="checkbox" id="reveal-section-contributions" class="reveal__checkbox">
+      <div class="reveal__peek" style="--reveal-collapsed-height: 3.6em;">
+        <div class="contribution">
+  <div>
+    <span class="contribution__name">Appium</span><span class="contribution__badge">JavaScript</span>    <div class="contribution__desc">Can no longer specify browserName with Grid desiredcaps</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/appium/appium/issues/6412" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a><a href="https://github.com/appium/appium-ios-driver/pull/127" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a><a href="https://github.com/appium/appium-android-driver/pull/139" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">Twine</span><span class="contribution__badge">Python</span>    <div class="contribution__desc">Print the response content when upload fails</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/pypa/twine/pull/337" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">nginx-proxy</span><span class="contribution__badge">Docker</span>    <div class="contribution__desc">Change dhparam positional args to be inherited vars, standardize naming</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/nginx-proxy/nginx-proxy/pull/1263#issuecomment-478276705" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a><a href="https://github.com/nginx-proxy/nginx-proxy/pull/1263" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">Graylog/collector-sidecar</span><span class="contribution__badge">Ruby</span>    <div class="contribution__desc">Specify OS when building packages so they can be built on Mac</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/Graylog2/collector-sidecar/pull/94" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">Golang service library</span><span class="contribution__badge">Go</span>    <div class="contribution__desc">SysV init script can lead to multiple processes running</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/kardianos/service/issues/78" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a><a href="https://github.com/kardianos/service/pull/79" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">Golang service library</span><span class="contribution__badge">Go</span>    <div class="contribution__desc">Add support for loading environment variables from optional file</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/kardianos/service/pull/80" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">BitBar</span><span class="contribution__badge">Bash</span>    <div class="contribution__desc">Add more advanced VPN status/connection script</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/matryer/bitbar-plugins/pull/388" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">ics.py</span><span class="contribution__badge">Python</span>    <div class="contribution__desc">Improve trigger duration parsing logic</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/C4ptainCrunch/ics.py/pull/148" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">Spotipy</span><span class="contribution__badge">Python</span>    <div class="contribution__desc">Add cache_path as a parameter to prompt_for_user_token()</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/plamere/spotipy/issues/167" target="_blank" rel="noopener" title="Bug report"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="8" y="7" width="8" height="11" rx="4"/><path d="M12 7V4M9 4l1.5 1.5M15 4l-1.5 1.5M4 10l4 1M4 17l4-1M20 10l-4 1M20 17l-4-1M9 18l-2 3M15 18l2 3"/></svg></a><a href="https://github.com/plamere/spotipy/pull/169" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+<div class="contribution">
+  <div>
+    <span class="contribution__name">Falcon</span><span class="contribution__badge">Python</span>    <div class="contribution__desc">Fix flake8 errors and add additional linting coverage as part of PyCon 2016 Open Source sprints</div>
+  </div>
+  <div class="contribution__links">
+<a href="https://github.com/falconry/falcon/pull/808" target="_blank" rel="noopener" title="Pull Request"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="6" cy="6" r="2.2"/><circle cx="6" cy="18" r="2.2"/><circle cx="18" cy="6" r="2.2"/><path d="M6 8.2V15.8M18 8.2v5c0 1.5-1 2.8-3 2.8h-3"/></svg></a>  </div>
+</div>
+
+      </div>
+      <label for="reveal-section-contributions" class="reveal__btn">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+        <span class="reveal__label-more">Show 10 more</span>
+        <span class="reveal__label-less">Show less</span>
+      </label>
+    </div>
+</section>
+<section class="section">
+<h2>Talks</h2>    <div class="talk">
+  <div class="talk__title">Intro to pdb, or: How I Found a Bug in Requests</div>
+<p class="entry__desc">Talk at the local Python Buffalo meetup covering basic debugging using the Python debugger (pdb) without an IDE, as well as some more efficient debugging with the more feature-rich IPython debugger (ipdb). Mixes in a little HTTP troubleshooting to show how a bug was found in the popular Python Requests module.
+</p>  <div class="talk__links">
+<a href="https://www.meetup.com/Python-Buffalo/events/243473519/" target="_blank" rel="noopener">Event</a><a href="https://www.jessejoe.com/other/intro_to_pdb/slides/" target="_blank" rel="noopener">Slides</a>  </div>
+</div>
+
+</section>
+<section class="section">
+<h2>Volunteering</h2>    <div class="volunteer-entry">
+  <div class="entry__head">
+    <div class="volunteer-entry__title">Coach | Amherst Youth Basketball</div>
+    <div class="entry__meta">2019 - Present</div>
+  </div>
+<p class="entry__desc">Coaching youth basketball and teaching teams to work together</p></div>
+
+</section>
+      </div>
+      <div class="col-side">
+<section class="section">
+<h2>Recommendations</h2>    <div class="recommendation">
+  <p class="recommendation__quote">I was the first engineer to interview Jesse when he applied for a role at Carbon Black. After speaking with him, I told my manager &#34;You must hire this guy&#34; and we did. As it turned out, Jesse was even better than I had expected. Jesse is meticulous and hard working but also collaborative and friendly. I could distill this down to one word, he&#39;s solid. He is an exceptional engineer and one of the best Python developers I&#39;ve ever worked with. I would happily work with Jesse again, in any capacity.</p>
+  <div class="recommendation__attribution">Matt Cummings<span> | Staff Engineer, Panther Labs</span></div>
+</div>
+<div class="recommendation">
+  <p class="recommendation__quote">Jesse is one of the most talented and passionate engineers I have come across throughout my career. His ability to quickly debug and troubleshoot problems, architect elegant solutions, and patiently mentor his peers makes Jesse a rare gem in the field. I haven&#39;t worked with him for a few years now, but we still keep in touch and share new ideas and things we&#39;ve learned along the way. I wouldn&#39;t hesitate to work with Jesse again, and have certainly tried a number of times to no avail!</p>
+  <div class="recommendation__attribution">Dave Garbus<span> | SRE/DevOps Consultant</span></div>
+</div>
+
+    <div class="reveal reveal--list">
+      <input type="checkbox" id="reveal-section-recommendations" class="reveal__checkbox">
+      <div class="reveal__peek" style="--reveal-collapsed-height: 3.6em;">
+        <div class="recommendation">
+  <p class="recommendation__quote">Jesse has that rare combination of attributes that make him a delight to have on a team. He is a consummate professional and consistently reliable and conscientious; he is highly skilled in a number of technologies and always adding to his tool belt as a continuous learner; AND he is easy going and just a generally very pleasant human being to be around. If given the opportunity I would hire Jesse without hesitation and very much hope we can work together again someday when the stars align for that. You will not regret a decision to hire him. He&#39;s driven and delivers value with whatever he sets his professional mind to accomplishing.</p>
+  <div class="recommendation__attribution">Mark Schmitt<span> | Director of SaaS Operations, Brainshark</span></div>
+</div>
+<div class="recommendation">
+  <p class="recommendation__quote">Jesse joined my team at Carbon Black at an early stage of building a complex automation environment. He got up to speed fast and contributed to both implementation and architecture. Jesse is highly regarded by his teammates and is a great addition to any team. Our automation framework needed to run in a highly secure environment and Jesse was part of the team that made it happen. I highly recommend Jesse, he will elevate any team&#39;s technical ability.</p>
+  <div class="recommendation__attribution">Issam Gharios<span> | VP of Software, HighRes Biosolutions</span></div>
+</div>
+<div class="recommendation">
+  <p class="recommendation__quote">Jesse is an essential piece of any team he is on. He is excellent at providing direction, feedback, and work quality. Some of my favorite interactions with Jesse were through the code review process, and utilizing that to help grow a culture of quality reviews, and using those reviews as a great learning opportunity. Aside from that, Jesse has great insight on direction and focus for products and roadmaps. Easily one of my favorite coworkers to date.</p>
+  <div class="recommendation__attribution">Ray Williams<span> | ScrumMaster, Red Hat</span></div>
+</div>
+<div class="recommendation">
+  <p class="recommendation__quote">It is always a pleasure to work with Jesse on any project. I&#39;ve been fortunate enough to have worked with him in two different companies. He has a wide breadth and depth of knowledge around Python, test automation, system administration, vSphere, and many others. He is usually the first person I go to for a review of my code, as he will suggest and guide anyone who asks to get the best code possible merged.</p>
+  <div class="recommendation__attribution">Joshua Moravec<span> | SDET, Meta</span></div>
+</div>
+
+      </div>
+      <label for="reveal-section-recommendations" class="reveal__btn">
+        <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M6 9l6 6 6-6"/></svg>
+        <span class="reveal__label-more">Show 4 more</span>
+        <span class="reveal__label-less">Show less</span>
+      </label>
+    </div>
+</section>
+<section class="section">
+<h2>Skills</h2>    <div class="skill-group">
+  <div class="skill-group__name">Bare-Metal &amp; Data Center</div>
+  <div class="skill-item"><span>Provisioning (Foreman, Kickstart, PXE/iPXE, UEFI)</span></div>
+  <div class="skill-item"><span>Image-based OS (bootc, OCI images) &amp; custom Linux kernel builds</span></div>
+  <div class="skill-item"><span>Out-of-band management (Redfish, IPMI)</span></div>
+  <div class="skill-item"><span>Server hardware, cabling &amp; on-site diagnostics</span></div>
+</div>
+<div class="skill-group">
+  <div class="skill-group__name">Server Security &amp; Hardening</div>
+  <div class="skill-item"><span>Secure Boot &amp; TPM 2.0 (measured boot, PCR binding)</span></div>
+  <div class="skill-item"><span>Signed kernels, modules &amp; container images</span></div>
+  <div class="skill-item"><span>Disk encryption (LUKS, Opal SED)</span></div>
+  <div class="skill-item"><span>OS lockdown (read-only images, SELinux)</span></div>
+  <div class="skill-item"><span>Data sanitization (NIST SP 800-88)</span></div>
+</div>
+<div class="skill-group">
+  <div class="skill-group__name">AI-Assisted Engineering</div>
+  <div class="skill-item"><span>Claude Code, GitHub Copilot, AWS Bedrock</span></div>
+  <div class="skill-item"><span>Spec-driven &amp; multi-agent workflows, MCP</span></div>
+  <div class="skill-item"><span>Context engineering (reusable skills, project memory)</span></div>
+  <div class="skill-item"><span>Sandboxed agent execution (containerized, network-restricted)</span></div>
+  <div class="skill-item"><span>Team AI workflow design &amp; adoption</span></div>
+</div>
+<div class="skill-group">
+  <div class="skill-group__name">OS &amp; Languages</div>
+  <div class="skill-item"><span>Linux (RHEL/Rocky, Ubuntu/Debian, most others)</span></div>
+  <div class="skill-item"><span>Python (pytest)</span><span class="skill-item__level">Advanced</span></div>
+  <div class="skill-item"><span>Bash</span><span class="skill-item__level">Advanced</span></div>
+  <div class="skill-item"><span>PowerShell</span><span class="skill-item__level">Intermediate</span></div>
+  <div class="skill-item"><span>Windows</span><span class="skill-item__level">Experienced</span></div>
+  <div class="skill-item"><span>macOS</span><span class="skill-item__level">Experienced</span></div>
+  <div class="skill-item"><span>HTML5 / CSS</span><span class="skill-item__level">Intermediate</span></div>
+  <div class="skill-item"><span>JavaScript</span><span class="skill-item__level">Basic</span></div>
+</div>
+<div class="skill-group">
+  <div class="skill-group__name">Infrastructure &amp; DevOps</div>
+  <div class="skill-item"><span>Infrastructure as code &amp; config management (Terraform, Ansible/AWX, Puppet, Chef, Salt)</span></div>
+  <div class="skill-item"><span>Containers (Docker, Kubernetes, Tanzu/TKG)</span></div>
+  <div class="skill-item"><span>CI/CD &amp; artifacts (Jenkins, GitLab CI, Artifactory)</span></div>
+  <div class="skill-item"><span>AWS (EC2, S3, Lambda)</span></div>
+  <div class="skill-item"><span>Virtualization (VMware vSphere/ESXi, Hyper-V)</span></div>
+  <div class="skill-item"><span>Test automation (unit, integration, end-to-end; Selenium, Appium)</span></div>
+  <div class="skill-item"><span>Web servers (Apache, NGINX)</span></div>
+  <div class="skill-item"><span>MySQL, PostgreSQL</span></div>
+  <div class="skill-item"><span>Storage networking (SAN, NFS, SMB, NAS)</span></div>
+  <div class="skill-item"><span>Git / GitHub / GitLab</span></div>
+</div>
+<div class="skill-group">
+  <div class="skill-group__name">Observability &amp; Operations</div>
+  <div class="skill-item"><span>Grafana, Datadog, Nagios, Graylog/ELK</span></div>
+  <div class="skill-item"><span>On-call, incident response &amp; root-cause analysis</span></div>
+</div>
+<div class="skill-group">
+  <div class="skill-group__name">CDN &amp; Networking</div>
+  <div class="skill-item"><span>Varnish Cache, Apache Traffic Control</span></div>
+  <div class="skill-item"><span>DNS, DHCP, BGP (BIRD), LLDP</span></div>
+  <div class="skill-item"><span>Load balancing (F5 BIG-IP, HAProxy)</span></div>
+  <div class="skill-item"><span>Packet analysis (tcpdump, Wireshark)</span></div>
+</div>
+
+</section>
+<section class="section">
+<h2>Education</h2>    <div class="simple-entry">
+  <div class="simple-entry__title">ITT Technical Institute</div>
+  <div class="simple-entry__meta">Associate degree, Information Technology - Computer Network Systems · 2004 - 2006</div>
+</div>
+
+</section>
+<section class="section">
+<h2>Certifications &amp; Training</h2>    <div class="simple-entry">
+  <div class="simple-entry__title">CCNA - Cisco Certified Network Associate</div>
+  <div class="simple-entry__meta">Cisco</div>
+</div>
+<div class="simple-entry">
+  <div class="simple-entry__title">Security Engineering on AWS training</div>
+  <div class="simple-entry__meta">AWS</div>
+</div>
+<div class="simple-entry">
+  <div class="simple-entry__title">Architecting on AWS training</div>
+  <div class="simple-entry__meta">AWS</div>
+</div>
+
+</section>
+      </div>
+    </div>
+<footer class="footer">
+  <span>Updated 2026-12-03</span>
+  <span class="footer__pdf-links">
+<a href="JesseJarzynkaResume.pdf" target="_blank" rel="noopener">Resume (PDF)</a><a href="JesseJarzynkaCareerHistory.pdf" target="_blank" rel="noopener">Complete career history (PDF)</a>  </span>
+</footer>
+  </div>
+  <script>
+    (function () {
+      var btn = document.getElementById("theme-toggle");
+      var root = document.documentElement;
+      var media = window.matchMedia("(prefers-color-scheme: dark)");
+
+      function currentTheme() {
+        return root.getAttribute("data-theme") || (media.matches ? "dark" : "light");
+      }
+
+      btn.addEventListener("click", function () {
+        var next = currentTheme() === "dark" ? "light" : "dark";
+        root.setAttribute("data-theme", next);
+        try { localStorage.setItem("theme", next); } catch (e) {}
+      });
+    })();
+  </script>
+</body>
 </html>

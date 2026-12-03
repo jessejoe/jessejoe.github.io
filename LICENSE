@@ -1,6 +1,14 @@
-The MIT License (MIT)
+MIT License
 
-Copyright (c) 2016 Samed Düzçay
+Copyright (c) 2026 Jesse Jarzynka
+
+This license covers the code in this repository: the resume generator in v2/
+(Python, templates, and stylesheets). It does not cover the resume content or
+personal material, which remain all rights reserved and may not be reused:
+v2/content/, v2/static/img/, and the built site and PDFs in docs/.
+
+The bundled Source Sans 3 font files in v2/static/fonts/ are licensed separately
+under the SIL Open Font License; see v2/static/fonts/OFL.txt.
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
