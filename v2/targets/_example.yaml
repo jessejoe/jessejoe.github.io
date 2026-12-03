@@ -19,6 +19,14 @@ sections:
   experiences:
     include_tags: [sre-devops, infrastructure, leadership]   # omit to include all entries
     # exclude_ids: [cyber-source-admin]                       # match by "<company>-<role>" slug
-    # order: [disney-streaming-lead-product-software-engineer]  # explicit reorder; rest appended after
+    # order: [the-walt-disney-company-lead-software-engineer]  # explicit reorder; rest appended after
+    # descriptions:          # replace a role's one-line description, by entry id
+    #   carbon-black-senior-software-development-engineer-in-test: "Test automation for the EDR sensor"
+    # highlights:            # replace a role's highlight bullets (what the 2-page PDF shows), in order
+    #   the-walt-disney-company-lead-software-engineer:
+    #     - "First bullet, **bold** works here too"
+    #     - "Second bullet"
   projects:
     exclude_all: true
+
+# skills_order: [Server Security & Hardening, Bare-Metal & Data Center]  # categories to list first

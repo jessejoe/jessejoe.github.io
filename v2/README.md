@@ -96,7 +96,8 @@ Everything lives in `content/*.yaml`. A few things worth knowing:
 
 Copy `targets/_example.yaml` to `targets/<name>.yaml` and edit it — it can override
 the profession/summary text, filter experiences/projects by tag or id, reorder
-entries, or exclude a section entirely. Then:
+entries, replace a role's description and highlight bullets, reorder skill groups,
+or exclude a section entirely. Then:
 
 ```bash
 python build.py --target=<name>

@@ -101,13 +101,18 @@ def apply_target(content, target):
         if exclude_ids:
             items = [i for i in items if i.get("id") not in exclude_ids]
 
-        bullet_tags = rules.get("bullet_include_tags")
-        if bullet_tags and section == "experiences":
+        if section == "experiences":
+            # `descriptions` / `highlights` re-pitch a role for this target, keyed by
+            # entry id. Replacement highlights take the place of the entry's
+            # highlight-tier bullets (standard and archive bullets are kept), so the
+            # 2-page PDF shows exactly the listed bullets, in the listed order.
             for i in items:
-                i["description_bullets"] = [
-                    b for b in i["description_bullets"]
-                    if not bullet_tags or b.get("tier") == "highlight"
-                ]
+                if i.get("id") in (rules.get("descriptions") or {}):
+                    i["description"] = rules["descriptions"][i["id"]]
+                new_highlights = (rules.get("highlights") or {}).get(i.get("id"))
+                if new_highlights:
+                    rest = [b for b in i["description_bullets"] if b.get("tier") != "highlight"]
+                    i["description_bullets"] = [{"text": t, "tier": "highlight"} for t in new_highlights] + rest
 
         order = rules.get("order")
         if order:
@@ -116,5 +121,11 @@ def apply_target(content, target):
             items = ordered + list(by_id.values())
 
         content[section] = items
+
+    # `skills_order` lists skill categories to put first; the rest follow in their usual order.
+    skills_order = target.get("skills_order")
+    if skills_order and "skills" in content:
+        rank = {name: n for n, name in enumerate(skills_order)}
+        content["skills"] = sorted(content["skills"], key=lambda g: rank.get(g["category"], len(rank)))
 
     return content
