@@ -7,16 +7,14 @@ mode: summary
 personal_info_overrides:
   profession: "Lead Infrastructure Security & Platform Engineer"
   summary: >
-    Infrastructure engineer with 20+ years building and securing server fleets: Secure Boot,
-    TPM-bound encryption, signed images, and audit-ready change control. At Disney I own CDN
-    server provisioning, including servers inside third-party networks, and designed image-based
-    patching that ships fixes fast without breaking production. Python-first, with AI-assisted
-    engineering built in.
+    Infrastructure engineer with 20+ years building and securing server fleets, six of them in
+    endpoint security at Carbon Black and VMware. Deep in Secure Boot, TPM-bound encryption,
+    signed images, and audit-ready change control. At Disney I own CDN server provisioning, with
+    servers inside third-party networks, and designed image-based patching that ships fixes fast
+    without breaking production.
 
 sections:
   experiences:
-    descriptions:
-      carbon-black-senior-software-development-engineer-in-test: "Test automation and CI/CD for Carbon Black's endpoint detection and response (EDR) sensor"
     highlights:
       the-walt-disney-company-lead-software-engineer:
         - "Re-architected deployment from Kickstart and 1-2 hour Ansible runs to immutable, signed bootc images with TPM-bound disk encryption, so servers run securely in third-party networks"

@@ -69,7 +69,7 @@
   location: Remote
   tier: highlight
   tags: [sre-devops, leadership, infrastructure]
-  description: "Owned the Security Business Unit's shared test lab (vSphere, Jenkins, GitLab, Artifactory), running thousands of test VMs a week for hundreds of engineers"
+  description: "Owned the shared test lab (vSphere, Jenkins, GitLab) for VMware's Security Business Unit, formerly Carbon Black: thousands of test VMs a week for hundreds of engineers"
   description_bullets:
     - text: "Drove sequencing and cutover for the lab's cross-country data center migration, with almost no downtime"
       tier: highlight
@@ -108,7 +108,7 @@
   location: Remote
   tier: highlight
   tags: [python, testing-qa, leadership]
-  description: "Test automation and CI/CD for the endpoint detection sensor"
+  description: "Test automation and CI/CD for Carbon Black's endpoint detection and response (EDR) security sensor"
   description_bullets:
     - text: "Architected the sensor's pytest framework: hundreds of tests across Windows, Linux, and macOS in Jenkins"
       tier: highlight
