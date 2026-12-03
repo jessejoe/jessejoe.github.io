@@ -2,7 +2,7 @@
 *.ignored.*
 .vscode
 
-v2/.venv/
-v2/dist/
-v2/__pycache__/
+generator/.venv/
+generator/dist/
+generator/__pycache__/
 

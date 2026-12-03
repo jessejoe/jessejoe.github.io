@@ -5,7 +5,7 @@
     archive tiers condense 20+ years into a 2-page resume without losing the complete
     record, and per-job targets tailor versions by tag. Jinja2 templates, WeasyPrint
     PDFs, light and dark themes.
-  github: https://github.com/jessejoe/jessejoe.github.io/tree/master/v2
+  github: https://github.com/jessejoe/jessejoe.github.io/tree/master/generator
 
 - name: webcal-combiner
   description: Utility to combine multiple webcals into a single calendar
