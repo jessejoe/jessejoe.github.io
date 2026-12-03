@@ -7,7 +7,7 @@
       which some applicant tracking systems and file browsers read. -#}
   <meta name="author" content="{{ personal_info.name }}">
   <meta name="description" content="{{ personal_info.profession }} resume">
-  <meta name="keywords" content="{{ skills | map(attribute='category') | join(', ') }}">
+  <meta name="keywords" content="{{ personal_info.pdf_keywords | join(', ') if personal_info.pdf_keywords else skills | map(attribute='category') | join(', ') }}">
   <link rel="stylesheet" href="css/style.css">
   <link rel="stylesheet" href="css/print.css">
   {% include "partials/theme_vars.html" %}

@@ -18,7 +18,7 @@ personal_info_overrides:
 sections:
   experiences:
     include_tags: [sre-devops, infrastructure, leadership]   # omit to include all entries
-    # exclude_ids: [cyber-source-admin]                       # match by "<company>-<role>" slug
+    # exclude_ids: [cyber-source-admin-system-builder-web-developer]  # match by "<company>-<role>" slug
     # order: [the-walt-disney-company-lead-software-engineer]  # explicit reorder; rest appended after
     # descriptions:          # replace a role's one-line description, by entry id
     #   carbon-black-senior-software-development-engineer-in-test: "Test automation for the EDR sensor"

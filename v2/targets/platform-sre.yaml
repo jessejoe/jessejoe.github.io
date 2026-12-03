@@ -15,13 +15,13 @@ sections:
   experiences:
     highlights:
       the-walt-disney-company-lead-software-engineer:
-        - "Led the worldwide migration of every caching server to in-house software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
+        - "Led the worldwide migration of every caching server to Disney's own caching software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
         - "Built the provisioning pipeline (Foreman, Ansible, Python) that powered the fleet-wide migration, unifying several teams' processes and cutting cluster builds from **2-3 weeks to hours**"
         - "Built pre-upgrade site validation that caught misconfigurations weeks early and a zero-impact BGP drain tool"
         - "Designed safe fleet changes on immutable, signed bootc images: every server runs the image digest staging approved, with atomic upgrades, rollback, and canary rollouts"
         - "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
         - "Root-caused and fixed a DNS failure that took several upstream caching clusters offline"
-        - "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
-        - "Team Python expert and standout code reviewer; mentor engineers on Ansible, Foreman, and provisioning"
+        - "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST SP 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
+        - "Team's go-to Python expert and code reviewer; mentor engineers on Ansible, Foreman, and provisioning"
 
 skills_order: [Infrastructure & DevOps, Observability & Operations, AI-Assisted Engineering, OS & Languages, Bare-Metal & Data Center, Server Security & Hardening]

@@ -81,8 +81,9 @@ Everything lives in `content/*.yaml`. A few things worth knowing:
   kept unchanged) and write the curated versions alongside.
 - **`experiences.yaml`** entries can carry `acquired_by: <Company>`, shown as a small "(acquired by ...)" note after the company name.
 - **`skills.yaml`** items can carry `summary: false` to stay on the website and full
-  PDF but drop out of the summary PDF. The summary PDF also leaves out GitHub/Stack
-  Overflow links, the photo, and earlier roles' descriptions.
+  PDF but drop out of the summary PDF. The summary PDF also keeps only the first GitHub
+  link and drops Stack Overflow, skill levels, education dates, and earlier roles'
+  descriptions. No PDF includes the photo.
 - **`tags`** on experiences/projects/certificates are used by the tailoring tool
   (see below) — add whatever tags are useful to you, there's no fixed vocabulary.
 - **`theme.yaml`** has the handful of colors actually used site-wide.
@@ -98,7 +99,8 @@ or exclude a section entirely. Then:
 python build.py --target=<name>
 ```
 
-produces `dist/<name>/index.html` + `dist/<name>/resume.pdf`, without touching the
+produces `dist/<name>/index.html` + `dist/<name>/JesseJarzynkaResume.pdf` (only the 2-page
+version when the target sets `mode: summary`), without touching the
 base site.
 
 ## Publishing

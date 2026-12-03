@@ -5,7 +5,9 @@ Copyright (c) 2026 Jesse Jarzynka
 This license covers the code in this repository: the resume generator in v2/
 (Python, templates, and stylesheets). It does not cover the resume content or
 personal material, which remain all rights reserved and may not be reused:
-v2/content/, v2/static/img/, and the built site and PDFs in docs/.
+v2/content/, v2/targets/ (except _example.yaml), v2/static/img/, and the built
+site and PDFs in docs/ (except third-party code in docs/other/, which keeps its
+own licenses).
 
 The bundled Source Sans 3 font files in v2/static/fonts/ are licensed separately
 under the SIL Open Font License; see v2/static/fonts/OFL.txt.

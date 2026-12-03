@@ -22,9 +22,9 @@ sections:
         - "Resolved government-mandated security audit findings weeks ahead of the deadline"
         - "Built a NIST SP 800-88 disk-sanitization toolkit in days with AI assistance, wiping **500+ drives with zero failures** and an audited evidence trail"
         - "Led provisioning for the CDN's first POPs inside a third-party ISP, running our own DNS and admin servers on hardware we don't control, cutting CDN costs **$7M+ a year**"
-        - "Led the worldwide migration of every caching server to in-house software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
+        - "Led the worldwide migration of every caching server to Disney's own caching software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
         - "Built the provisioning pipeline (Foreman, Ansible, Python) that powered the fleet-wide migration, cutting cluster builds from **2-3 weeks to hours**"
-        - "Team Python expert and standout code reviewer; top 10% of Claude Code users company-wide; mentor engineers on Ansible, Foreman, and provisioning"
+        - "Team's go-to Python expert and code reviewer; top 10% of Claude Code users company-wide; mentor engineers on Ansible, Foreman, and provisioning"
       hudl-quality-engineer:
         - "Co-led the Security Guild; trusted interviewer from intern to VP level, helping hire dozens"
         - "Authored the Python test framework (Selenium, Appium, REST/GraphQL) adopted by dozens of teams"

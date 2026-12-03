@@ -6,6 +6,10 @@ summary: >
   hardening, six of them at security companies. At Disney, cutting cost is core to my work: my
   provisioning underpins $10M+ a year in ongoing CDN savings. Deep Python, CI/CD, and test
   automation, with AI-assisted engineering built in.
+# Written into the PDFs' Keywords metadata, which some applicant tracking systems read.
+pdf_keywords: [Infrastructure, Platform engineering, SRE, Bare-metal provisioning, Infrastructure security,
+  Python, Ansible, Terraform, Foreman, Kubernetes, Redfish, PXE, iPXE, UEFI, bootc, Secure Boot, TPM,
+  Linux, CI/CD, CDN, AI-assisted engineering, Claude Code]
 # One line for the summary PDF's Open Source section (the website lists every contribution).
 open_source_summary: "Traced a Linux kernel NFS client regression to the exact commit, confirmed by its author; bug reports and patches for Appium, Twine, Jenkins, Selenium, and more"
 mail: j@jessejoe.com
@@ -15,7 +19,7 @@ address:
   url: https://www.google.com/maps/place/Buffalo,+NY/@42.8962176,-78.9344818,12z/
 personal_site:
   title: jessejoe.com
-  url: https://jessejoe.com/
+  url: https://www.jessejoe.com/
 github:
   - title: github.com/jessejoe
     url: https://github.com/jessejoe
@@ -26,4 +30,3 @@ github:
 stackoverflow:
   title: stackoverflow.com/users/2149641
   url: https://stackoverflow.com/users/2149641
-google_analytics: ""

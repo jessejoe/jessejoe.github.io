@@ -12,5 +12,6 @@ template has since been replaced by the generator in `v2/`.
 
 ## License
 
-The generator code is [MIT licensed](LICENSE). The resume content, photo, and built
-site and PDFs are all rights reserved and not licensed for reuse.
+The generator code is [MIT licensed](LICENSE). The resume content (including the
+tailored targets), photo, and built site and PDFs are all rights reserved and not
+licensed for reuse.

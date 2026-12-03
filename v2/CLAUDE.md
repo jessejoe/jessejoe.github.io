@@ -38,10 +38,10 @@ Tailored versions of the 2-page resume live in `targets/` (`infra-security`,
 
 ## Never publish
 
-- **An employer's security setup in detail:** which TPM registers keys are bound to,
-  whether firmware or bootloader passwords exist, break-glass or recovery paths,
-  specific tools in the chain. Describe hardening at the level of "TPM-bound encryption
-  tied to Secure Boot, signed images"; that shows the skill without a blueprint.
+- **An employer's security setup in detail:** specific configurations, credentials or
+  recovery mechanisms, or the exact tools in a security chain. Describe hardening at
+  the level of "TPM-bound encryption tied to Secure Boot, signed images"; that shows the
+  skill without a blueprint.
 - **Internal names:** coworkers, internal tools, links, repos, ticket IDs, vendors,
   site or data center codes.
 - **Figures that aren't defensible:** use rounded, conservative floors ("500+",
@@ -60,7 +60,10 @@ python build.py --target=all   # base site, both PDFs, and every target
 
 - The resume and each target PDF are **exactly 2 pages** (`pdfinfo <file> | grep Pages`).
 - **No widows:** no line holding only a word or two, in bullets, the summary, or
-  skills. Reword to fix; don't shrink the type.
+  skills (resume and targets; the career history keeps its original wording). Reword
+  to fix; don't shrink the type.
+- **Targets copy bullet text.** After editing a base bullet, update or re-check the
+  matching bullet in each `targets/*.yaml`.
 - Building a single target (`--target=<name>`) clears the other targets' output, so
   build with `--target=all` before comparing.
 - Look at the rendered pages, not only the extracted text: wrapping depends on the
@@ -70,7 +73,8 @@ python build.py --target=all   # base site, both PDFs, and every target
 
 The live site is `../docs/`, a copy of the base build. After content changes, run
 `python build.py` (no `--target`), copy `dist/.` into `../docs/`, and check the diff
-contains no `dist/<target>/` folders. See README "Publishing".
+contains no `dist/<target>/` folders. Copying never deletes files that were dropped
+from the build, so remove those from `../docs/` by hand. See README "Publishing".
 
 ## Design decisions
 

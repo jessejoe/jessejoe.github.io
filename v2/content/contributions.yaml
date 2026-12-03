@@ -76,8 +76,8 @@
   lang: Python
   description: Add cache_path as a parameter to prompt_for_user_token()
   links:
-    - {type: bug, url: "https://github.com/plamere/spotipy/issues/167"}
-    - {type: pr, url: "https://github.com/plamere/spotipy/pull/169"}
+    - {type: bug, url: "https://github.com/spotipy-dev/spotipy/issues/167"}
+    - {type: pr, url: "https://github.com/spotipy-dev/spotipy/pull/169"}
 
 - name: Falcon
   lang: Python

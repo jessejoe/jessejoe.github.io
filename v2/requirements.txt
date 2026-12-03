@@ -1,4 +1,6 @@
-jinja2
-pyyaml
-weasyprint
-pillow
+# Pinned: a new WeasyPrint release can change line wrapping and break the 2-page fit.
+Jinja2==3.1.6
+MarkupSafe==3.0.3
+pillow==12.3.0
+PyYAML==6.0.3
+weasyprint==70.0

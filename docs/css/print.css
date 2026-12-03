@@ -18,18 +18,15 @@ body { font-size: 10.1pt; font-family: "Source Sans 3", sans-serif; }
 .page { max-width: none; padding: 0; }
 
 .header { margin-bottom: 0.75rem; padding-bottom: 0.65rem; }
-.header__photo { width: 76px; height: 76px; }
 .header__name { font-size: 1.5rem; }
 
 /* WeasyPrint has a link-annotation bug: an <a> that is a DIRECT child of a
    `display: flex` container loses its PDF link annotation entirely -- this
    reproduces even with a bare flex div wrapping two plain-text anchors, no
-   icons or nesting involved. table/td and inline-block are both safe (a
-   table cell and a non-flex box are never a "flex parent"), so the print
-   header uses a fixed 2-column <table> instead of the web's flex row (see
-   the `pdf` branch in header.html) -- that also fixes the ragged wrapping a
-   plain inline-block row gave every contact item a different width and let
-   individual items wrap mid-phrase. .contribution__links needs the same
+   icons or nesting involved. Inline and inline-block boxes are safe, so the
+   print header renders contacts as a plain <p class="contact-line"> of
+   inline-block links instead of the web's flex row (see the `pdf` branch in
+   header.html). .contribution__links needs the same
    non-flex treatment for the same reason.
    Separately, WeasyPrint also drops the link annotation for the first of
    several same-page <a> elements that contain an inline <svg> -- icons in

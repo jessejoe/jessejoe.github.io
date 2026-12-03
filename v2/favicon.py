@@ -56,7 +56,7 @@ def generate(photo_path, out_dir, *, name, theme_color, background_color):
     manifest = {
         "name": name,
         "short_name": name,
-        "icons": [{"src": "img/android-chrome-192x192.png", "sizes": "192x192", "type": "image/png"}],
+        "icons": [{"src": "android-chrome-192x192.png", "sizes": "192x192", "type": "image/png"}],
         "theme_color": theme_color,
         "background_color": background_color,
         "display": "standalone",

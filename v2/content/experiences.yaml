@@ -5,9 +5,9 @@
   location: Remote
   tier: highlight
   tags: [python, leadership, streaming-video, sre-devops, infrastructure]
-  description: "Bare-metal provisioning and configuration management for Disney's in-house CDN: 500+ servers in 16 countries serving Disney+, Hulu, and ESPN+"
+  description: "Provisioning and configuration management for Disney's CDN: 500+ servers in 16 countries (Disney+, Hulu, ESPN)"
   description_bullets:
-    - text: "Led the worldwide migration of every caching server to in-house software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
+    - text: "Led the worldwide migration of every caching server to Disney's own caching software and a current OS, replacing a commercial vendor and saving **$3M+ a year** in licensing"
       tier: highlight
     - text: "Built the provisioning pipeline (Foreman, Ansible, Python) that powered the fleet-wide migration, unifying several teams' processes and cutting cluster builds from **2-3 weeks to hours**"
       tier: highlight
@@ -17,25 +17,17 @@
       tier: highlight
     - text: "Provisioning lead for hardware refreshes: Redfish BIOS automation, LLDP-based host config, and a custom UEFI iPXE bootloader turned multi-team hand-offs into self-service scripts"
       tier: highlight
-    - text: "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
+    - text: "Top 10% of Claude Code users company-wide, pairing infrastructure depth with AI to build to verifiable standards fast, like a NIST SP 800-88 disk-sanitization toolkit built in days (**500+ drives, zero failures**)"
       tier: highlight
     - text: "Resolved government-mandated security audit findings weeks ahead of the deadline"
       tier: highlight
     - text: "Built pre-upgrade site validation that caught misconfigurations weeks early and a zero-impact BGP drain tool"
       tier: highlight
-    - text: "Team Python expert and standout code reviewer; mentor engineers on Ansible, Foreman, and provisioning"
+    - text: "Team's go-to Python expert and code reviewer; mentor engineers on Ansible, Foreman, and provisioning"
       tier: highlight
-    - text: "Rewrote bare-metal server deployment from the ground up, developed with AI. Legacy flow: ship servers to Disney-controlled or co-located sites, configure them with automated OOB/BMC scripts, register them in Foreman with the management NIC defined, iPXE-boot a kickstart install, reboot, then provision everything else from the bare OS with 1-2 hour Ansible plays over SSH"
+    - text: "Rewrote bare-metal deployment, developed with AI, from Kickstart installs and 1-2 hour Ansible runs to immutable bootc images on a signed custom kernel, with TPM-bound encryption tied to Secure Boot and signed images, so hardened caching servers can run inside third-party networks"
       tier: archive
-    - text: "Replaced it with bootc container-based OS images pulled from a private registry, on a custom LTS kernel we patch on our own schedule and sign ourselves"
-      tier: archive
-    - text: "Locked servers down end to end: TPM-bound disk encryption tied to the Secure Boot state, signed kernels, modules, and images, firmware and bootloader protections, and self-encrypting drives for data at rest. The boot chain is verified at build time, so a routine update can't lock a server out of its encrypted disks"
-      tier: archive
-    - text: "Consistency and auditability: every server runs the exact image digest that staging approved, byte for byte, with no package drift or failed plays. bootc status answers 'what's on this server?', so CVE scanning and package inventory can run once against the image in the registry instead of on every server"
-      tier: archive
-    - text: "Safer change: atomic upgrades staged and applied at the next safe reboot, with the previous image kept for rollback; most changes are small layer pulls; canary rollouts by pinning servers to a digest or having them follow a tag; problems caught at build time instead of at deploy. The OS is read-only and resets on reboot (only /etc and /var persist). A repave is just the image plus a small per-server settings file"
-      tier: archive
-    - text: "Purpose: ship hardened caching servers into third-party CDN and ISP networks in regions with few presence options, putting cache closer to customers anywhere, securely; also designed to replace the legacy process for Disney's own servers"
+    - text: "Every server runs the exact image digest staging approved, with atomic upgrades, rollback, canary rollouts, and CVE scanning once per image instead of per server"
       tier: archive
     - text: Co-led the worldwide upgrade of all customer-facing and upstream caching servers to a current OS and in-house caching software, replacing a commercial vendor and saving millions per year in licensing
       tier: archive
@@ -304,7 +296,7 @@
   role: Technical Support Engineer II
   date: Sep 2006 - Feb 2009
   location: Buffalo, NY
-  summary_line: "L2 support and pre-sales design for servers, storage, and networking (Ingram Micro)"
+  summary_line: "L2 support and presales design for servers, storage, and networking (Ingram Micro)"
   tier: standard
   tags: [networking, support]
   description: "Level 2 support and pre-sales design for worldwide reseller accounts"
