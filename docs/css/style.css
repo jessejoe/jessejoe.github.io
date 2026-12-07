@@ -94,6 +94,21 @@ body {
   margin: 0 0 0.6em;
 }
 
+.header__pdf {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin: 0 0 0.85rem;
+  padding: 0.4rem 0.9rem;
+  border: 1.5px solid var(--accent);
+  border-radius: 6px;
+  color: var(--accent);
+  font-size: 0.88rem;
+  font-weight: 600;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.header__pdf:hover, .header__pdf:focus-visible { background: var(--accent); color: var(--background); }
+
 .header__summary {
   font-size: 0.92rem;
   color: var(--muted-text);
@@ -251,7 +266,7 @@ body {
 }
 
 /* A long title wraps within its own column so the date stays top-right, in
-   line with every other entry; only on phones does the date drop below. */
+   line with every other entry, on phones too. */
 .entry__title {
   flex: 1 1 auto;
   min-width: 0;
@@ -260,15 +275,12 @@ body {
   color: var(--body-text);
 }
 
-@media (max-width: 760px) {
-  .entry__head { flex-wrap: wrap; }
-}
-
 .entry__title a { color: var(--heading); }
 .entry__title a:hover { text-decoration: underline; }
 
 .entry__title-role { font-weight: 600; }
-.entry__acquired { font-size: 0.8rem; font-weight: 400; color: var(--muted-text); }
+/* Wraps as a unit, so on a phone it moves under the company name whole. */
+.entry__acquired { white-space: nowrap; font-size: 0.8rem; font-weight: 400; color: var(--muted-text); }
 .entry__company { color: var(--heading); font-weight: 700; }
 .entry__head--sub { margin-top: 0.05rem; }
 .entry__role {

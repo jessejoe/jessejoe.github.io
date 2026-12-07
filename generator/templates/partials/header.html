@@ -6,9 +6,10 @@
 {% if personal_info.personal_site %}{% do contacts.append({"icon": "globe", "href": personal_info.personal_site.url, "text": personal_info.personal_site.title, "external": True}) %}{% endif %}
 {% for g in personal_info.github %}{% do contacts.append({"icon": "github", "href": g.url, "text": g.title, "external": True}) %}{% endfor %}
 {% if personal_info.stackoverflow %}{% do contacts.append({"icon": "stackoverflow", "href": personal_info.stackoverflow.url, "text": personal_info.stackoverflow.title, "external": True}) %}{% endif %}
-{#- The website also links the 2-page resume PDF here, where employers look first;
-    the longer career history stays in the footer. The PDFs don't link to themselves. -#}
-{% if not pdf %}{% for link in pdf_links | default([]) if link.mode == "summary" %}{% do contacts.append({"icon": "download", "href": link.href, "text": link.label, "external": True}) %}{% endfor %}{% endif %}
+{#- The website shows the 2-page resume PDF as a button right under the title,
+    the first thing employers look for; the longer career history stays in the
+    footer. The PDFs don't link to themselves. -#}
+{% set resume_pdf = (pdf_links | default([]) | selectattr("mode", "equalto", "summary") | list | first) if not pdf else none %}
 
 <header class="header">
   {#- No photo in the PDFs: US resumes conventionally omit one. -#}
@@ -18,6 +19,7 @@
   <div class="header__body">
     <h1 class="header__name">{{ personal_info.name }}</h1>
     <div class="header__profession">{{ personal_info.profession }}</div>
+    {% if resume_pdf %}<a class="header__pdf" href="{{ resume_pdf.href }}" target="_blank" rel="noopener">{{ icon("download", pdf) }}Download resume (PDF)</a>{% endif %}
     {#- Contact details sit right under the title, one after another, so they're
         found at a glance; the summary follows. In the PDF this is a plain
         paragraph of inline links: a flex parent drops WeasyPrint's link
