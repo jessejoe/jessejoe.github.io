@@ -19,7 +19,7 @@
   <div class="header__body">
     <h1 class="header__name">{{ personal_info.name }}</h1>
     <div class="header__profession">{{ personal_info.profession }}</div>
-    {% if resume_pdf %}<a class="header__pdf" href="{{ resume_pdf.href }}" target="_blank" rel="noopener">{{ icon("download", pdf) }}Download resume (PDF)</a>{% endif %}
+    {% if resume_pdf %}<a class="header__pdf" href="{{ resume_pdf.href }}" target="_blank" rel="noopener">{{ icon("download", pdf) }}Download condensed resume (PDF)</a>{% endif %}
     {#- Contact details sit right under the title, one after another, so they're
         found at a glance; the summary follows. In the PDF this is a plain
         paragraph of inline links: a flex parent drops WeasyPrint's link
