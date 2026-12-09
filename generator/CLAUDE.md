@@ -52,7 +52,8 @@ Tailored versions of the 2-page resume live in `targets/` (`infra-security`,
   target except the generic role targets it lists, so a new target stays local unless
   it is deliberately added there. Never copy `dist/<target>/` into `../docs/`.
   Records of each application (submitted resume, job listing, notes) go in
-  `applications/<company>/`, which is also ignored. `dist/` is rebuilt, so copy the
+  `applications/<company>/`, which is also ignored, and `applications/README.md`
+  tracks every role and its status. `dist/` is rebuilt, so copy the
   submitted PDF into that folder when applying.
 - **Performance reviews or anything taken from them verbatim.** Keep source material
   outside the repo or in an ignored folder, and never commit it.
