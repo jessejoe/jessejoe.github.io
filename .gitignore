@@ -7,6 +7,9 @@ generator/dist/
 generator/__pycache__/
 
 
+# Private application records (submitted resumes, job listings, notes); never published.
+generator/applications/
+
 # Targets are private by default: job-specific application targets stay local.
 # Only the generic role targets below are published; add one here deliberately.
 generator/targets/*.yaml
