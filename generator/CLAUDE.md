@@ -47,6 +47,10 @@ Tailored versions of the 2-page resume live in `targets/` (`infra-security`,
 - **Figures that aren't defensible:** use rounded, conservative floors ("500+",
   "$3M+") that would hold up in an interview or background check, never exact
   internal numbers.
+- **Job-specific application material:** targets tailored to a particular company or
+  posting, and anything naming where the resume was sent. `.gitignore` ignores every
+  target except the generic role targets it lists, so a new target stays local unless
+  it is deliberately added there. Never copy `dist/<target>/` into `../docs/`.
 - **Performance reviews or anything taken from them verbatim.** Keep source material
   outside the repo or in an ignored folder, and never commit it.
 

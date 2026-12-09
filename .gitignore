@@ -6,3 +6,11 @@ generator/.venv/
 generator/dist/
 generator/__pycache__/
 
+
+# Targets are private by default: job-specific application targets stay local.
+# Only the generic role targets below are published; add one here deliberately.
+generator/targets/*.yaml
+!generator/targets/_example.yaml
+!generator/targets/ai-infra.yaml
+!generator/targets/infra-security.yaml
+!generator/targets/platform-sre.yaml

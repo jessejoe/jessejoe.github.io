@@ -128,4 +128,11 @@ def apply_target(content, target):
         rank = {name: n for n, name in enumerate(skills_order)}
         content["skills"] = sorted(content["skills"], key=lambda g: rank.get(g["category"], len(rank)))
 
+    # `skills_overrides` replaces a category's skills for this target only, keyed by
+    # category name, so a target can surface a skill without changing the base resume.
+    for group in content.get("skills", []):
+        names = (target.get("skills_overrides") or {}).get(group["category"])
+        if names:
+            group["skills"] = [{"name": n} for n in names]
+
     return content
